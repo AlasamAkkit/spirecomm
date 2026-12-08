@@ -50,29 +50,15 @@ Canonical controlled-phase documents:
 - [`spirecomm/docs/protocols/B2_C2_FINAL_PROTOCOL.md`](spirecomm/docs/protocols/B2_C2_FINAL_PROTOCOL.md)
 - [`spirecomm/docs/FINAL_B2_C2_ANALYSIS.md`](spirecomm/docs/FINAL_B2_C2_ANALYSIS.md)
 
-### 2. Continual C2 teaching — Run 49 v1.6.1 prepared
+### 2. Continual C2 teaching — through Run 63
 
-- **Run 37:** A0 win (Floor 51); **Run 38:** A1 loss.
-- **Runs 39–42:** v1.4 fixed Ascension 10.
-- **Runs 43–47:** v1.5 Neow human-supersession and verifier guards; Run 45 reached Floor 37; Run 47 reviewed.
-- **Run 48:** first live v1.6.0 A10 test: LOSS at Floor 13, score 134, against three Sentries. Neow correction and plan legality checks worked, but 12 duplicate-card sticky-plan invalidations and a false zero-energy Whirlwind damage estimate were observed. Human reviewer reports feedback finalized.
-- **Run 49 onward:** v1.6.1 preserves exact monster slots while allowing equivalent playable card copies and adds an X-cost verifier guard. Source and offline tests implemented; **Run 49 not verified live**.
-- **Before Run 49:** verify finalized local Run-48 feedback and playbook, make the write-once Run-48 checkpoint, then run the offline regressions.
+- Run 37 achieved the first A0 victory; Run 38 was at A1.
+- Fixed Ascension 10 stress testing began at Run 39.
+- Runs 58–63 used the optional v1.7.3 structured-card-reward controller. The default launcher remains v1.7.2.
+- All 63 generated reports are available in [trajectories/C2](trajectories/C2/). Run 63 ended at Act 2 Floor 33, score 464, against The Champ.
+- Local review and playbook finalization must be verified on the game machine; a trajectory is not proof that the corresponding feedback has been ingested.
 
-Active guide: [Run 49 v1.6.1](spirecomm/docs/RUN49_CONTROLLER_V161.md).
-Experimental ledger: [A10 runs](spirecomm/docs/RUNS_39_48_A10_EVALUATION.md).
-Historical v1.6.0: [Run 48 guide](spirecomm/docs/RUN48_CONTROLLER_V16.md).
-
-## Experimental progression
-
-| Condition / phase | Learning mechanism | Status |
-|---|---|---|
-| A baseline | none | 30 valid runs, frozen |
-| B self-reflection | LLM reflection + newest matching memories, max 3 | 30 valid runs, frozen |
-| C1 human-curated reflection | human accepts/corrects/rejects/adds lessons | 30 reviewed runs, frozen |
-| B2 autonomous cumulative memory | autonomous reflection -> raw memory -> cumulative playbook | final 15-run matched control, frozen |
-| C2 authoritative human teaching | approve initial lessons OR verbatim human teaching -> same playbook architecture | final 15-run matched treatment, frozen |
-| Continual C2 | ongoing human feedback with v1.4 (37–42), v1.5 (43–47), v1.6.0 (48) and v1.6.1 (49+) controller phases | Run 48 completed and human feedback reported finalized; v1.6.1 code ready for live Run 49 |
+The continual phase is exploratory and is separate from the frozen matched-seed comparison.
 
 ## Architecture
 
@@ -132,40 +118,22 @@ In the deployed feedback extension, an optional post-run question reviewer sugge
 
 ## Repository map
 
-```text
-README.md                         project overview
-spirecomm/                        runtime/controller code and experiment logs
-spirecomm/docs/                   canonical research documentation
-spirecomm/docs/protocols/         frozen and active experiment protocols
-spirecomm/runs/                   frozen/diagnostic run archives
-reflection/                       raw memory, playbook, feedback, priors, reflection outputs
-```
+- [trajectories/C2/](trajectories/C2/) — all 63 completed C2 trajectory reports.
+- [spirecomm/docs/](spirecomm/docs/README.md) — research documentation, protocols and version history.
+- [spirecomm/runs/](spirecomm/runs/README.md) — canonical frozen controlled datasets and checkpoint index.
+- [reflection/](reflection/README.md) — external-memory and feedback implementation.
+- [spirecomm/](spirecomm/README.md) — game bridge, versioned controllers, and offline regression tests.
+- [Historical archive](https://github.com/AlasamAkkit/spirecomm/tree/986aba59d500cb18a8908408a2ac2ba42afdab77/spirecomm/runs) — preserved pre-cleanup research tree.
 
-Start with:
+### Day-to-day operation
 
-- [Run-48 v1.6 target-identity and verifier cutover](spirecomm/docs/RUN48_CONTROLLER_V16.md) — current controller, local checkpoint, and regressions;
-- [Run-43 v1.5 historical intervention](spirecomm/docs/RUN43_ACTIVE_SUPERSESSION.md);
-- [`spirecomm/docs/README.md`](spirecomm/docs/README.md) — documentation index;
-- [`spirecomm/docs/REPO_FILE_GUIDE.md`](spirecomm/docs/REPO_FILE_GUIDE.md) — file/layout guide;
-- [`spirecomm/runs/README.md`](spirecomm/runs/README.md) — archive guide;
-- [`reflection/README.md`](reflection/README.md) — memory/reflection artifacts.
+- Recent v1.7.3 opt-in launcher: `spirecomm/test_connection_v173_optin.py`. See the [guide](spirecomm/docs/OPTIONAL_STRUCTURED_OUTPUT_V173.md).
+- Default v1.7.2 launcher: `spirecomm/test_connection.py` (unchanged).
+- Feedback UI: `reflection/feedback_app.py`.
+- Offline recovery: `spirecomm/finalize_pending_review.py`.
+- Publication: copy completed reports into `trajectories/C2/`; keep live logs, memory, feedback and checkpoints local.
 
-## Frozen datasets
-
-Final controlled datasets under `spirecomm/runs/` include:
-
-- `baseline_v1_30runs_final/`
-- `condition_b_self_reflection_30runs_final/`
-- `condition_c_human_feedback_30_runs/`
-- `B2_v1_1_1_15runs_final/`
-- `C2_v1_2_1_15runs_final/`
-
-Important continual checkpoints include:
-
-- `C2_continual_v1_0_through_run28/`
-- `C2_continual_through_run32_pre_v1_2/`
-
-Invalidated and smoke archives remain in the repository for provenance and must not be mixed into final controlled analyses.
+Older controllers remain at their original paths because later controllers import them. Older cumulative checkpoints through Runs 28, 32, 33 and 34 are indexed on the active branch and fully preserved at the archive commit and branch. Controlled datasets and later checkpoints are unchanged.
 
 ## Requirements
 

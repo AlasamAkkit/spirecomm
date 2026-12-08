@@ -4,6 +4,15 @@ This directory is the canonical documentation hub for the Slay the Spire LLM sel
 
 The documentation is split into **frozen controlled-phase records**, **active continual-phase records**, and **engineering/reference documents** so later controller changes do not overwrite the interpretation of earlier experiments.
 
+## Current navigation (through Run 63)
+
+- [v1.7.3 opt-in guide](OPTIONAL_STRUCTURED_OUTPUT_V173.md) — used in recent A10 runs; default launcher remains v1.7.2.
+- [All C2 trajectories](../../trajectories/C2/) — completed-game reports.
+- [Archive index](../runs/README.md) — frozen datasets and historical pointers.
+- [Run-57 v1.7.2 guide](RUN57_INTERRUPTED_V172.md) — previous reliability intervention.
+
+The older status summaries below describe their named historical version boundaries. Local review completion and memory state require separate verification.
+
 ## Start here
 
 - [System architecture and issue retrospective](SYSTEM_ARCHITECTURE_AND_RETROSPECTIVE.md) — complete end-to-end explanation and engineering fixes.

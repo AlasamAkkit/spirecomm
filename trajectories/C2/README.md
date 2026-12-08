@@ -4,7 +4,7 @@ This directory consolidates the complete generated `run_NN_trajectory_v2.txt` re
 
 ## Initial backfill
 
-Runs 01–35 were copied without modification from `spirecomm/runs/C2_continual_through_run35_pre_v1_3_1/condition_c2_outputs/`; Run 38 was copied from `spirecomm/runs/C2_through_run38_pre_A10/`. Their Git blob IDs are unchanged. No other runs are implied to be present by this initial backfill. Existing frozen snapshots remain intact.
+Runs 01–35 were copied without modification from `spirecomm/runs/C2_continual_through_run35_pre_v1_3_1/condition_c2_outputs/`; Run 38 was copied from `spirecomm/runs/C2_through_run38_pre_A10/`. Their Git blob IDs are unchanged. The initial backfill did not include later runs. A subsequent game-machine upload completed the archive through Run 63. Existing frozen snapshots remain intact.
 
 ## Add completed runs from the local checkout
 

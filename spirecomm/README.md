@@ -16,6 +16,12 @@ The original `spirecomm` package provides Python-side communication with Forgott
 - sticky within-turn combat planning;
 - frozen datasets and longitudinal checkpoints.
 
+## Current operation (through Run 63)
+
+Recent A10 Runs 58–63 used the [v1.7.3 opt-in launcher](docs/OPTIONAL_STRUCTURED_OUTPUT_V173.md). The default `test_connection.py` remains v1.7.2. Do not change the local CommunicationMod command because of repository cleanup. Complete the current review before the next run. See [all C2 trajectories](../trajectories/C2/).
+
+The controller chain, policy modules, tests, seed/progress files and live reflection paths have not changed. The setup descriptions below are historical, not instructions to reactivate older versions.
+
 ## Active entry point and stable workflow
 
 **Active Run 57 new attempt+ v1.7.2:** The existing CommunicationMod
