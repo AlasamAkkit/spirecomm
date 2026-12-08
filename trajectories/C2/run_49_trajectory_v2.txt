@@ -1,0 +1,479 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 2
+Floor reached: 33
+Score: 416
+Death reason: DEATH
+Boss: Champ
+Final keys: ruby=False, emerald=False, sapphire=False
+Final enemies: The Champ (97/440 HP)
+
+# FINAL BUILD
+Deck (31 cards): Ascender's Bane, Strike+, Strike+, Strike+, Strike+, Strike+, Defend+, Defend+, Defend+, Defend+, Bash+, Mind Blast, Rupture, Battle Trance, Blood for Blood+, Thunderclap, Shrug It Off, Flame Barrier, Fiend Fire+, Shrug It Off, Metallicize, Clothesline, Impervious, True Grit+, J.A.X., Inflame+, Inflame, Feel No Pain, Pommel Strike, Dropkick, Shrug It Off+
+Relics: Burning Blood, Charon's Ashes, Fossilized Helix, Bird-Faced Urn, Sozu, Toxic Egg, Pear
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Choose a colorless Card to obtain ]
+  Alternatives: [ Choose a colorless Card to obtain ] | [ Obtain 100 Gold ] | [ Obtain a Curse Max HP +16 ] | [ Lose your starting Relic Obtain a random boss Relic ]
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Mind Blast
+  Alternatives: Take Blind | Take Discovery | Take Mind Blast | Skip this card reward
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: x=0 | x=2 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 72/80 | Gold 110 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Rupture
+  Alternatives: Take Rupture | Take Headbutt | Take Clothesline | Skip this card reward
+
+Act 1 Floor 2 | HP 73/80 | Gold 126 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Battle Trance
+  Alternatives: Take Pommel Strike | Take Battle Trance | Take Rage | Skip this card reward
+
+Act 1 Floor 2 | HP 73/80 | Gold 126 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=1 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 3 | HP 72/80 | Gold 145 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Infernal Blade | Take Perfected Strike | Take Warcry | Skip this card reward
+
+Act 1 Floor 4 | HP 53/80 | Gold 165 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Blood for Blood
+  Alternatives: Take Evolve | Take Blood for Blood | Take Warcry | Skip this card reward
+
+Act 1 Floor 4 | HP 53/80 | Gold 165 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=4
+  Alternatives: x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 5 | HP 52/80 | Gold 135 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Thunderclap
+  Alternatives: Take Thunderclap | Take Anger | Take Havoc | Skip this card reward
+
+Act 1 Floor 6 | HP 52/80 | Gold 135 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: smith: Upgrade one card; usually opens a GRID selection.
+  Alternatives: rest | smith | recall
+  Follow-up selection: Select Bash
+
+Act 1 Floor 6 | HP 52/80 | Gold 135 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 7 | HP 23/80 | Gold 169 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shrug It Off
+  Alternatives: Take Seeing Red | Take Shrug It Off | Take Flame Barrier | Skip this card reward
+
+Act 1 Floor 8 | HP 23/80 | Gold 169 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: smith: Upgrade one card; usually opens a GRID selection.
+  Alternatives: rest | smith | recall
+  Follow-up selection: Select Blood for Blood
+
+Act 1 Floor 9 | HP 23/80 | Gold 169 | SAPPHIRE_KEY_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take linked relic Fossilized Helix and give up the Sapphire Key
+  Alternatives: Take linked relic Fossilized Helix and give up the Sapphire Key | Take the Sapphire Key and give up Fossilized Helix
+
+Act 1 Floor 9 | HP 23/80 | Gold 169 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=4
+  Alternatives: x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 10 | HP 21/80 | Gold 183 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Flame Barrier
+  Alternatives: Take Shrug It Off | Take Pummel | Take Flame Barrier | Skip this card reward
+
+Act 1 Floor 11 | HP 21/80 | Gold 183 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 11 | HP 45/80 | Gold 183 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 12 | HP 45/80 | Gold 183 | EVENT_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Leave]
+  Alternatives: [Enter] Upgrade 2 random cards. Lose 16 HP. | [Leave]
+
+Act 1 Floor 13 | HP 21/80 | Gold 213 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Fiend Fire
+  Alternatives: Take Thunderclap | Take Fiend Fire | Take Anger | Skip this card reward
+
+Act 1 Floor 13 | HP 21/80 | Gold 213 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 14 | HP 21/80 | Gold 213 | SHOP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy potion Energy Potion for 52 gold
+  Alternatives: Buy card removal for 75 gold | Buy Clothesline for 45 gold | Buy Thunderclap for 54 gold | Buy Shrug It Off for 48 gold | Buy Havoc for 52 gold | Buy Metallicize for 37 gold | Buy Trip for 87 gold | Buy Violence for 164 gold | Buy relic Preserved Insect for 144 gold | Buy relic Orrery for 148 gold | Buy potion Liquid Memories for 76 gold | Buy potion Liquid Memories for 76 gold | Buy potion Energy Potion for 52 gold | Leave the merchant
+
+Act 1 Floor 14 | HP 21/80 | Gold 161 | SHOP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Shrug It Off for 48 gold
+  Alternatives: Buy card removal for 75 gold | Buy Clothesline for 45 gold | Buy Thunderclap for 54 gold | Buy Shrug It Off for 48 gold | Buy Havoc for 52 gold | Buy Metallicize for 37 gold | Buy Trip for 87 gold | Buy relic Preserved Insect for 144 gold | Buy relic Orrery for 148 gold | Buy potion Liquid Memories for 76 gold | Buy potion Liquid Memories for 76 gold | Leave the merchant
+
+Act 1 Floor 14 | HP 21/80 | Gold 113 | SHOP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Metallicize for 37 gold
+  Alternatives: Buy card removal for 75 gold | Buy Clothesline for 45 gold | Buy Thunderclap for 54 gold | Buy Havoc for 52 gold | Buy Metallicize for 37 gold | Buy Trip for 87 gold | Buy potion Liquid Memories for 76 gold | Buy potion Liquid Memories for 76 gold | Leave the merchant
+
+Act 1 Floor 14 | HP 21/80 | Gold 76 | SHOP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Clothesline for 45 gold
+  Alternatives: Buy card removal for 75 gold | Buy Clothesline for 45 gold | Buy Thunderclap for 54 gold | Buy Havoc for 52 gold | Buy potion Liquid Memories for 76 gold | Buy potion Liquid Memories for 76 gold | Leave the merchant
+
+Act 1 Floor 15 | HP 21/80 | Gold 31 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 16 | HP 27/80 | Gold 128 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Impervious
+  Alternatives: Take Fiend Fire | Take Double Tap | Take Impervious | Skip this card reward
+
+Act 1 Floor 17 | HP 27/80 | Gold 128 | BOSS_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take boss relic Sozu
+  Alternatives: Take boss relic Pandora's Box | Take boss relic Tiny House | Take boss relic Sozu | Skip all boss relics
+
+Act 2 Floor 17 | HP 67/80 | Gold 128 | MAP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=6
+  Alternatives: x=1 | x=3 | x=4 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 18 | HP 46/80 | Gold 145 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take True Grit+
+  Alternatives: Take Bloodletting | Take True Grit+ | Take Armaments | Skip this card reward
+
+Act 2 Floor 19 | HP 46/80 | Gold 145 | EVENT_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Test J.A.X.] Get JAXXED.
+  Alternatives: [Test J.A.X.] Get JAXXED. | [Become Test Subject] Transform 2 cards. | [Ingest Mutagens] Obtain a special relic.
+
+Act 2 Floor 20 | HP 46/80 | Gold 145 | EVENT_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Simplicity] Upgrade all Strikes and Defends.
+  Alternatives: [Elegance] Remove a card from your deck. | [Simplicity] Upgrade all Strikes and Defends.
+
+Act 2 Floor 21 | HP 46/80 | Gold 145 | EVENT_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Pay] Lose ALL of your Gold.
+  Alternatives: [Pay] Lose ALL of your Gold. | [Fight!]
+
+Act 2 Floor 21 | HP 46/80 | Gold 0 | MAP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=6
+  Alternatives: x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 23 | HP 46/80 | Gold 0 | REST_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: smith: Upgrade one card; usually opens a GRID selection.
+  Alternatives: rest | smith | recall
+  Follow-up selection: Select Fiend Fire
+
+Act 2 Floor 24 | HP 14/80 | Gold 35 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Inflame+
+  Alternatives: Take Cleave | Take Inflame+ | Take Evolve+ | Skip this card reward
+
+Act 2 Floor 25 | HP 22/80 | Gold 47 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Inflame
+  Alternatives: Take Inflame | Take Whirlwind | Take Anger | Skip this card reward
+
+Act 2 Floor 25 | HP 22/80 | Gold 47 | MAP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=5
+  Alternatives: x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 26 | HP 22/80 | Gold 47 | SAPPHIRE_KEY_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take linked relic Pear and give up the Sapphire Key
+  Alternatives: Take linked relic Pear and give up the Sapphire Key | Take the Sapphire Key and give up Pear
+
+Act 2 Floor 27 | HP 31/90 | Gold 65 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Feel No Pain
+  Alternatives: Take Feel No Pain | Take Twin Strike | Take Iron Wave | Skip this card reward
+
+Act 2 Floor 27 | HP 31/90 | Gold 65 | MAP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=6
+  Alternatives: x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 28 | HP 18/90 | Gold 83 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Pommel Strike
+  Alternatives: Take Armaments+ | Take Headbutt | Take Pommel Strike | Skip this card reward
+
+Act 2 Floor 29 | HP 18/90 | Gold 83 | SHOP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Dropkick for 72 gold
+  Alternatives: Buy card removal for 75 gold | Buy Dropkick for 72 gold | Buy Perfected Strike for 47 gold | Buy Warcry+ for 50 gold | Buy Fire Breathing for 36 gold | Leave the merchant
+
+Act 2 Floor 30 | HP 26/90 | Gold 29 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shrug It Off+
+  Alternatives: Take Inflame | Take Evolve | Take Shrug It Off+ | Skip this card reward
+
+Act 2 Floor 30 | HP 26/90 | Gold 29 | MAP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=6
+  Alternatives: x=4 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 31 | HP 31/90 | Gold 42 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Anger | Take Twin Strike | Take Iron Wave+ | Skip this card reward
+
+Act 2 Floor 32 | HP 31/90 | Gold 42 | REST_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 10 LLM combat decisions, first logged HP 72/80, last logged HP 66/80
+  Actions: Play Mind Blast on Cultist (55 HP) -> Play Strike on Cultist (48 HP) -> Play Strike on Cultist (42 HP) -> Play Strike on Cultist (36 HP) -> ... -> Play Defend -> Play Strike on Cultist (22 HP) -> Play Strike on Cultist (13 HP) -> Play Strike on Cultist (4 HP)
+  Combat context: Cultist HP 55/55, Block 0, Intent DEBUG
+Act 1 Floor 2: 9 LLM combat decisions, first logged HP 72/80, last logged HP 67/80
+  Actions: Play Strike on Acid Slime (S) (9 HP) -> Play Strike on Acid Slime (S) (3 HP) -> Play Defend -> End turn -> ... -> Play Strike on Spike Slime (M) (24 HP) -> End turn -> Play Bash on Spike Slime (M) (15 HP) -> Play Strike on Spike Slime (M) (3 HP)
+  Combat context: Acid Slime (S) HP 9/9, Block 0, Intent DEBUG | Spike Slime (M) HP 32/32, Block 0, Intent DEBUG
+Act 1 Floor 3: 10 LLM combat decisions, first logged HP 73/80, last logged HP 66/80
+  Actions: Play Strike on Jaw Worm (46 HP) -> Use Attack Potion -> Choose temporary/generated card: Take Immolate -> Play Immolate -> ... -> Play Rupture -> End turn -> Play Bash on Jaw Worm (7 HP) -> Play Strike on Jaw Worm (5 HP)
+  Combat context: Jaw Worm HP 46/46, Block 0, Intent DEBUG
+Act 1 Floor 4: 23 LLM combat decisions, first logged HP 72/80, last logged HP 47/80
+  Actions: Play Battle Trance -> Play Defend -> Play Defend -> Play Defend -> ... -> Play Defend -> Play Battle Trance -> Play Strike on Louse (7 HP) -> Play Strike on Louse (3 HP)
+  Combat context: Louse HP 15/15, Block 0, Intent DEBUG | Louse HP 13/13, Block 0, Intent DEBUG | Louse HP 13/13, Block 0, Intent DEBUG
+Act 1 Floor 5: 11 LLM combat decisions, first logged HP 53/80, last logged HP 46/80
+  Actions: Play Bash on Looter (47 HP) -> Play Defend -> Play Battle Trance -> Play Defend -> ... -> Play Strike on Looter (12 HP) -> Play Mind Blast on Looter (6 HP) -> Play Battle Trance -> End turn
+  Combat context: Looter HP 47/47, Block 0, Intent DEBUG
+Act 1 Floor 7: 9 LLM combat decisions, first logged HP 52/80, last logged HP 17/80
+  Actions: Play Thunderclap -> Play Bash+ on Gremlin Nob (81 HP) -> Play Battle Trance -> Play Strike on Gremlin Nob (66 HP) -> ... -> Play Strike on Gremlin Nob (48 HP) -> Play Bash+ on Gremlin Nob (39 HP) -> Play Defend -> Play Blood for Blood on Gremlin Nob (24 HP)
+  Combat context: Gremlin Nob HP 85/85, Block 0, Intent DEBUG
+Act 1 Floor 10: 15 LLM combat decisions, first logged HP 23/80, last logged HP 15/80
+  Actions: Play Battle Trance -> Play Strike on Fungi Beast (28 HP) -> Play Strike on Fungi Beast (22 HP) -> Play Defend -> ... -> Play Defend -> Play Thunderclap -> Play Mind Blast on Acid Slime (M) (17 HP) -> Play Strike on Acid Slime (M) (4 HP)
+  Combat context: Fungi Beast HP 28/28, Block 0, Intent DEBUG | Acid Slime (M) HP 29/29, Block 0, Intent DEBUG
+Act 1 Floor 13: 18 LLM combat decisions, first logged HP 45/80, last logged HP 15/80
+  Actions: Play Battle Trance -> Play Flame Barrier -> Play Strike on Sentry (39 HP) -> End turn -> ... -> Play Strike on Sentry (7 HP) -> Play Mind Blast on Sentry (9 HP) -> Play Blood for Blood+ on Sentry (24 HP) -> Play Rupture
+  Combat context: Sentry HP 43/43, Block 0, Intent DEBUG | Sentry HP 39/39, Block 0, Intent DEBUG | Sentry HP 40/40, Block 0, Intent DEBUG
+Act 1 Floor 16: 32 LLM combat decisions, first logged HP 45/80, last logged HP 21/80
+  Actions: Use Cultist Potion -> Play Clothesline on Slime Boss (150 HP) -> Play Strike on Slime Boss (138 HP) -> Use Energy Potion -> ... -> Play Defend -> Play Mind Blast on Acid Slime (M) (15 HP) -> Play Thunderclap -> Play Clothesline on Acid Slime (M) (3 HP)
+  Combat context: Slime Boss HP 150/150, Block 0, Intent DEBUG
+Act 2 Floor 18: 18 LLM combat decisions, first logged HP 67/80, last logged HP 40/80
+  Actions: Play Thunderclap -> Play Mind Blast on Spheric Guardian (20 HP) -> Play Shrug It Off -> Play Defend -> ... -> Play Defend -> Play Defend -> Play Strike on Spheric Guardian (12 HP) -> Play Strike on Spheric Guardian (6 HP)
+  Combat context: Spheric Guardian HP 20/20, Block 40, Intent DEBUG
+Act 2 Floor 24: 19 LLM combat decisions, first logged HP 46/80, last logged HP 8/80
+  Actions: Play Clothesline on Book of Stabbing (169 HP) -> Play Thunderclap -> Play True Grit+ -> Select Bash+ -> ... -> Play Clothesline on Book of Stabbing (56 HP) -> Play Flame Barrier -> Play Battle Trance -> Play Blood for Blood+ on Book of Stabbing (21 HP)
+  Combat context: Book of Stabbing HP 169/169, Block 0, Intent DEBUG
+Act 2 Floor 25: 13 LLM combat decisions, first logged HP 14/80, last logged HP 16/80
+  Actions: Play Mind Blast on Chosen (98 HP) -> Play Flame Barrier -> End turn -> Play Strike+ on Chosen (69 HP) -> ... -> Play Strike+ on Chosen (38 HP) -> Play Bash+ on Chosen (26 HP) -> Play Strike+ on Chosen (19 HP) -> Play Strike+ on Chosen (9 HP)
+  Combat context: Chosen HP 98/98, Block 0, Intent DEBUG
+Act 2 Floor 27: 15 LLM combat decisions, first logged HP 32/90, last logged HP 25/90
+  Actions: Play Thunderclap -> Play Clothesline on Cultist (48 HP) -> Play Strike+ on Cultist (47 HP) -> Play Flame Barrier -> ... -> Play Rupture -> Play J.A.X. -> Play Strike+ on Cultist (27 HP) -> Play Bash+ on Cultist (12 HP)
+  Combat context: Cultist HP 56/56, Block 0, Intent DEBUG | Cultist HP 52/52, Block 0, Intent DEBUG | Cultist HP 51/51, Block 0, Intent DEBUG
+Act 2 Floor 28: 22 LLM combat decisions, first logged HP 31/90, last logged HP 12/90
+  Actions: Play Mind Blast on Chosen (100 HP) -> Play Strike+ on Chosen (77 HP) -> Play Shrug It Off -> Play Battle Trance -> ... -> Select Dazed -> Play Thunderclap -> Play Bash+ on Chosen (36 HP) -> Play Blood for Blood+ on Chosen (20 HP)
+  Combat context: Cultist HP 51/51, Block 0, Intent DEBUG | Chosen HP 100/100, Block 0, Intent DEBUG
+Act 2 Floor 30: 6 LLM combat decisions, first logged HP 18/90, last logged HP 20/90
+  Actions: Play Battle Trance -> Play Inflame+ -> Play Fiend Fire+ on Snecko (125 HP) -> Play Bash+ on Snecko (42 HP) -> Play Flame Barrier -> Play Blood for Blood+ on Snecko (25 HP)
+  Combat context: Snecko HP 125/125, Block 0, Intent DEBUG
+Act 2 Floor 31: 19 LLM combat decisions, first logged HP 26/90, last logged HP 25/90
+  Actions: Play Battle Trance -> Play Thunderclap -> Play Clothesline on Cultist (46 HP) -> Play Strike+ on Cultist (28 HP) -> ... -> Play Feel No Pain -> Play Defend+ -> Play Bash+ on Cultist (21 HP) -> Play Strike+ on Cultist (9 HP)
+  Combat context: Cultist HP 50/50, Block 0, Intent DEBUG | Cultist HP 50/50, Block 0, Intent DEBUG | Cultist HP 50/50, Block 0, Intent DEBUG
+Act 2 Floor 33: 41 LLM combat decisions, first logged HP 58/90, last logged HP 6/90
+  Actions: Play Battle Trance -> Play Shrug It Off -> Play Bash+ on The Champ (440 HP) -> Play Strike+ on The Champ (430 HP) -> ... -> Play Strike+ on The Champ (144 HP) -> Play Dropkick on The Champ (127 HP) -> Play Strike+ on The Champ (114 HP) -> End turn
+  Combat context: The Champ HP 440/440, Block 0, Intent DEBUG
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 8 | HP 16/90 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Strike+, Shrug It Off+, Impervious, J.A.X., Feel No Pain, Mind Blast
+  Enemies: The Champ HP 211/440, Block 0, Intent BUFF
+  Chosen: Play Mind Blast on The Champ (211 HP)
+  Alternatives: Play Strike+ on The Champ (211 HP) | Play Shrug It Off+ | Play Impervious | Play Feel No Pain | Play Mind Blast on The Champ (211 HP) | End turn
+
+Turn 8 | HP 16/90 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Strike+, Shrug It Off+, Impervious, J.A.X., Feel No Pain, Mind Blast
+  Enemies: The Champ HP 211/440, Block 0, Intent BUFF
+  Chosen: Play Strike+ on The Champ (198 HP)
+  Alternatives: Play Strike+ on The Champ (198 HP) | Play Shrug It Off+ | Play Feel No Pain | End turn
+
+Turn 9 | HP 16/90 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Thunderclap, Shrug It Off, True Grit+, Defend+, Pommel Strike
+  Enemies: The Champ HP 181/440, Block 0, Intent ATTACK
+  Chosen: Play Pommel Strike on The Champ (181 HP)
+  Alternatives: Play Thunderclap | Play Shrug It Off | Play True Grit+ | Play Defend+ | Play Pommel Strike on The Champ (181 HP) | End turn
+
+Turn 9 | HP 16/90 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Thunderclap, Shrug It Off, True Grit+, Defend+, Shrug It Off+
+  Enemies: The Champ HP 164/440, Block 0, Intent ATTACK
+  Chosen: Play Shrug It Off
+  Alternatives: Play Thunderclap | Play Shrug It Off | Play True Grit+ | Play Defend+ | Play Shrug It Off+ | End turn
+
+Turn 9 | HP 16/90 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Thunderclap, Shrug It Off, True Grit+, Defend+, Shrug It Off+
+  Enemies: The Champ HP 164/440, Block 0, Intent ATTACK
+  Chosen: Play Defend+
+  Alternatives: Play Thunderclap | Play True Grit+ | Play Defend+ | Play Shrug It Off+ | Play Clothesline on The Champ (164 HP) | End turn
+
+Turn 9 | HP 16/90 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Thunderclap, Shrug It Off, True Grit+, Defend+, Shrug It Off+
+  Enemies: The Champ HP 164/440, Block 0, Intent ATTACK
+  Chosen: Play True Grit+
+  Alternatives: Play Thunderclap | Play True Grit+ | Play Shrug It Off+ | End turn
+
+Turn 9 | HP 16/90 | Block 25 | Energy 0 | HAND_SELECT_DECISION
+  Hand: Thunderclap, Shrug It Off+, Clothesline
+  Enemies: The Champ HP 164/440, Block 0, Intent ATTACK
+  Chosen: Select Thunderclap
+  Alternatives: Select Thunderclap | Select Shrug It Off+ | Select Clothesline
+
+Turn 10 | HP 6/90 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Strike+, Strike+, J.A.X., Dropkick, Strike+
+  Enemies: The Champ HP 161/440, Block 0, Intent ATTACK
+  Chosen: Play Strike+ on The Champ (161 HP)
+  Alternatives: Play Strike+ on The Champ (161 HP) | Play Strike+ on The Champ (161 HP) | Play J.A.X. | Play Dropkick on The Champ (161 HP) | Play Strike+ on The Champ (161 HP) | End turn
+
+Turn 10 | HP 6/90 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Strike+, J.A.X., Dropkick, Strike+
+  Enemies: The Champ HP 144/440, Block 0, Intent ATTACK
+  Chosen: Play Strike+ on The Champ (144 HP)
+  Alternatives: Play Strike+ on The Champ (144 HP) | Play J.A.X. | Play Dropkick on The Champ (144 HP) | Play Strike+ on The Champ (144 HP) | End turn
+
+Turn 10 | HP 6/90 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Strike+, J.A.X., Dropkick, Strike+
+  Enemies: The Champ HP 144/440, Block 0, Intent ATTACK
+  Chosen: Play Dropkick on The Champ (127 HP)
+  Alternatives: Play J.A.X. | Play Dropkick on The Champ (127 HP) | Play Strike+ on The Champ (127 HP) | End turn
+
+Turn 10 | HP 6/90 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Strike+, J.A.X., Dropkick, Strike+
+  Enemies: The Champ HP 144/440, Block 0, Intent ATTACK
+  Chosen: Play Strike+ on The Champ (114 HP)
+  Alternatives: Play J.A.X. | Play Strike+ on The Champ (114 HP) | End turn
+
+Turn 10 | HP 6/90 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Strike+, J.A.X., Dropkick, Strike+
+  Enemies: The Champ HP 144/440, Block 0, Intent ATTACK
+  Chosen: End turn
+  Alternatives: Play J.A.X. | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.
+# RUN48+ CAUSAL ATTRIBUTION (controller and verifier audit)
+Events of interest: 172; showing 20.
+These records identify WHO proposed or changed a plan, not whether the change was objectively good. A verifier substitution must NOT be attributed to the original acting LLM.
+A queued-target invalidation is a controller safety decision; evaluate executed ACTION records and later states before inferring HP impact.
+If a counterfactual requires unknown intents, future draws or hidden card interactions, label it uncertain rather than guaranteed.
+Audit 1: {"source": "CONTROLLER", "event_type": "RUN48_FIRST_PASS_PLAN_REJECTED", "act": 1, "floor": 1, "reason": "plan exceeds current energy without a known source", "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 2: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_REJECTED", "act": 1, "floor": 1, "reason": "actions scheduled after End turn", "original_actor_plan": ["Play Mind Blast on Cultist (55 HP)"], "replacement_plan": ["Play Strike on Cultist (55 HP)", "End turn", "Play Defend"], "bound_actions": null, "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 3: {"source": "VERIFIER", "act": 1, "floor": 1, "original_actor_plan": ["Play Mind Blast on Cultist (55 HP)"], "verifier_replaced": false, "replacement_plan": null, "final_action": "Play Mind Blast on Cultist (55 HP)", "parse_error": "ValueError: Run-48 verifier feasibility gate: actions scheduled after End turn"}
+Audit 4: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_REJECTED", "act": 1, "floor": 1, "reason": "plan exceeds current energy without a known source", "original_actor_plan": ["Play Strike on Cultist (48 HP)", "End turn"], "replacement_plan": ["Play Strike on Cultist (48 HP)", "Play Strike on Cultist (48 HP)", "End turn"], "bound_actions": null, "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 5: {"source": "VERIFIER", "act": 1, "floor": 1, "original_actor_plan": ["Play Strike on Cultist (48 HP)", "End turn"], "verifier_replaced": false, "replacement_plan": null, "final_action": "Play Strike on Cultist (48 HP)", "parse_error": "ValueError: Run-48 verifier feasibility gate: plan exceeds current energy without a known source"}
+Audit 6: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 2, "floor": 33, "reason": null, "original_actor_plan": ["Play J.A.X.", "End turn"], "replacement_plan": null, "bound_actions": [{"description": "End turn", "signature": "end turn"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 7: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 2, "floor": 33, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "End turn", "signature": "end turn"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 8: {"source": "VERIFIER", "act": 2, "floor": 33, "original_actor_plan": ["Play J.A.X.", "End turn"], "verifier_replaced": true, "replacement_plan": [{"description": "End turn", "signature": "end turn"}], "final_action": "End turn", "parse_error": null}
+Audit 9: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 2, "floor": 33, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Defend+", "signature": "play defend+", "card_effect_profile": {"name": "Defend+", "id": "Defend_R", "type": "SKILL", "upgrades": 1, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "f628823e-6125-4b4a-b562-176e318aed7e"}, "candidate_count": 2, "selected_command": "PLAY 1", "match_reason": "exact original card instance and target"}
+Audit 10: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_REJECTED", "act": 2, "floor": 33, "reason": "same physical hand card scheduled more than once", "original_actor_plan": ["Play Blood for Blood+ on The Champ (282 HP)", "Play Shrug It Off"], "replacement_plan": ["Play Blood for Blood+ on The Champ (282 HP)", "Play Strike+ on The Champ (282 HP)", "Play Strike+ on The Champ (282 HP)", "Play Strike+ on The Champ (282 HP)", "Play Shrug It Off"], "bound_actions": null, "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 11: {"source": "VERIFIER", "act": 2, "floor": 33, "original_actor_plan": ["Play Blood for Blood+ on The Champ (282 HP)", "Play Shrug It Off"], "verifier_replaced": false, "replacement_plan": null, "final_action": "Play Blood for Blood+ on The Champ (282 HP)", "parse_error": "ValueError: Run-48 verifier feasibility gate: same physical hand card scheduled more than once"}
+Audit 12: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 2, "floor": 33, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Strike+ on The Champ (262 HP)", "signature": "play strike+ on the champ", "target_slot": 0, "target_name": "The Champ", "target_max_hp": 440, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Champ", "card_effect_profile": {"name": "Strike+", "id": "Strike_R", "type": "ATTACK", "upgrades": 1, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "0fb2a8bc-8d02-4639-ba78-7d7af785335b"}, "candidate_count": 2, "selected_command": "PLAY 1 0", "match_reason": "exact original card instance and target"}
+Audit 13: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 2, "floor": 33, "reason": null, "original_actor_plan": ["Play Clothesline on The Champ (242 HP)", "Play Strike+ on The Champ (242 HP)", "Play Strike+ on The Champ (242 HP)"], "replacement_plan": null, "bound_actions": [{"description": "Play Clothesline on The Champ (242 HP)", "signature": "play clothesline on the champ", "target_slot": 0, "target_name": "The Champ", "target_max_hp": 440, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Champ"}, {"description": "Play Strike+ on The Champ (242 HP)", "signature": "play strike+ on the champ", "target_slot": 0, "target_name": "The Champ", "target_max_hp": 440, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Champ"}, {"description": "Play Metallicize", "signature": "play metallicize"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 14: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 2, "floor": 33, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Clothesline on The Champ (242 HP)", "signature": "play clothesline on the champ", "target_slot": 0, "target_name": "The Champ", "target_max_hp": 440, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Champ", "card_effect_profile": {"name": "Clothesline", "id": "Clothesline", "type": "ATTACK", "upgrades": 0, "cost": 2, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "a27d1b23-a0a7-4ef6-a991-0136e10ead9f"}, {"description": "Play Strike+ on The Champ (242 HP)", "signature": "play strike+ on the champ", "target_slot": 0, "target_name": "The Champ", "target_max_hp": 440, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Champ", "card_effect_profile": {"name": "Strike+", "id": "Strike_R", "type": "ATTACK", "upgrades": 1, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "36d5ca86-3d9b-4b13-b45c-a70148b8e521"}, {"description": "Play Metallicize", "signature": "play metallicize", "card_effect_profile": {"name": "Metallicize", "id": "Metallicize", "type": "POWER", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "c6fd69db-930a-43cb-9d24-d4af418886c0"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 15: {"source": "VERIFIER", "act": 2, "floor": 33, "original_actor_plan": ["Play Clothesline on The Champ (242 HP)", "Play Strike+ on The Champ (242 HP)", "Play Strike+ on The Champ (242 HP)"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Clothesline on The Champ (242 HP)", "signature": "play clothesline on the champ", "target_slot": 0, "target_name": "The Champ", "target_max_hp": 440, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Champ", "card_effect_profile": {"name": "Clothesline", "id": "Clothesline", "type": "ATTACK", "upgrades": 0, "cost": 2, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "a27d1b23-a0a7-4ef6-a991-0136e10ead9f"}, {"description": "Play Strike+ on The Champ (242 HP)", "signature": "play strike+ on the champ", "target_slot": 0, "target_name": "The Champ", "target_max_hp": 440, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Champ", "card_effect_profile": {"name": "Strike+", "id": "Strike_R", "type": "ATTACK", "upgrades": 1, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "36d5ca86-3d9b-4b13-b45c-a70148b8e521"}, {"description": "Play Metallicize", "signature": "play metallicize", "card_effect_profile": {"name": "Metallicize", "id": "Metallicize", "type": "POWER", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "c6fd69db-930a-43cb-9d24-d4af418886c0"}], "final_action": "Play Clothesline on The Champ (242 HP)", "parse_error": null}
+Audit 16: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 2, "floor": 33, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Strike+ on The Champ (242 HP)", "signature": "play strike+ on the champ", "target_slot": 0, "target_name": "The Champ", "target_max_hp": 440, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Champ", "card_effect_profile": {"name": "Strike+", "id": "Strike_R", "type": "ATTACK", "upgrades": 1, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "36d5ca86-3d9b-4b13-b45c-a70148b8e521"}, "candidate_count": 2, "selected_command": "PLAY 2 0", "match_reason": "exact original card instance and target"}
+Audit 17: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 2, "floor": 33, "reason": null, "original_actor_plan": ["Play Rupture", "Play Battle Trance"], "replacement_plan": null, "bound_actions": [{"description": "Play Battle Trance", "signature": "play battle trance"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 18: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 2, "floor": 33, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Battle Trance", "signature": "play battle trance", "card_effect_profile": {"name": "Battle Trance", "id": "Battle Trance", "type": "SKILL", "upgrades": 0, "cost": 0, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "eebbf2b8-4170-46fd-ad80-b9bc210a7a16"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 19: {"source": "VERIFIER", "act": 2, "floor": 33, "original_actor_plan": ["Play Rupture", "Play Battle Trance"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Battle Trance", "signature": "play battle trance", "card_effect_profile": {"name": "Battle Trance", "id": "Battle Trance", "type": "SKILL", "upgrades": 0, "cost": 0, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "eebbf2b8-4170-46fd-ad80-b9bc210a7a16"}], "final_action": "Play Battle Trance", "parse_error": null}
+Audit 20: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 2, "floor": 33, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Strike+ on The Champ (161 HP)", "signature": "play strike+ on the champ", "target_slot": 0, "target_name": "The Champ", "target_max_hp": 440, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Champ", "card_effect_profile": {"name": "Strike+", "id": "Strike_R", "type": "ATTACK", "upgrades": 1, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "0014f298-1519-4a4f-add5-043fdf6eb99f"}, "candidate_count": 2, "selected_command": "PLAY 1 0", "match_reason": "exact original card instance and target"}

@@ -1,0 +1,331 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 2
+Floor reached: 23
+Score: 193
+Death reason: DEATH
+Boss: Collector
+Final keys: ruby=False, emerald=False, sapphire=False
+Final enemies: Fat Gremlin (13/13 HP), Gremlin Wizard (16/25 HP), Fat Gremlin (15/15 HP), Sneaky Gremlin (0/10 HP), Gremlin Leader (140/140 HP)
+
+# FINAL BUILD
+Deck (20 cards): Strike, Strike, Strike+, Defend, Defend, Defend, Defend, Bash, Fire Breathing, Ghostly Armor+, Reckless Charge, Shrug It Off, Shrug It Off, Pummel, Disarm, Demon Form, Armaments, Inflame, Uppercut, Burning Pact
+Relics: Burning Blood, Neow's Lament, Regal Pillow, Sundial, Runic Pyramid
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 80/80 | Gold 99 | NEOW_BLESSING
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Enemies in your next three combats have 1 HP ]
+  Alternatives: [ Remove a Card from your deck ] | [ Enemies in your next three combats have 1 HP ] | [ Obtain a Curse Choose a rare colorless Card to obtain ] | [ Lose your starting Relic Obtain a random boss Relic ]
+
+Act 1 Floor 0 | HP 80/80 | Gold 99 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=6
+  Alternatives: x=0 | x=1 | x=4 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 80/80 | Gold 116 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Fire Breathing
+  Alternatives: Take Blood for Blood | Take Spot Weakness | Take Fire Breathing | Skip this card reward
+
+Act 1 Floor 2 | HP 80/80 | Gold 132 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Ghostly Armor
+  Alternatives: Take Heavy Blade | Take Anger | Take Ghostly Armor | Skip this card reward
+
+Act 1 Floor 3 | HP 80/80 | Gold 132 | EVENT_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Enter] Upgrade 2 random cards. Lose 16 HP.
+  Alternatives: [Enter] Upgrade 2 random cards. Lose 16 HP. | [Leave]
+
+Act 1 Floor 4 | HP 64/80 | Gold 132 | SHOP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Reckless Charge for 78 gold
+  Alternatives: Buy card removal for 75 gold | Buy Reckless Charge for 78 gold | Buy Entrench for 70 gold | Buy Dark Embrace for 39 gold | Buy Enlightenment for 89 gold | Buy potion Energy Potion for 52 gold | Buy potion Speed Potion for 51 gold | Buy potion Speed Potion for 51 gold | Leave the merchant
+
+Act 1 Floor 4 | HP 64/80 | Gold 54 | SHOP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy potion Energy Potion for 52 gold
+  Alternatives: Buy Dark Embrace for 39 gold | Buy potion Energy Potion for 52 gold | Buy potion Speed Potion for 51 gold | Buy potion Speed Potion for 51 gold | Leave the merchant
+
+Act 1 Floor 5 | HP 65/80 | Gold 18 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Thunderclap | Take Twin Strike | Take Body Slam | Skip this card reward
+
+Act 1 Floor 6 | HP 65/80 | Gold 18 | REST_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 7 | HP 38/80 | Gold 51 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Twin Strike | Take Armaments | Take Sword Boomerang | Skip this card reward
+
+Act 1 Floor 8 | HP 38/80 | Gold 37 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shrug It Off
+  Alternatives: Take Sword Boomerang | Take True Grit | Take Shrug It Off | Skip this card reward
+
+Act 1 Floor 9 | HP 38/80 | Gold 37 | SAPPHIRE_KEY_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take linked relic Sundial and give up the Sapphire Key
+  Alternatives: Take linked relic Sundial and give up the Sapphire Key | Take the Sapphire Key and give up Sundial
+
+Act 1 Floor 10 | HP 28/80 | Gold 52 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shrug It Off
+  Alternatives: Take Shrug It Off | Take Fire Breathing | Take Warcry | Skip this card reward
+
+Act 1 Floor 11 | HP 28/80 | Gold 52 | EVENT_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Banana] Heal 26 HP.
+  Alternatives: [Banana] Heal 26 HP. | [Donut] Max HP +5. | [Box] Obtain a Relic. Become Cursed - Regret.
+
+Act 1 Floor 12 | HP 54/80 | Gold 52 | EVENT_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Pray] Transform a card.
+  Alternatives: [Pray] Transform a card. | [Leave]
+  Follow-up selection: Select Strike
+
+Act 1 Floor 12 | HP 54/80 | Gold 52 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 13 | HP 51/80 | Gold 68 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Disarm
+  Alternatives: Take Dual Wield | Take Wild Strike | Take Disarm | Skip this card reward
+
+Act 1 Floor 14 | HP 40/80 | Gold 84 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Sword Boomerang | Take Clash | Take Pummel | Skip this card reward
+
+Act 1 Floor 14 | HP 40/80 | Gold 84 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: x=2 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 15 | HP 40/80 | Gold 84 | REST_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 16 | HP 56/80 | Gold 181 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Demon Form
+  Alternatives: Take Bludgeon | Take Demon Form | Take Exhume | Skip this card reward
+
+Act 1 Floor 17 | HP 56/80 | Gold 181 | BOSS_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take boss relic Runic Pyramid
+  Alternatives: Take boss relic Slaver's Collar | Take boss relic Philosopher's Stone | Take boss relic Runic Pyramid | Skip all boss relics
+
+Act 2 Floor 17 | HP 80/80 | Gold 181 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=4
+  Alternatives: x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 18 | HP 34/80 | Gold 192 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Iron Wave | Take Carnage+ | Take Twin Strike | Skip this card reward
+
+Act 2 Floor 18 | HP 34/80 | Gold 192 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=4
+  Alternatives: x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 19 | HP 34/80 | Gold 192 | SHOP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Armaments for 45 gold
+  Alternatives: Buy card removal for 75 gold | Buy Pommel Strike for 46 gold | Buy Anger for 52 gold | Buy Armaments for 45 gold | Buy Seeing Red for 68 gold | Buy Inflame for 38 gold | Buy Deep Breath for 85 gold | Buy Hand of Greed for 177 gold | Buy relic Nunchaku for 149 gold | Buy relic Centennial Puzzle for 156 gold | Buy relic Strange Spoon for 156 gold | Buy potion Ancient Potion for 76 gold | Buy potion Attack Potion for 52 gold | Buy potion Essence of Steel for 73 gold | Leave the merchant
+
+Act 2 Floor 19 | HP 34/80 | Gold 147 | SHOP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Inflame for 38 gold
+  Alternatives: Buy card removal for 75 gold | Buy Pommel Strike for 46 gold | Buy Anger for 52 gold | Buy Seeing Red for 68 gold | Buy Inflame for 38 gold | Buy Deep Breath for 85 gold | Buy potion Ancient Potion for 76 gold | Buy potion Attack Potion for 52 gold | Buy potion Essence of Steel for 73 gold | Leave the merchant
+
+Act 2 Floor 19 | HP 34/80 | Gold 109 | SHOP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy card removal for 75 gold
+  Alternatives: Buy card removal for 75 gold | Buy Pommel Strike for 46 gold | Buy Anger for 52 gold | Buy Seeing Red for 68 gold | Buy Deep Breath for 85 gold | Buy potion Ancient Potion for 76 gold | Buy potion Attack Potion for 52 gold | Buy potion Essence of Steel for 73 gold | Leave the merchant
+  Follow-up selection: Select Strike
+
+Act 2 Floor 20 | HP 34/80 | Gold 34 | EVENT_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Leave]
+  Alternatives: [Rob] Obtain a Relic. Become Cursed - Shame. | [Leave]
+
+Act 2 Floor 21 | HP 25/80 | Gold 50 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Uppercut
+  Alternatives: Take Second Wind+ | Take Burning Pact | Take Uppercut | Skip this card reward
+
+Act 2 Floor 21 | HP 25/80 | Gold 50 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=5
+  Alternatives: x=3 | x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 22 | HP 25/80 | Gold 50 | SHOP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Burning Pact for 38 gold
+  Alternatives: Buy Pommel Strike for 47 gold | Buy Burning Pact for 38 gold | Leave the merchant
+
+Act 2 Floor 22 | HP 25/80 | Gold 12 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=6
+  Alternatives: x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 1 LLM combat decisions, first logged HP 80/80, last logged HP 80/80
+  Actions: Play Strike on Cultist (1 HP)
+  Combat context: Cultist HP 1/52, Block 0, Intent DEBUG
+Act 1 Floor 2: 2 LLM combat decisions, first logged HP 80/80, last logged HP 80/80
+  Actions: Play Strike on Louse (1 HP) -> Play Strike on Louse (1 HP)
+  Combat context: Louse HP 1/15, Block 0, Intent DEBUG | Louse HP 1/15, Block 0, Intent DEBUG
+Act 1 Floor 5: 3 LLM combat decisions, first logged HP 64/80, last logged HP 59/80
+  Actions: End turn -> Play Bash on Spike Slime (S) (1 HP) -> Play Strike on Acid Slime (M) (1 HP)
+  Combat context: Spike Slime (S) HP 1/10, Block 0, Intent DEBUG | Acid Slime (M) HP 1/29, Block 0, Intent DEBUG
+Act 1 Floor 7: 33 LLM combat decisions, first logged HP 80/80, last logged HP 32/80
+  Actions: Play Strike+ on Sentry (38 HP) -> Play Strike on Sentry (42 HP) -> End turn -> Use Speed Potion -> ... -> Play Strike on Sentry (20 HP) -> Play Strike on Sentry (14 HP) -> End turn -> Play Strike+ on Sentry (8 HP)
+  Combat context: Sentry HP 42/42, Block 0, Intent DEBUG | Sentry HP 38/38, Block 0, Intent DEBUG | Sentry HP 42/42, Block 0, Intent DEBUG
+Act 1 Floor 8: 15 LLM combat decisions, first logged HP 38/80, last logged HP 32/80
+  Actions: Play Fire Breathing -> Play Strike on Looter (45 HP) -> Use Energy Potion -> Play Defend -> ... -> Play Ghostly Armor+ -> Play Strike+ on Spike Slime (M) (8 HP) -> Play Strike on Looter (30 HP) -> Play Strike on Looter (24 HP)
+  Combat context: Spike Slime (M) HP 32/32, Block 0, Intent DEBUG | Looter HP 45/45, Block 0, Intent DEBUG
+Act 1 Floor 10: 8 LLM combat decisions, first logged HP 38/80, last logged HP 22/80
+  Actions: Play Bash on Louse (12 HP) -> Play Strike on Louse (14 HP) -> Play Strike+ on Louse (8 HP) -> Play Strike on Louse (4 HP) -> End turn -> Play Reckless Charge on Louse (15 HP) -> Play Strike on Louse (8 HP) -> Play Strike on Louse (6 HP)
+  Combat context: Louse HP 14/14, Block 0, Intent DEBUG | Louse HP 12/12, Block 0, Intent DEBUG | Louse HP 15/15, Block 0, Intent DEBUG
+Act 1 Floor 13: 16 LLM combat decisions, first logged HP 54/80, last logged HP 45/80
+  Actions: Play Strike on Slaver (46 HP) -> Play Strike on Slaver (40 HP) -> End turn -> Play Bash on Slaver (34 HP) -> ... -> Play Fire Breathing -> Play Strike+ on Slaver (13 HP) -> End turn -> Play Reckless Charge on Slaver (4 HP)
+  Combat context: Slaver HP 46/46, Block 0, Intent DEBUG
+Act 1 Floor 14: 19 LLM combat decisions, first logged HP 51/80, last logged HP 34/80
+  Actions: Play Pummel on Acid Slime (L) (65 HP) -> End turn -> Play Reckless Charge on Acid Slime (L) (57 HP) -> Play Strike+ on Acid Slime (L) (50 HP) -> ... -> Play Reckless Charge on Acid Slime (M) (11 HP) -> Play Strike+ on Acid Slime (M) (3 HP) -> Play Shrug It Off -> Play Strike on Acid Slime (M) (4 HP)
+  Combat context: Acid Slime (L) HP 65/65, Block 0, Intent DEBUG
+Act 1 Floor 16: 67 LLM combat decisions, first logged HP 79/80, last logged HP 50/80
+  Actions: Play Fire Breathing -> Play Strike on The Guardian (240 HP) -> Play Strike on The Guardian (234 HP) -> End turn -> ... -> Play Bash on The Guardian (27 HP) -> Play Strike on The Guardian (19 HP) -> Play Reckless Charge on The Guardian (10 HP) -> Play Strike on The Guardian (9 HP)
+  Combat context: The Guardian HP 240/240, Block 0, Intent DEBUG
+Act 2 Floor 18: 48 LLM combat decisions, first logged HP 80/80, last logged HP 28/80
+  Actions: Play Reckless Charge on Spheric Guardian (20 HP) -> Play Strike on Spheric Guardian (20 HP) -> End turn -> Play Fire Breathing -> ... -> Play Reckless Charge on Spheric Guardian (18 HP) -> Play Strike+ on Spheric Guardian (18 HP) -> Play Strike on Spheric Guardian (11 HP) -> Play Strike on Spheric Guardian (5 HP)
+  Combat context: Spheric Guardian HP 20/20, Block 40, Intent DEBUG
+Act 2 Floor 21: 27 LLM combat decisions, first logged HP 34/80, last logged HP 19/80
+  Actions: Play Armaments -> Select Inflame -> Play Reckless Charge on Byrd (25 HP) -> Play Strike on Byrd (22 HP) -> ... -> Play Strike on Byrd (1 HP) -> Play Strike on Byrd (10 HP) -> Play Reckless Charge on Byrd (6 HP) -> Play Strike on Byrd (1 HP)
+  Combat context: Byrd HP 25/25, Block 0, Intent DEBUG | Byrd HP 31/31, Block 0, Intent DEBUG | Byrd HP 28/28, Block 0, Intent DEBUG
+Act 2 Floor 23: 10 LLM combat decisions, first logged HP 25/80, last logged HP 25/80
+  Actions: Play Reckless Charge on Sneaky Gremlin (10 HP) -> Play Pummel on Sneaky Gremlin (3 HP) -> End turn -> Play Strike+ on Gremlin Wizard (25 HP) -> ... -> Play Armaments -> Select Disarm -> Play Disarm+ on Gremlin Leader (140 HP) -> Play Defend
+  Combat context: Gremlin Wizard HP 25/25, Block 0, Intent DEBUG | Sneaky Gremlin HP 10/10, Block 0, Intent DEBUG | Gremlin Leader HP 140/140, Block 0, Intent DEBUG
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 1 | HP 25/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Burning Pact, Reckless Charge, Shrug It Off, Ghostly Armor+, Pummel
+  Enemies: Gremlin Wizard HP 25/25, Block 0, Intent DEBUG | Sneaky Gremlin HP 10/10, Block 0, Intent DEBUG | Gremlin Leader HP 140/140, Block 0, Intent DEBUG
+  Chosen: Play Reckless Charge on Sneaky Gremlin (10 HP)
+  Alternatives: Play Burning Pact | Play Reckless Charge on Gremlin Wizard (25 HP) | Play Reckless Charge on Sneaky Gremlin (10 HP) | Play Reckless Charge on Gremlin Leader (140 HP) | Play Shrug It Off | Play Ghostly Armor+ | Play Pummel on Gremlin Wizard (25 HP) | Play Pummel on Sneaky Gremlin (10 HP) | Play Pummel on Gremlin Leader (140 HP) | End turn
+
+Turn 1 | HP 25/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Burning Pact, Shrug It Off, Ghostly Armor+, Pummel
+  Enemies: Gremlin Wizard HP 25/25, Block 0, Intent UNKNOWN | Sneaky Gremlin HP 3/10, Block 0, Intent ATTACK | Gremlin Leader HP 140/140, Block 0, Intent DEFEND_BUFF
+  Chosen: Play Pummel on Sneaky Gremlin (3 HP)
+  Alternatives: Play Burning Pact | Play Shrug It Off | Play Ghostly Armor+ | Play Pummel on Gremlin Wizard (25 HP) | Play Pummel on Sneaky Gremlin (3 HP) | Play Pummel on Gremlin Leader (140 HP) | End turn
+
+Turn 1 | HP 25/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Burning Pact, Shrug It Off, Ghostly Armor+, Pummel
+  Enemies: Gremlin Wizard HP 25/25, Block 0, Intent UNKNOWN | Sneaky Gremlin HP 3/10, Block 0, Intent ATTACK | Gremlin Leader HP 140/140, Block 0, Intent DEFEND_BUFF
+  Chosen: End turn
+  Alternatives: Play Burning Pact | Play Shrug It Off | Play Ghostly Armor+ | End turn
+
+Turn 2 | HP 25/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Burning Pact, Shrug It Off, Strike, Defend, Defend, Defend, Strike+
+  Enemies: Gremlin Wizard HP 25/25, Block 6, Intent UNKNOWN | Gremlin Leader HP 140/140, Block 0, Intent UNKNOWN
+  Chosen: Play Strike+ on Gremlin Wizard (25 HP)
+  Alternatives: Play Burning Pact | Play Shrug It Off | Play Strike on Gremlin Wizard (25 HP) | Play Strike on Gremlin Leader (140 HP) | Play Defend | Play Defend | Play Defend | Play Strike+ on Gremlin Wizard (25 HP) | Play Strike+ on Gremlin Leader (140 HP) | End turn
+
+Turn 2 | HP 25/80 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Burning Pact, Shrug It Off, Strike, Defend, Defend, Defend
+  Enemies: Gremlin Wizard HP 22/25, Block 0, Intent UNKNOWN | Gremlin Leader HP 140/140, Block 0, Intent UNKNOWN
+  Chosen: Play Strike on Gremlin Wizard (22 HP)
+  Alternatives: Play Burning Pact | Play Shrug It Off | Play Strike on Gremlin Wizard (22 HP) | Play Strike on Gremlin Leader (140 HP) | Play Defend | Play Defend | Play Defend | End turn
+
+Turn 2 | HP 25/80 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Burning Pact, Shrug It Off, Strike, Defend, Defend, Defend
+  Enemies: Gremlin Wizard HP 22/25, Block 0, Intent UNKNOWN | Gremlin Leader HP 140/140, Block 0, Intent UNKNOWN
+  Chosen: Play Shrug It Off
+  Alternatives: Play Burning Pact | Play Shrug It Off | Play Defend | Play Defend | Play Defend | End turn
+
+Turn 3 | HP 25/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Burning Pact, Defend, Defend, Defend, Fire Breathing, Demon Form, Inflame, Armaments, Disarm, Defend
+  Enemies: Fat Gremlin HP 13/13, Block 0, Intent ATTACK_DEBUFF | Gremlin Wizard HP 16/25, Block 0, Intent ATTACK | Fat Gremlin HP 15/15, Block 0, Intent ATTACK_DEBUFF | Gremlin Leader HP 140/140, Block 0, Intent ATTACK
+  Chosen: Play Armaments
+  Alternatives: Play Burning Pact | Play Defend | Play Defend | Play Defend | Play Fire Breathing | Play Demon Form | Play Inflame | Play Armaments | Play Disarm on Fat Gremlin (13 HP) | Play Disarm on Gremlin Wizard (16 HP) | Play Disarm on Fat Gremlin (15 HP) | Play Disarm on Gremlin Leader (140 HP) | Play Defend | End turn
+
+Turn 3 | HP 25/80 | Block 5 | Energy 2 | HAND_SELECT_DECISION
+  Hand: Burning Pact, Defend, Defend, Defend, Fire Breathing, Demon Form, Inflame, Disarm, Defend
+  Enemies: Fat Gremlin HP 13/13, Block 0, Intent ATTACK_DEBUFF | Gremlin Wizard HP 16/25, Block 0, Intent ATTACK | Fat Gremlin HP 15/15, Block 0, Intent ATTACK_DEBUFF | Gremlin Leader HP 140/140, Block 0, Intent ATTACK
+  Chosen: Select Disarm
+  Alternatives: Select Burning Pact | Select Defend | Select Defend | Select Defend | Select Fire Breathing | Select Demon Form | Select Inflame | Select Disarm | Select Defend
+
+Turn 3 | HP 25/80 | Block 5 | Energy 2 | COMBAT_DECISION
+  Hand: Burning Pact, Defend, Defend, Defend, Fire Breathing, Demon Form, Inflame, Defend, Disarm+
+  Enemies: Fat Gremlin HP 13/13, Block 0, Intent ATTACK_DEBUFF | Gremlin Wizard HP 16/25, Block 0, Intent ATTACK | Fat Gremlin HP 15/15, Block 0, Intent ATTACK_DEBUFF | Gremlin Leader HP 140/140, Block 0, Intent ATTACK
+  Chosen: Play Disarm+ on Gremlin Leader (140 HP)
+  Alternatives: Play Burning Pact | Play Defend | Play Defend | Play Defend | Play Fire Breathing | Play Inflame | Play Defend | Play Disarm+ on Fat Gremlin (13 HP) | Play Disarm+ on Gremlin Wizard (16 HP) | Play Disarm+ on Fat Gremlin (15 HP) | Play Disarm+ on Gremlin Leader (140 HP) | End turn
+
+Turn 3 | HP 25/80 | Block 5 | Energy 1 | COMBAT_DECISION
+  Hand: Burning Pact, Defend, Defend, Defend, Fire Breathing, Demon Form, Inflame, Defend
+  Enemies: Fat Gremlin HP 13/13, Block 0, Intent ATTACK_DEBUFF | Gremlin Wizard HP 16/25, Block 0, Intent ATTACK | Fat Gremlin HP 15/15, Block 0, Intent ATTACK_DEBUFF | Gremlin Leader HP 140/140, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Burning Pact | Play Defend | Play Defend | Play Defend | Play Fire Breathing | Play Inflame | Play Defend | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.

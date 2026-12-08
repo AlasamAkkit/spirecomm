@@ -1,0 +1,209 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 1
+Floor reached: 7
+Score: 59
+Death reason: DEATH
+Boss: Slime Boss
+Final keys: ruby=False, emerald=False, sapphire=False
+Final enemies: Lagavulin (17/115 HP)
+
+# FINAL BUILD
+Deck (16 cards): Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Fire Breathing, Reckless Charge, Shockwave+, Inflame, Flame Barrier
+Relics: Burning Blood, Golden Idol
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Obtain 100 Gold ]
+  Alternatives: [ Transform a Card ] | [ Obtain 100 Gold ] | [ Obtain a Curse Transform 2 Cards ] | [ Lose your starting Relic Obtain a random boss Relic ]
+
+Act 1 Floor 0 | HP 72/80 | Gold 199 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=0 | x=1 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 60/80 | Gold 215 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Fire Breathing
+  Alternatives: Take Fire Breathing | Take Wild Strike | Take True Grit | Skip this card reward
+
+Act 1 Floor 2 | HP 60/80 | Gold 215 | EVENT_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Take] Obtain Golden Idol. Trigger a trap.
+  Alternatives: [Take] Obtain Golden Idol. Trigger a trap. | [Leave]
+
+Act 1 Floor 2 | HP 60/80 | Gold 215 | EVENT_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Hide] Lose 6 Max HP.
+  Alternatives: [Outrun] Become Cursed - Injury. | [Smash] Take 20 Damage. | [Hide] Lose 6 Max HP.
+
+Act 1 Floor 3 | HP 60/74 | Gold 215 | EVENT_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Banana] Heal 24 HP.
+  Alternatives: [Banana] Heal 24 HP. | [Donut] Max HP +5. | [Box] Obtain a Relic. Become Cursed - Regret.
+
+Act 1 Floor 4 | HP 74/74 | Gold 215 | SHOP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Reckless Charge for 74 gold
+  Alternatives: Buy card removal for 75 gold | Buy Reckless Charge for 74 gold | Buy Body Slam for 54 gold | Buy Shockwave for 74 gold | Buy Infernal Blade for 80 gold | Buy Inflame for 39 gold | Buy Forethought for 83 gold | Buy Transmutation for 191 gold | Buy relic Strawberry for 143 gold | Buy relic Frozen Eye for 147 gold | Buy potion Colorless Potion for 50 gold | Buy potion Liquid Bronze for 76 gold | Buy potion Elixir for 78 gold | Leave the merchant
+
+Act 1 Floor 4 | HP 74/74 | Gold 141 | SHOP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Shockwave for 74 gold
+  Alternatives: Buy card removal for 75 gold | Buy Body Slam for 54 gold | Buy Shockwave for 74 gold | Buy Infernal Blade for 80 gold | Buy Inflame for 39 gold | Buy Forethought for 83 gold | Buy potion Colorless Potion for 50 gold | Buy potion Liquid Bronze for 76 gold | Buy potion Elixir for 78 gold | Leave the merchant
+
+Act 1 Floor 4 | HP 74/74 | Gold 67 | SHOP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Inflame for 39 gold
+  Alternatives: Buy Body Slam for 54 gold | Buy Inflame for 39 gold | Buy potion Colorless Potion for 50 gold | Leave the merchant
+
+Act 1 Floor 5 | HP 74/74 | Gold 43 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Flame Barrier
+  Alternatives: Take Flame Barrier | Take Disarm | Take Body Slam | Skip this card reward
+
+Act 1 Floor 6 | HP 74/74 | Gold 43 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: smith: Upgrade one card; usually opens a GRID selection.
+  Alternatives: rest | smith | recall
+  Follow-up selection: Select Shockwave
+
+Act 1 Floor 6 | HP 74/74 | Gold 43 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=2 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 9 LLM combat decisions, first logged HP 72/80, last logged HP 54/80
+  Actions: Play Strike on Jaw Worm (42 HP) -> Play Strike on Jaw Worm (36 HP) -> Play Defend -> Play Bash on Jaw Worm (30 HP) -> ... -> Play Defend -> Play Strike on Jaw Worm (13 HP) -> Play Strike on Jaw Worm (10 HP) -> Play Strike on Jaw Worm (1 HP)
+  Combat context: Jaw Worm HP 42/42, Block 0, Intent DEBUG
+Act 1 Floor 5: 13 LLM combat decisions, first logged HP 74/74, last logged HP 70/74
+  Actions: Play Shockwave -> Play Defend -> End turn -> Play Strike on Acid Slime (S) (10 HP) -> ... -> Use Weak Potion on Spike Slime (M) -> Play Inflame -> Play Strike on Spike Slime (M) (13 HP) -> Play Strike on Spike Slime (M) (1 HP)
+  Combat context: Acid Slime (S) HP 10/10, Block 0, Intent DEBUG | Spike Slime (M) HP 32/32, Block 0, Intent DEBUG
+Act 1 Floor 7: 32 LLM combat decisions, first logged HP 74/74, last logged HP 3/74
+  Actions: Play Reckless Charge on Lagavulin (115 HP) -> Play Strike on Lagavulin (115 HP) -> Play Strike on Lagavulin (110 HP) -> Use Weak Potion on Lagavulin -> ... -> Play Defend -> Play Strike on Lagavulin (29 HP) -> Play Strike on Lagavulin (25 HP) -> Play Strike on Lagavulin (21 HP)
+  Combat context: Lagavulin HP 115/115, Block 8, Intent DEBUG
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 8 | HP 39/74 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Bash, Strike, Inflame, Strike, Defend
+  Enemies: Lagavulin HP 59/115, Block 0, Intent ATTACK
+  Chosen: Play Bash on Lagavulin (59 HP)
+  Alternatives: Play Bash on Lagavulin (59 HP) | Play Strike on Lagavulin (59 HP) | Play Inflame | Play Strike on Lagavulin (59 HP) | Play Defend | End turn
+
+Turn 8 | HP 39/74 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Strike, Inflame, Strike, Defend
+  Enemies: Lagavulin HP 53/115, Block 0, Intent ATTACK
+  Chosen: Play Strike on Lagavulin (53 HP)
+  Alternatives: Play Strike on Lagavulin (53 HP) | Play Inflame | Play Strike on Lagavulin (53 HP) | Play Defend | End turn
+
+Turn 9 | HP 19/74 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Shockwave+, Strike, Reckless Charge, Defend, Strike
+  Enemies: Lagavulin HP 50/115, Block 0, Intent ATTACK
+  Chosen: Play Shockwave+
+  Alternatives: Play Shockwave+ | Play Strike on Lagavulin (50 HP) | Play Reckless Charge on Lagavulin (50 HP) | Play Defend | Play Strike on Lagavulin (50 HP) | End turn
+
+Turn 9 | HP 19/74 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Strike, Reckless Charge, Defend, Strike
+  Enemies: Lagavulin HP 50/115, Block 0, Intent ATTACK
+  Chosen: Play Reckless Charge on Lagavulin (50 HP)
+  Alternatives: Play Strike on Lagavulin (50 HP) | Play Reckless Charge on Lagavulin (50 HP) | Play Defend | Play Strike on Lagavulin (50 HP) | End turn
+
+Turn 9 | HP 19/74 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Strike, Reckless Charge, Defend, Strike
+  Enemies: Lagavulin HP 50/115, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Strike on Lagavulin (43 HP) | Play Defend | Play Strike on Lagavulin (43 HP) | End turn
+
+Turn 10 | HP 7/74 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Dazed, Defend, Defend, Reckless Charge, Defend
+  Enemies: Lagavulin HP 40/115, Block 0, Intent STRONG_DEBUFF
+  Chosen: Play Reckless Charge on Lagavulin (40 HP)
+  Alternatives: Play Defend | Play Defend | Play Reckless Charge on Lagavulin (40 HP) | Play Defend | End turn
+
+Turn 10 | HP 7/74 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Dazed, Defend, Defend, Defend
+  Enemies: Lagavulin HP 33/115, Block 0, Intent STRONG_DEBUFF
+  Chosen: End turn
+  Alternatives: Play Defend | Play Defend | Play Defend | End turn
+
+Turn 11 | HP 7/74 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Defend, Bash, Inflame, Strike, Flame Barrier
+  Enemies: Lagavulin HP 36/115, Block 0, Intent ATTACK
+  Chosen: Play Flame Barrier
+  Alternatives: Play Defend | Play Bash on Lagavulin (36 HP) | Play Inflame | Play Strike on Lagavulin (36 HP) | Play Flame Barrier | End turn
+
+Turn 11 | HP 7/74 | Block 9 | Energy 1 | COMBAT_DECISION
+  Hand: Defend, Bash, Inflame, Strike
+  Enemies: Lagavulin HP 36/115, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Defend | Play Inflame | Play Strike on Lagavulin (36 HP) | End turn
+
+Turn 12 | HP 3/74 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Dazed, Strike, Strike, Strike, Strike
+  Enemies: Lagavulin HP 29/115, Block 0, Intent ATTACK
+  Chosen: Play Strike on Lagavulin (29 HP)
+  Alternatives: Play Strike on Lagavulin (29 HP) | Play Strike on Lagavulin (29 HP) | Play Strike on Lagavulin (29 HP) | Play Strike on Lagavulin (29 HP) | End turn
+
+Turn 12 | HP 3/74 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Dazed, Strike, Strike, Strike
+  Enemies: Lagavulin HP 25/115, Block 0, Intent ATTACK
+  Chosen: Play Strike on Lagavulin (25 HP)
+  Alternatives: Play Strike on Lagavulin (25 HP) | Play Strike on Lagavulin (25 HP) | Play Strike on Lagavulin (25 HP) | End turn
+
+Turn 12 | HP 3/74 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Dazed, Strike, Strike, Strike
+  Enemies: Lagavulin HP 25/115, Block 0, Intent ATTACK
+  Chosen: Play Strike on Lagavulin (21 HP)
+  Alternatives: Play Strike on Lagavulin (21 HP) | Play Strike on Lagavulin (21 HP) | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.
+# RUN48+ CAUSAL ATTRIBUTION (controller and verifier audit)
+Events of interest: 31; showing 20.
+These records identify WHO proposed or changed a plan, not whether the change was objectively good. A verifier substitution must NOT be attributed to the original acting LLM.
+A queued-target invalidation is a controller safety decision; evaluate executed ACTION records and later states before inferring HP impact.
+If a counterfactual requires unknown intents, future draws or hidden card interactions, label it uncertain rather than guaranteed.
+Audit 1: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 1, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Strike on Jaw Worm (42 HP)", "signature": "play strike on jaw worm", "target_slot": 0, "target_name": "Jaw Worm", "target_max_hp": 42, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "JawWorm", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "4d95459d-5d68-4451-b3c5-a7ca27bf1ee4"}, "candidate_count": 2, "selected_command": "PLAY 1 0", "match_reason": "exact original card instance and target"}
+Audit 2: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 1, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "fd1d3661-2982-4db0-9a55-428145acda8d"}, "candidate_count": 2, "selected_command": "PLAY 2", "match_reason": "exact original card instance and target"}
+Audit 3: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 1, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Strike on Jaw Worm (30 HP)", "signature": "play strike on jaw worm", "target_slot": 0, "target_name": "Jaw Worm", "target_max_hp": 42, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "JawWorm", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "3f3726f4-0251-49a5-9d3f-53cf6530ade4"}, "candidate_count": 2, "selected_command": "PLAY 1 0", "match_reason": "exact original card instance and target"}
+Audit 4: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 1, "floor": 1, "reason": null, "original_actor_plan": ["Play Bash on Jaw Worm (13 HP)", "Play Strike on Jaw Worm (13 HP)"], "replacement_plan": null, "bound_actions": [{"description": "Play Defend", "signature": "play defend"}, {"description": "Play Strike on Jaw Worm (13 HP)", "signature": "play strike on jaw worm", "target_slot": 0, "target_name": "Jaw Worm", "target_max_hp": 42, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "JawWorm"}, {"description": "Play Strike on Jaw Worm (13 HP)", "signature": "play strike on jaw worm", "target_slot": 0, "target_name": "Jaw Worm", "target_max_hp": 42, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "JawWorm"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 5: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 1, "floor": 1, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "e9582c9e-761d-44ce-a9a0-3868912abc66"}, {"description": "Play Strike on Jaw Worm (13 HP)", "signature": "play strike on jaw worm", "target_slot": 0, "target_name": "Jaw Worm", "target_max_hp": 42, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "JawWorm", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "44beb339-a4e0-4ab0-903b-86b1f1197600"}, {"description": "Play Strike on Jaw Worm (13 HP)", "signature": "play strike on jaw worm", "target_slot": 0, "target_name": "Jaw Worm", "target_max_hp": 42, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "JawWorm", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "4d95459d-5d68-4451-b3c5-a7ca27bf1ee4"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 6: {"source": "VERIFIER", "act": 1, "floor": 5, "original_actor_plan": ["Play Bash on Spike Slime (M) (25 HP)", "Play Strike on Spike Slime (M) (25 HP)"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Bash on Spike Slime (M) (25 HP)", "signature": "play bash on spike slime (m)", "target_slot": 1, "target_name": "Spike Slime (M)", "target_max_hp": 32, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "SpikeSlime_M", "card_effect_profile": {"name": "Bash", "id": "Bash", "type": "ATTACK", "upgrades": 0, "cost": 2, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "b0629387-136b-431a-85b4-1945eb40d7e7"}, {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "e9582c9e-761d-44ce-a9a0-3868912abc66"}], "final_action": "Play Bash on Spike Slime (M) (25 HP)", "parse_error": null}
+Audit 7: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 1, "floor": 5, "reason": null, "original_actor_plan": ["End turn"], "replacement_plan": null, "bound_actions": [{"description": "Use Weak Potion on Spike Slime (M)", "signature": "use weak potion on spike slime (m)"}, {"description": "End turn", "signature": "end turn"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 8: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 1, "floor": 5, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Use Weak Potion on Spike Slime (M)", "signature": "use weak potion on spike slime (m)"}, {"description": "End turn", "signature": "end turn"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 9: {"source": "VERIFIER", "act": 1, "floor": 5, "original_actor_plan": ["End turn"], "verifier_replaced": true, "replacement_plan": [{"description": "Use Weak Potion on Spike Slime (M)", "signature": "use weak potion on spike slime (m)"}, {"description": "End turn", "signature": "end turn"}], "final_action": "Use Weak Potion on Spike Slime (M)", "parse_error": null}
+Audit 10: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 5, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Strike on Spike Slime (M) (13 HP)", "signature": "play strike on spike slime (m)", "target_slot": 1, "target_name": "Spike Slime (M)", "target_max_hp": 32, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "SpikeSlime_M", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "44beb339-a4e0-4ab0-903b-86b1f1197600"}, "candidate_count": 3, "selected_command": "PLAY 1 1", "match_reason": "exact original card instance and target"}
+Audit 11: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 5, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Strike on Spike Slime (M) (13 HP)", "signature": "play strike on spike slime (m)", "target_slot": 1, "target_name": "Spike Slime (M)", "target_max_hp": 32, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "SpikeSlime_M", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "c77186b6-2d48-45dd-a32b-601022024852"}, "candidate_count": 2, "selected_command": "PLAY 2 1", "match_reason": "exact original card instance and target"}
+Audit 12: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 7, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Strike on Lagavulin (115 HP)", "signature": "play strike on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 115, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "3f3726f4-0251-49a5-9d3f-53cf6530ade4"}, "candidate_count": 2, "selected_command": "PLAY 1 0", "match_reason": "exact original card instance and target"}
+Audit 13: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 1, "floor": 7, "reason": null, "original_actor_plan": ["Play Inflame", "Play Strike on Lagavulin (107 HP)", "Play Strike on Lagavulin (107 HP)"], "replacement_plan": null, "bound_actions": [{"description": "Play Strike on Lagavulin (107 HP)", "signature": "play strike on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 115, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin"}, {"description": "Play Strike on Lagavulin (107 HP)", "signature": "play strike on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 115, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin"}, {"description": "Play Defend", "signature": "play defend"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 14: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 1, "floor": 7, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Strike on Lagavulin (107 HP)", "signature": "play strike on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 115, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "44beb339-a4e0-4ab0-903b-86b1f1197600"}, {"description": "Play Strike on Lagavulin (107 HP)", "signature": "play strike on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 115, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "4ed9a9f6-2353-449f-952c-f038d6cad811"}, {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "e9582c9e-761d-44ce-a9a0-3868912abc66"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 15: {"source": "VERIFIER", "act": 1, "floor": 7, "original_actor_plan": ["Play Inflame", "Play Strike on Lagavulin (107 HP)", "Play Strike on Lagavulin (107 HP)"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Strike on Lagavulin (107 HP)", "signature": "play strike on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 115, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "44beb339-a4e0-4ab0-903b-86b1f1197600"}, {"description": "Play Strike on Lagavulin (107 HP)", "signature": "play strike on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 115, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "4ed9a9f6-2353-449f-952c-f038d6cad811"}, {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "e9582c9e-761d-44ce-a9a0-3868912abc66"}], "final_action": "Play Strike on Lagavulin (107 HP)", "parse_error": null}
+Audit 16: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 7, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Strike on Lagavulin (97 HP)", "signature": "play strike on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 115, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "4d95459d-5d68-4451-b3c5-a7ca27bf1ee4"}, "candidate_count": 2, "selected_command": "PLAY 1 0", "match_reason": "exact original card instance and target"}
+Audit 17: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 7, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "e9582c9e-761d-44ce-a9a0-3868912abc66"}, "candidate_count": 2, "selected_command": "PLAY 1", "match_reason": "exact original card instance and target"}
+Audit 18: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 7, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Strike on Lagavulin (59 HP)", "signature": "play strike on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 115, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "3f3726f4-0251-49a5-9d3f-53cf6530ade4"}, "candidate_count": 2, "selected_command": "PLAY 1 0", "match_reason": "exact original card instance and target"}
+Audit 19: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 7, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Strike on Lagavulin (29 HP)", "signature": "play strike on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 115, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "44beb339-a4e0-4ab0-903b-86b1f1197600"}, "candidate_count": 3, "selected_command": "PLAY 2 0", "match_reason": "exact original card instance and target"}
+Audit 20: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 7, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Strike on Lagavulin (29 HP)", "signature": "play strike on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 115, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "c77186b6-2d48-45dd-a32b-601022024852"}, "candidate_count": 2, "selected_command": "PLAY 2 0", "match_reason": "exact original card instance and target"}

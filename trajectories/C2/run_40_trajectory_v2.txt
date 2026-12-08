@@ -1,0 +1,270 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 1
+Floor reached: 13
+Score: 110
+Death reason: DEATH
+Boss: Hexaghost
+Final keys: ruby=False, emerald=False, sapphire=True
+Final enemies: Gremlin Nob (16/85 HP)
+
+# FINAL BUILD
+Deck (12 cards): Ascender's Bane, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Fire Breathing+, Shrug It Off, Thunderclap
+Relics: Burning Blood, Torii, Golden Idol, Bag of Preparation
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Lose 8 Max HP Obtain a random rare Relic ]
+  Alternatives: [ Transform a Card ] | [ Max HP +8 ] | [ Lose 8 Max HP Obtain a random rare Relic ] | [ Lose your starting Relic Obtain a random boss Relic ]
+
+Act 1 Floor 0 | HP 72/72 | Gold 99 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=4 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 72/72 | Gold 118 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Fire Breathing
+  Alternatives: Take Entrench | Take Fire Breathing | Take Thunderclap | Skip this card reward
+
+Act 1 Floor 1 | HP 72/72 | Gold 118 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 2 | HP 72/72 | Gold 118 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Take] Obtain Golden Idol. Trigger a trap.
+  Alternatives: [Take] Obtain Golden Idol. Trigger a trap. | [Leave]
+
+Act 1 Floor 2 | HP 72/72 | Gold 118 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Smash] Take 18 Damage.
+  Alternatives: [Outrun] Become Cursed - Injury. | [Smash] Take 18 Damage. | [Hide] Lose 5 Max HP.
+
+Act 1 Floor 2 | HP 54/72 | Gold 118 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: x=0 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 3 | HP 54/72 | Gold 118 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Banana] Heal 24 HP.
+  Alternatives: [Banana] Heal 24 HP. | [Donut] Max HP +5. | [Box] Obtain a Relic. Become Cursed - Regret.
+
+Act 1 Floor 4 | HP 71/72 | Gold 143 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shrug It Off
+  Alternatives: Take Burning Pact | Take Cleave | Take Shrug It Off | Skip this card reward
+
+Act 1 Floor 4 | HP 71/72 | Gold 143 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 5 | HP 71/72 | Gold 143 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Purify] 50 Gold: Remove a card from your deck.
+  Alternatives: [Heal] 35 Gold: Heal 18 HP. | [Purify] 50 Gold: Remove a card from your deck. | [Leave]
+  Follow-up selection: Select Strike
+
+Act 1 Floor 5 | HP 71/72 | Gold 93 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: x=0 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 6 | HP 71/72 | Gold 93 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: smith: Upgrade one card; usually opens a GRID selection.
+  Alternatives: rest | smith | recall
+  Follow-up selection: Select Fire Breathing
+
+Act 1 Floor 6 | HP 71/72 | Gold 93 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 7 | HP 71/72 | Gold 93 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Pray] Remove a card from your deck. Lose 7 HP.
+  Alternatives: [Pray] Remove a card from your deck. Lose 7 HP. | [Leave]
+  Follow-up selection: Select Strike
+
+Act 1 Floor 7 | HP 64/72 | Gold 93 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 8 | HP 68/72 | Gold 108 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Heavy Blade | Take Body Slam | Take True Grit | Skip this card reward
+
+Act 1 Floor 9 | HP 68/72 | Gold 134 | SAPPHIRE_KEY_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take the Sapphire Key and give up Red Skull
+  Alternatives: Take linked relic Red Skull and give up the Sapphire Key | Take the Sapphire Key and give up Red Skull
+
+Act 1 Floor 10 | HP 68/72 | Gold 134 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: [Reach Inside] Lose 3 HP. 25%: Find a Relic.
+  Alternatives: [Reach Inside] Lose 3 HP. 25%: Find a Relic. | [Leave]
+
+Act 1 Floor 10 | HP 65/72 | Gold 134 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: [Deeper] Lose 4 HP. 35%: Find a Relic.
+  Alternatives: [Deeper] Lose 4 HP. 35%: Find a Relic. | [Leave]
+
+Act 1 Floor 10 | HP 61/72 | Gold 134 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: [Deeper] Lose 5 HP. 45%: Find a Relic.
+  Alternatives: [Deeper] Lose 5 HP. 45%: Find a Relic. | [Leave]
+
+Act 1 Floor 10 | HP 56/72 | Gold 134 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=1
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 11 | HP 48/72 | Gold 155 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Thunderclap
+  Alternatives: Take Thunderclap | Take Warcry | Take Heavy Blade | Skip this card reward
+
+Act 1 Floor 12 | HP 48/72 | Gold 155 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 11 LLM combat decisions, first logged HP 72/72, last logged HP 72/72
+  Actions: Play Strike on Acid Slime (S) (10 HP) -> Play Defend -> Play Defend -> Play Strike on Acid Slime (S) (4 HP) -> ... -> Play Strike on Spike Slime (M) (19 HP) -> Play Strike on Spike Slime (M) (13 HP) -> Play Strike on Spike Slime (M) (7 HP) -> Play Strike on Spike Slime (M) (1 HP)
+  Combat context: Acid Slime (S) HP 10/10, Block 0, Intent DEBUG | Spike Slime (M) HP 33/33, Block 0, Intent DEBUG
+Act 1 Floor 4: 7 LLM combat decisions, first logged HP 72/72, last logged HP 65/72
+  Actions: Use Strength Potion -> Play Strike on Louse (16 HP) -> Play Strike on Louse (8 HP) -> Play Strike on Louse (6 HP) -> Play Defend -> Play Bash on Louse (16 HP) -> Play Strike on Louse (6 HP)
+  Combat context: Louse HP 16/16, Block 0, Intent DEBUG | Louse HP 16/16, Block 0, Intent DEBUG
+Act 1 Floor 8: 10 LLM combat decisions, first logged HP 64/72, last logged HP 62/72
+  Actions: Play Strike on Jaw Worm (44 HP) -> Play Strike on Jaw Worm (38 HP) -> Play Shrug It Off -> Play Bash on Jaw Worm (32 HP) -> ... -> Play Bash on Jaw Worm (24 HP) -> Play Strike on Jaw Worm (17 HP) -> Play Strike on Jaw Worm (14 HP) -> Play Strike on Jaw Worm (5 HP)
+  Combat context: Jaw Worm HP 44/44, Block 0, Intent DEBUG
+Act 1 Floor 11: 17 LLM combat decisions, first logged HP 56/72, last logged HP 43/72
+  Actions: Play Defend -> Play Defend -> Play Shrug It Off -> Play Bash on Fungi Beast (27 HP) -> ... -> Play Strike on Spike Slime (M) (32 HP) -> Play Strike on Spike Slime (M) (26 HP) -> Play Defend -> Play Shrug It Off
+  Combat context: Fungi Beast HP 27/27, Block 0, Intent ATTACK | Spike Slime (M) HP 32/32, Block 0, Intent ATTACK_DEBUFF
+Act 1 Floor 13: 16 LLM combat decisions, first logged HP 69/72, last logged HP 26/72
+  Actions: Play Strike on Gremlin Nob (85 HP) -> Play Strike on Gremlin Nob (79 HP) -> Play Strike on Gremlin Nob (73 HP) -> Use Power Potion -> ... -> Play Defend -> Play Thunderclap -> Play Defend -> Play Shrug It Off
+  Combat context: Gremlin Nob HP 85/85, Block 0, Intent DEBUG
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 1 | HP 69/72 | Block 0 | Energy 0 | COMBAT_DECISION
+  Hand: Defend, Shrug It Off, Defend, Defend, Inflame
+  Enemies: Gremlin Nob HP 67/85, Block 0, Intent BUFF
+  Chosen: Play Inflame
+  Alternatives: Play Inflame | End turn
+
+Turn 2 | HP 69/72 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Defend, Ascender's Bane, Fire Breathing+, Thunderclap, Bash
+  Enemies: Gremlin Nob HP 67/85, Block 0, Intent ATTACK
+  Chosen: Play Thunderclap
+  Alternatives: Play Defend | Play Fire Breathing+ | Play Thunderclap | Play Bash on Gremlin Nob (67 HP) | End turn
+
+Turn 2 | HP 69/72 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Ascender's Bane, Fire Breathing+, Bash
+  Enemies: Gremlin Nob HP 61/85, Block 0, Intent ATTACK
+  Chosen: Play Bash on Gremlin Nob (61 HP)
+  Alternatives: Play Defend | Play Fire Breathing+ | Play Bash on Gremlin Nob (61 HP) | End turn
+
+Turn 3 | HP 53/72 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Defend, Strike, Defend, Strike, Fire Breathing+
+  Enemies: Gremlin Nob HP 46/85, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Strike on Gremlin Nob (46 HP)
+  Alternatives: Play Defend | Play Strike on Gremlin Nob (46 HP) | Play Defend | Play Strike on Gremlin Nob (46 HP) | Play Fire Breathing+ | End turn
+
+Turn 3 | HP 53/72 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Defend, Strike, Fire Breathing+
+  Enemies: Gremlin Nob HP 34/85, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Defend
+  Alternatives: Play Defend | Play Defend | Play Strike on Gremlin Nob (34 HP) | Play Fire Breathing+ | End turn
+
+Turn 3 | HP 53/72 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Defend, Strike, Fire Breathing+
+  Enemies: Gremlin Nob HP 34/85, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Defend
+  Alternatives: Play Defend | Play Strike on Gremlin Nob (34 HP) | Play Fire Breathing+ | End turn
+
+Turn 4 | HP 52/72 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Defend, Bash, Strike, Defend, Thunderclap
+  Enemies: Gremlin Nob HP 34/85, Block 0, Intent ATTACK
+  Chosen: Play Thunderclap
+  Alternatives: Play Defend | Play Bash on Gremlin Nob (34 HP) | Play Strike on Gremlin Nob (34 HP) | Play Defend | Play Thunderclap | End turn
+
+Turn 4 | HP 52/72 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Bash, Strike, Defend
+  Enemies: Gremlin Nob HP 25/85, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Defend | Play Bash on Gremlin Nob (25 HP) | Play Strike on Gremlin Nob (25 HP) | Play Defend | End turn
+
+Turn 4 | HP 52/72 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Bash, Strike, Defend
+  Enemies: Gremlin Nob HP 25/85, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Strike on Gremlin Nob (25 HP) | Play Defend | End turn
+
+Turn 5 | HP 26/72 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Shrug It Off, Strike, Defend, Thunderclap, Strike
+  Enemies: Gremlin Nob HP 25/85, Block 0, Intent ATTACK
+  Chosen: Play Thunderclap
+  Alternatives: Play Shrug It Off | Play Strike on Gremlin Nob (25 HP) | Play Defend | Play Thunderclap | Play Strike on Gremlin Nob (25 HP) | End turn
+
+Turn 5 | HP 26/72 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Shrug It Off, Strike, Defend, Strike
+  Enemies: Gremlin Nob HP 16/85, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Shrug It Off | Play Strike on Gremlin Nob (16 HP) | Play Defend | Play Strike on Gremlin Nob (16 HP) | End turn
+
+Turn 5 | HP 26/72 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Shrug It Off, Strike, Defend, Strike
+  Enemies: Gremlin Nob HP 16/85, Block 0, Intent ATTACK
+  Chosen: Play Shrug It Off
+  Alternatives: Play Shrug It Off | Play Strike on Gremlin Nob (16 HP) | Play Strike on Gremlin Nob (16 HP) | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.

@@ -90,3 +90,6 @@ spirecomm/runs/_local_checkpoints/
 /trajectories/C2/*
 !/trajectories/C2/README.md
 !/trajectories/C2/run_[0-9]*_trajectory_v2.txt
+
+# Keep cumulative C2 snapshot event logs local
+/spirecomm/runs/C2_through_run*/run_events_c2.jsonl

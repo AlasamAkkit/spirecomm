@@ -1,0 +1,168 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 1
+Floor reached: 5
+Score: 50
+Death reason: DEATH
+Boss: Hexaghost
+Final keys: ruby=False, emerald=False, sapphire=False
+Final enemies: Spike Slime (M) (33/33 HP), Slaver (13/49 HP)
+
+# FINAL BUILD
+Deck (14 cards): Ascender's Bane, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, True Grit, Evolve, Clothesline, Shrug It Off, Shrug It Off
+Relics: Burning Blood
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Take 21 damage Transform 2 Cards ]
+  Alternatives: [ Choose a colorless Card to obtain ] | [ Max HP +8 ] | [ Take 21 damage Transform 2 Cards ] | [ Lose your starting Relic Obtain a random boss Relic ]
+  Follow-up selection: Select Strike
+  Follow-up selection: Select Strike
+
+Act 1 Floor 0 | HP 51/80 | Gold 99 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=5
+  Alternatives: x=0 | x=1 | x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 52/80 | Gold 109 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Clothesline
+  Alternatives: Take Heavy Blade | Take Perfected Strike | Take Clothesline | Skip this card reward
+
+Act 1 Floor 2 | HP 56/80 | Gold 129 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Fire Breathing | Take True Grit | Take Clothesline | Skip this card reward
+
+Act 1 Floor 3 | HP 60/80 | Gold 139 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shrug It Off
+  Alternatives: Take Wild Strike | Take Dark Embrace | Take Shrug It Off | Skip this card reward
+
+Act 1 Floor 3 | HP 60/80 | Gold 139 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=4
+  Alternatives: x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 4 | HP 59/80 | Gold 159 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shrug It Off
+  Alternatives: Take Perfected Strike | Take True Grit | Take Shrug It Off | Skip this card reward
+
+Act 1 Floor 4 | HP 59/80 | Gold 159 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=4
+  Alternatives: x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 11 LLM combat decisions, first logged HP 51/80, last logged HP 46/80
+  Actions: Play Strike on Acid Slime (S) (12 HP) -> Play Strike on Acid Slime (S) (6 HP) -> Play Defend -> Play Defend -> ... -> Play Strike on Spike Slime (M) (19 HP) -> End turn -> Play Bash on Spike Slime (M) (13 HP) -> Play Strike on Spike Slime (M) (5 HP)
+  Combat context: Acid Slime (S) HP 12/12, Block 0, Intent DEBUG | Spike Slime (M) HP 31/31, Block 0, Intent DEBUG
+Act 1 Floor 2: 9 LLM combat decisions, first logged HP 52/80, last logged HP 50/80
+  Actions: Play Strike on Cultist (50 HP) -> Play Strike on Cultist (44 HP) -> Play Defend -> Play Bash on Cultist (38 HP) -> ... -> Play Clothesline on Cultist (30 HP) -> Play Defend -> Play Strike on Cultist (12 HP) -> Play Strike on Cultist (6 HP)
+  Combat context: Cultist HP 50/50, Block 0, Intent DEBUG
+Act 1 Floor 3: 8 LLM combat decisions, first logged HP 56/80, last logged HP 54/80
+  Actions: Play Strike on Louse (17 HP) -> Play Defend -> Play Defend -> Play Bash on Louse (11 HP) -> Play Strike on Louse (3 HP) -> Play Clothesline on Louse (16 HP) -> Play True Grit -> Play Bash on Louse (4 HP)
+  Combat context: Louse HP 17/17, Block 0, Intent DEBUG | Louse HP 16/16, Block 0, Intent DEBUG
+Act 1 Floor 4: 8 LLM combat decisions, first logged HP 60/80, last logged HP 53/80
+  Actions: Play Bash on Looter (49 HP) -> Play True Grit -> Play Clothesline on Looter (41 HP) -> Play Shrug It Off -> Play True Grit -> Play Strike on Looter (23 HP) -> Play Strike on Looter (17 HP) -> Play Clothesline on Looter (11 HP)
+  Combat context: Looter HP 49/49, Block 0, Intent DEBUG
+Act 1 Floor 5: 17 LLM combat decisions, first logged HP 59/80, last logged HP 5/80
+  Actions: Play True Grit -> Play Defend -> Play Shrug It Off -> Play Clothesline on Slaver (49 HP) -> ... -> Play Evolve -> Play Defend -> Play Clothesline on Slaver (25 HP) -> Play Defend
+  Combat context: Spike Slime (M) HP 33/33, Block 0, Intent DEBUG | Slaver HP 49/49, Block 0, Intent DEBUG
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 3 | HP 59/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Defend, Defend, Defend, True Grit, Strike
+  Enemies: Spike Slime (M) HP 33/33, Block 0, Intent ATTACK_DEBUFF | Slaver HP 37/49, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Defend
+  Alternatives: Play Defend | Play Defend | Play Defend | Play True Grit | Play Strike on Spike Slime (M) (33 HP) | Play Strike on Slaver (37 HP) | End turn
+
+Turn 3 | HP 59/80 | Block 3 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Defend, True Grit, Strike
+  Enemies: Spike Slime (M) HP 33/33, Block 0, Intent ATTACK_DEBUFF | Slaver HP 37/49, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Defend
+  Alternatives: Play Defend | Play Defend | Play True Grit | Play Strike on Spike Slime (M) (33 HP) | Play Strike on Slaver (37 HP) | End turn
+
+Turn 3 | HP 59/80 | Block 3 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Defend, True Grit, Strike
+  Enemies: Spike Slime (M) HP 33/33, Block 0, Intent ATTACK_DEBUFF | Slaver HP 37/49, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Defend
+  Alternatives: Play Defend | Play True Grit | Play Strike on Spike Slime (M) (33 HP) | Play Strike on Slaver (37 HP) | End turn
+
+Turn 4 | HP 43/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Evolve, Defend, Bash, Clothesline, Shrug It Off
+  Enemies: Spike Slime (M) HP 33/33, Block 0, Intent ATTACK_DEBUFF | Slaver HP 37/49, Block 0, Intent ATTACK
+  Chosen: Play Clothesline on Slaver (37 HP)
+  Alternatives: Play Evolve | Play Defend | Play Bash on Spike Slime (M) (33 HP) | Play Bash on Slaver (37 HP) | Play Clothesline on Spike Slime (M) (33 HP) | Play Clothesline on Slaver (37 HP) | Play Shrug It Off | End turn
+
+Turn 4 | HP 43/80 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Evolve, Defend, Bash, Shrug It Off
+  Enemies: Spike Slime (M) HP 33/33, Block 0, Intent ATTACK_DEBUFF | Slaver HP 25/49, Block 0, Intent ATTACK
+  Chosen: Play Shrug It Off
+  Alternatives: Play Evolve | Play Defend | Play Shrug It Off | End turn
+
+Turn 5 | HP 21/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Shrug It Off, Defend, Defend, Slimed, True Grit
+  Enemies: Spike Slime (M) HP 33/33, Block 0, Intent DEBUFF | Slaver HP 25/49, Block 0, Intent STRONG_DEBUFF
+  Chosen: Play Shrug It Off
+  Alternatives: Play Shrug It Off | Play Defend | Play Defend | Play Slimed | Play True Grit | End turn
+
+Turn 5 | HP 21/80 | Block 8 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Defend, Slimed, True Grit, Shrug It Off
+  Enemies: Spike Slime (M) HP 33/33, Block 0, Intent DEBUFF | Slaver HP 25/49, Block 0, Intent STRONG_DEBUFF
+  Chosen: Play Shrug It Off
+  Alternatives: Play Defend | Play Defend | Play Slimed | Play True Grit | Play Shrug It Off | End turn
+
+Turn 5 | HP 21/80 | Block 16 | Energy 1 | COMBAT_DECISION
+  Hand: Defend, Defend, Slimed, True Grit, Defend
+  Enemies: Spike Slime (M) HP 33/33, Block 0, Intent DEBUFF | Slaver HP 25/49, Block 0, Intent STRONG_DEBUFF
+  Chosen: End turn
+  Alternatives: Play Defend | Play Defend | Play Slimed | Play True Grit | Play Defend | End turn
+
+Turn 6 | HP 21/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Clothesline, Evolve, Bash, Strike, Defend
+  Enemies: Spike Slime (M) HP 33/33, Block 0, Intent ATTACK_DEBUFF | Slaver HP 25/49, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Evolve
+  Alternatives: Play Evolve | Play Defend | End turn
+
+Turn 6 | HP 21/80 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Clothesline, Bash, Strike, Defend
+  Enemies: Spike Slime (M) HP 33/33, Block 0, Intent ATTACK_DEBUFF | Slaver HP 25/49, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Defend
+  Alternatives: Play Defend | End turn
+
+Turn 7 | HP 5/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Strike, Slimed, Defend, Strike, Clothesline, Slimed, Defend
+  Enemies: Spike Slime (M) HP 33/33, Block 0, Intent ATTACK_DEBUFF | Slaver HP 25/49, Block 0, Intent ATTACK
+  Chosen: Play Clothesline on Slaver (25 HP)
+  Alternatives: Play Strike on Spike Slime (M) (33 HP) | Play Strike on Slaver (25 HP) | Play Slimed | Play Defend | Play Strike on Spike Slime (M) (33 HP) | Play Strike on Slaver (25 HP) | Play Clothesline on Spike Slime (M) (33 HP) | Play Clothesline on Slaver (25 HP) | Play Slimed | Play Defend | End turn
+
+Turn 7 | HP 5/80 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Strike, Slimed, Defend, Strike, Slimed, Defend
+  Enemies: Spike Slime (M) HP 33/33, Block 0, Intent ATTACK_DEBUFF | Slaver HP 13/49, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Strike on Spike Slime (M) (33 HP) | Play Strike on Slaver (13 HP) | Play Slimed | Play Defend | Play Strike on Spike Slime (M) (33 HP) | Play Strike on Slaver (13 HP) | Play Slimed | Play Defend | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.

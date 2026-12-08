@@ -1,0 +1,485 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 2
+Floor reached: 33
+Score: 464
+Death reason: DEATH
+Boss: Champ
+Final keys: ruby=False, emerald=True, sapphire=False
+Final enemies: The Champ (195/440 HP)
+
+# FINAL BUILD
+Deck (30 cards): Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Battle Trance, Hemokinesis, Sword Boomerang, Uppercut+, Ghostly Armor, True Grit, Blood for Blood, Armaments+, Bludgeon, Rampage, Power Through, Clothesline, Writhe, Shrug It Off, Evolve, Cleave, Iron Wave+, Blood for Blood+, Pommel Strike+
+Relics: Burning Blood, Incense Burner, The Boot, Lantern, Philosopher's Stone, White Beast Statue, Ancient Tea Set, Charon's Ashes, Frozen Egg, Bottled Lightning, Gremlin Horn
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Lose all Gold Obtain a random rare Relic ]
+  Alternatives: [ Transform a Card ] | [ Obtain 100 Gold ] | [ Lose all Gold Obtain a random rare Relic ] | [ Lose your starting Relic Obtain a random boss Relic ]
+
+Act 1 Floor 0 | HP 72/80 | Gold 0 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=6
+  Alternatives: x=0 | x=2 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 74/80 | Gold 16 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Battle Trance
+  Alternatives: Take Seeing Red | Take Searing Blow | Take Battle Trance | Skip this card reward
+
+Act 1 Floor 1 | HP 74/80 | Gold 16 | OUT_OF_COMBAT_POTION_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Use Fruit Juice
+  Alternatives: Use Fruit Juice | Do not use a potion right now
+
+Act 1 Floor 1 | HP 79/85 | Gold 16 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=5
+  Alternatives: x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 2 | HP 84/85 | Gold 28 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Hemokinesis
+  Alternatives: Take Iron Wave | Take Flex | Take Hemokinesis | Skip this card reward
+
+Act 1 Floor 3 | HP 81/85 | Gold 45 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Sword Boomerang
+  Alternatives: Take Searing Blow | Take Anger | Take Sword Boomerang | Skip this card reward
+
+Act 1 Floor 5 | HP 85/85 | Gold 61 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Uppercut
+  Alternatives: Take Wild Strike | Take Uppercut | Take Hemokinesis | Skip this card reward
+
+Act 1 Floor 5 | HP 85/85 | Gold 61 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=5
+  Alternatives: x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 6 | HP 85/85 | Gold 61 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: smith: Upgrade one card; usually opens a GRID selection.
+  Alternatives: rest | smith | recall
+  Follow-up selection: Select Uppercut
+
+Act 1 Floor 7 | HP 46/85 | Gold 91 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Ghostly Armor
+  Alternatives: Take Ghostly Armor | Take Barricade | Take Clothesline | Skip this card reward
+
+Act 1 Floor 8 | HP 46/85 | Gold 91 | EVENT_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Leave It] Lose 20 Gold.
+  Alternatives: [Gather Gold] Gain 75 Gold. Lose 11 HP. | [Leave It] Lose 20 Gold.
+
+Act 1 Floor 8 | HP 46/85 | Gold 71 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=4
+  Alternatives: x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 9 | HP 46/85 | Gold 71 | SAPPHIRE_KEY_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take linked relic Lantern and give up the Sapphire Key
+  Alternatives: Take linked relic Lantern and give up the Sapphire Key | Take the Sapphire Key and give up Lantern
+
+Act 1 Floor 9 | HP 46/85 | Gold 71 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=5
+  Alternatives: x=3 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 10 | HP 46/85 | Gold 71 | EVENT_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Pray] Gain 100 Gold.
+  Alternatives: [Pray] Gain 100 Gold. | [Desecrate] Gain 275 Gold. Become Cursed - Regret. | [Leave]
+
+Act 1 Floor 10 | HP 46/85 | Gold 171 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=6
+  Alternatives: x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 11 | HP 48/85 | Gold 187 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take True Grit
+  Alternatives: Take Headbutt | Take Heavy Blade | Take True Grit | Skip this card reward
+
+Act 1 Floor 11 | HP 48/85 | Gold 187 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=6
+  Alternatives: x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 12 | HP 48/85 | Gold 187 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 13 | HP 73/85 | Gold 197 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Blood for Blood
+  Alternatives: Take Blood for Blood | Take Dark Embrace | Take Entrench | Skip this card reward
+
+Act 1 Floor 14 | HP 76/85 | Gold 216 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Armaments
+  Alternatives: Take Clothesline | Take Rampage | Take Armaments | Skip this card reward
+
+Act 1 Floor 14 | HP 76/85 | Gold 216 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=6
+  Alternatives: x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 15 | HP 76/85 | Gold 216 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: smith: Upgrade one card; usually opens a GRID selection.
+  Alternatives: rest | smith | recall
+  Follow-up selection: Select Armaments
+
+Act 1 Floor 16 | HP 27/85 | Gold 318 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Bludgeon
+  Alternatives: Take Bludgeon | Take Brutality | Take Exhume | Skip this card reward
+
+Act 1 Floor 17 | HP 27/85 | Gold 318 | BOSS_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take boss relic Philosopher's Stone
+  Alternatives: Take boss relic Empty Cage | Take boss relic Philosopher's Stone | Take boss relic Pandora's Box | Skip all boss relics
+
+Act 2 Floor 17 | HP 71/85 | Gold 318 | MAP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=0
+  Alternatives: x=0 | x=3 | x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 18 | HP 25/85 | Gold 338 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Rampage
+  Alternatives: Take Armaments | Take Rampage | Take Heavy Blade | Skip this card reward
+
+Act 2 Floor 18 | HP 25/85 | Gold 338 | MAP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 19 | HP 25/85 | Gold 338 | EVENT_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Give Gold] Lose 117 Gold. Obtain a Relic.
+  Alternatives: [Give Gold] Lose 117 Gold. Obtain a Relic. | [Give Card] Lose Hemokinesis. Obtain a Relic. | [Attack]
+
+Act 2 Floor 20 | HP 25/85 | Gold 221 | SHOP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy potion Regen Potion for 79 gold
+  Alternatives: Buy card removal for 75 gold | Buy Clothesline for 51 gold | Buy Thunderclap for 46 gold | Buy Armaments for 50 gold | Buy Power Through for 76 gold | Buy Dark Embrace for 35 gold | Buy Finesse for 87 gold | Buy Master of Strategy for 170 gold | Buy relic Frozen Eye for 155 gold | Buy potion Regen Potion for 79 gold | Buy potion Fear Potion for 52 gold | Buy potion Power Potion for 49 gold | Leave the merchant
+
+Act 2 Floor 20 | HP 25/85 | Gold 142 | SHOP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Power Through for 76 gold
+  Alternatives: Buy card removal for 75 gold | Buy Clothesline for 51 gold | Buy Thunderclap for 46 gold | Buy Armaments for 50 gold | Buy Power Through for 76 gold | Buy Dark Embrace for 35 gold | Buy Finesse for 87 gold | Buy potion Fear Potion for 52 gold | Buy potion Power Potion for 49 gold | Leave the merchant
+
+Act 2 Floor 20 | HP 25/85 | Gold 66 | SHOP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Clothesline for 51 gold
+  Alternatives: Buy Clothesline for 51 gold | Buy Thunderclap for 46 gold | Buy Armaments for 50 gold | Buy Dark Embrace for 35 gold | Buy potion Fear Potion for 52 gold | Buy potion Power Potion for 49 gold | Leave the merchant
+
+Act 2 Floor 20 | HP 25/85 | Gold 15 | MAP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 21 | HP 25/85 | Gold 15 | EVENT_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Open Coffin] Obtain a Relic. 50%: Become Cursed - Writhe.
+  Alternatives: [Open Coffin] Obtain a Relic. 50%: Become Cursed - Writhe. | [Leave]
+
+Act 2 Floor 22 | HP 37/85 | Gold 27 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shrug It Off
+  Alternatives: Take Body Slam | Take Carnage+ | Take Shrug It Off | Skip this card reward
+
+Act 2 Floor 22 | HP 37/85 | Gold 27 | OUT_OF_COMBAT_POTION_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Use Blood Potion
+  Alternatives: Use Blood Potion | Do not use a potion right now
+
+Act 2 Floor 22 | HP 54/85 | Gold 27 | MAP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 23 | HP 16/85 | Gold 59 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Evolve
+  Alternatives: Take Intimidate | Take Evolve | Take Clothesline | Skip this card reward
+
+Act 2 Floor 23 | HP 16/85 | Gold 59 | MAP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 24 | HP 13/85 | Gold 77 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Cleave
+  Alternatives: Take Cleave | Take Spot Weakness+ | Take Thunderclap+ | Skip this card reward
+
+Act 2 Floor 24 | HP 13/85 | Gold 77 | MAP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 25 | HP 10/85 | Gold 112 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Iron Wave+
+  Alternatives: Take Warcry | Take True Grit | Take Iron Wave+ | Skip this card reward
+
+Act 2 Floor 26 | HP 10/85 | Gold 112 | SAPPHIRE_KEY_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take linked relic Bottled Lightning and give up the Sapphire Key
+  Alternatives: Take linked relic Bottled Lightning and give up the Sapphire Key | Take the Sapphire Key and give up Bottled Lightning
+  Follow-up selection: Select Shrug It Off
+
+Act 2 Floor 27 | HP 10/85 | Gold 112 | REST_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 2 Floor 28 | HP 22/85 | Gold 127 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Blood for Blood+
+  Alternatives: Take Blood for Blood+ | Take Armaments+ | Take Perfected Strike | Skip this card reward
+
+Act 2 Floor 28 | HP 22/85 | Gold 127 | MAP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 29 | HP 22/85 | Gold 127 | REST_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 2 Floor 30 | HP 9/85 | Gold 152 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Take Pommel Strike+
+  Alternatives: Take Fire Breathing+ | Take Pommel Strike+ | Take Armaments | Skip this card reward
+
+Act 2 Floor 30 | HP 9/85 | Gold 152 | MAP_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Move to x=4
+  Alternatives: x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 31 | HP 7/85 | Gold 162 | CARD_REWARD_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Armaments | Take Thunderclap | Take Warcry | Skip this card reward
+
+Act 2 Floor 32 | HP 7/85 | Gold 162 | REST_DECISION
+  Act boss: Champ
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 6 LLM combat decisions, first logged HP 72/80, last logged HP 68/80
+  Actions: Play Strike on Louse (12 HP) -> Play Defend -> Play Defend -> Play Bash on Louse (6 HP) -> Play Strike on Louse (13 HP) -> Play Bash on Louse (7 HP)
+  Combat context: Louse HP 13/13, Block 0, Intent DEBUG | Louse HP 12/12, Block 0, Intent DEBUG
+Act 1 Floor 2: 8 LLM combat decisions, first logged HP 79/85, last logged HP 78/85
+  Actions: Play Bash on Cultist (50 HP) -> Play Strike on Cultist (42 HP) -> Play Battle Trance -> Play Strike on Cultist (33 HP) -> Play Strike on Cultist (24 HP) -> Play Defend -> Play Bash on Cultist (15 HP) -> Play Strike on Cultist (7 HP)
+  Combat context: Cultist HP 50/50, Block 0, Intent DEBUG
+Act 1 Floor 3: 8 LLM combat decisions, first logged HP 84/85, last logged HP 75/85
+  Actions: Play Battle Trance -> Play Bash on Jaw Worm (45 HP) -> Play Defend -> Play Hemokinesis on Jaw Worm (37 HP) -> Play Strike on Jaw Worm (15 HP) -> End turn -> Play Strike on Jaw Worm (6 HP) -> Play Strike on Jaw Worm (6 HP)
+  Combat context: Jaw Worm HP 45/45, Block 0, Intent DEBUG
+Act 1 Floor 5: 13 LLM combat decisions, first logged HP 81/85, last logged HP 79/85
+  Actions: Use Fire Potion on Spike Slime (M) -> Play Strike on Spike Slime (M) (9 HP) -> Play Strike on Spike Slime (M) (3 HP) -> Play Defend -> ... -> Play Defend -> Play Bash on Looter (23 HP) -> Play Strike on Looter (15 HP) -> Play Strike on Looter (3 HP)
+  Combat context: Spike Slime (M) HP 29/29, Block 0, Intent DEBUG | Looter HP 50/50, Block 0, Intent DEBUG
+Act 1 Floor 7: 24 LLM combat decisions, first logged HP 85/85, last logged HP 40/85
+  Actions: Play Uppercut+ on Sentry (42 HP) -> Play Hemokinesis on Sentry (29 HP) -> End turn -> Play Strike on Sentry (7 HP) -> ... -> Play Strike on Sentry (15 HP) -> Play Strike on Sentry (9 HP) -> Play Defend -> Play Strike on Sentry (3 HP)
+  Combat context: Sentry HP 39/39, Block 0, Intent DEBUG | Sentry HP 42/42, Block 0, Intent DEBUG | Sentry HP 39/39, Block 0, Intent DEBUG
+Act 1 Floor 11: 13 LLM combat decisions, first logged HP 46/85, last logged HP 42/85
+  Actions: Play Hemokinesis on Acid Slime (L) (69 HP) -> Play Sword Boomerang -> End turn -> Play Battle Trance -> ... -> Play Hemokinesis on Acid Slime (M) (21 HP) -> Play Strike on Acid Slime (M) (30 HP) -> Play Sword Boomerang -> Play Sword Boomerang
+  Combat context: Acid Slime (L) HP 69/69, Block 0, Intent DEBUFF
+Act 1 Floor 13: 12 LLM combat decisions, first logged HP 73/85, last logged HP 67/85
+  Actions: Play Strike on Fungi Beast (27 HP) -> Play Strike on Fungi Beast (21 HP) -> Play Defend -> Play Defend -> ... -> End turn -> Play Battle Trance -> Play Strike on Fungi Beast (4 HP) -> Play Uppercut+ on Louse (7 HP)
+  Combat context: Fungi Beast HP 27/27, Block 0, Intent ATTACK | Louse HP 12/12, Block 0, Intent DEBUFF
+Act 1 Floor 14: 9 LLM combat decisions, first logged HP 73/85, last logged HP 72/85
+  Actions: Play Ghostly Armor -> Play Defend -> Play Strike on Looter (47 HP) -> Play Strike on Looter (41 HP) -> ... -> Play Uppercut+ on Looter (35 HP) -> Play Sword Boomerang -> End turn -> Play Hemokinesis on Looter (7 HP)
+  Combat context: Looter HP 47/47, Block 0, Intent ATTACK
+Act 1 Floor 16: 40 LLM combat decisions, first logged HP 76/85, last logged HP 21/85
+  Actions: Play Uppercut+ on Slime Boss (150 HP) -> Play Strike on Slime Boss (137 HP) -> Use Swift Potion -> Play Armaments+ -> ... -> Play Strike+ on Spike Slime (L) (61 HP) -> Play Blood for Blood on Spike Slime (L) (48 HP) -> Play Strike+ on Spike Slime (L) (21 HP) -> Play Strike+ on Spike Slime (L) (8 HP)
+  Combat context: Slime Boss HP 150/150, Block 0, Intent STRONG_DEBUFF
+Act 2 Floor 18: 21 LLM combat decisions, first logged HP 71/85, last logged HP 19/85
+  Actions: Play Bash on Byrd (30 HP) -> Play Strike on Byrd (25 HP) -> Play Strike on Byrd (20 HP) -> End turn -> ... -> Play Ghostly Armor -> Play Bash on Byrd (33 HP) -> Play Uppercut+ on Byrd (28 HP) -> Play Bludgeon+ on Byrd (19 HP)
+  Combat context: Byrd HP 30/30, Block 0, Intent ATTACK | Byrd HP 33/33, Block 0, Intent BUFF | Byrd HP 28/28, Block 0, Intent BUFF
+Act 2 Floor 22: 16 LLM combat decisions, first logged HP 25/85, last logged HP 31/85
+  Actions: Use Regen Potion -> Play Rampage on Chosen (101 HP) -> Play Defend -> Play Defend -> ... -> Play Ghostly Armor -> Play Defend -> Play Bludgeon on Chosen (42 HP) -> Play Strike+ on Chosen (6 HP)
+  Combat context: Chosen HP 101/101, Block 0, Intent ATTACK
+Act 2 Floor 23: 21 LLM combat decisions, first logged HP 54/85, last logged HP 12/85
+  Actions: Play Armaments+ -> Play Clothesline+ on Book of Stabbing (170 HP) -> Play Defend+ -> Play Strike+ on Book of Stabbing (156 HP) -> ... -> Play Clothesline+ on Book of Stabbing (35 HP) -> Play Shrug It Off -> Play True Grit -> Play Hemokinesis on Book of Stabbing (14 HP)
+  Combat context: Book of Stabbing HP 170/170, Block 0, Intent ATTACK
+Act 2 Floor 24: 12 LLM combat decisions, first logged HP 16/85, last logged HP 7/85
+  Actions: Use Cultist Potion -> Play Bludgeon on Snake Plant (79 HP) -> Play Strike on Snake Plant (47 HP) -> Play Strike on Snake Plant (42 HP) -> ... -> Play Strike on Snake Plant (27 HP) -> Play Sword Boomerang -> End turn -> Play Rampage on Snake Plant (3 HP)
+  Combat context: Snake Plant HP 79/79, Block 0, Intent STRONG_DEBUFF
+Act 2 Floor 25: 19 LLM combat decisions, first logged HP 13/85, last logged HP 4/85
+  Actions: Play Uppercut+ on Slaver (52 HP) -> Play Bludgeon on Slaver (39 HP) -> Use Distilled Chaos -> Play Cleave -> ... -> Play Strike on Taskmaster (29 HP) -> Play Strike on Taskmaster (23 HP) -> End turn -> Play Bludgeon on Taskmaster (17 HP)
+  Combat context: Slaver HP 49/49, Block 0, Intent ATTACK | Taskmaster HP 62/62, Block 0, Intent ATTACK_DEBUFF | Slaver HP 52/52, Block 0, Intent ATTACK
+Act 2 Floor 28: 22 LLM combat decisions, first logged HP 35/85, last logged HP 16/85
+  Actions: Use Blessing of the Forge -> Play Shrug It Off+ -> Play Clothesline on Cultist (51 HP) -> Play Rampage+ on Cultist (39 HP) -> ... -> Play Ghostly Armor -> Play Bash on Cultist (42 HP) -> Play Sword Boomerang -> Play Rampage+ on Cultist (16 HP)
+  Combat context: Cultist HP 54/54, Block 0, Intent BUFF | Cultist HP 53/53, Block 0, Intent BUFF | Cultist HP 51/51, Block 0, Intent BUFF
+Act 2 Floor 30: 23 LLM combat decisions, first logged HP 47/85, last logged HP 3/85
+  Actions: Play Battle Trance -> Play Clothesline on Book of Stabbing (168 HP) -> Play Strike on Book of Stabbing (156 HP) -> Play Strike on Book of Stabbing (150 HP) -> ... -> Play Bludgeon on Book of Stabbing (55 HP) -> Play Iron Wave+ on Book of Stabbing (23 HP) -> End turn -> Play Bludgeon on Book of Stabbing (16 HP)
+  Combat context: Book of Stabbing HP 168/168, Block 0, Intent ATTACK
+Act 2 Floor 31: 24 LLM combat decisions, first logged HP 9/85, last logged HP 1/85
+  Actions: Play Clothesline on Snecko (123 HP) -> Play Pommel Strike+ on Snecko (111 HP) -> Play Strike on Snecko (101 HP) -> Play Shrug It Off -> ... -> Play Sword Boomerang -> Play Strike on Snecko (16 HP) -> Play Battle Trance -> Play Cleave
+  Combat context: Snecko HP 123/123, Block 0, Intent STRONG_DEBUFF
+Act 2 Floor 33: 33 LLM combat decisions, first logged HP 32/85, last logged HP 15/85
+  Actions: Play Uppercut+ on The Champ (440 HP) -> Play Strike on The Champ (427 HP) -> Play Cleave -> Play Shrug It Off -> ... -> Play Blood for Blood+ on The Champ (229 HP) -> Play Strike on The Champ (207 HP) -> Play Strike on The Champ (201 HP) -> End turn
+  Combat context: The Champ HP 440/440, Block 0, Intent ATTACK
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 5 | HP 22/85 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Rampage, Defend, Pommel Strike+
+  Enemies: The Champ HP 302/440, Block 0, Intent ATTACK
+  Chosen: Play Pommel Strike+ on The Champ (293 HP)
+  Alternatives: Play Defend | Play Defend | Play Pommel Strike+ on The Champ (293 HP) | End turn
+
+Turn 6 | HP 21/85 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Strike, Cleave, Writhe, True Grit+, Iron Wave+
+  Enemies: The Champ HP 279/440, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Iron Wave+ on The Champ (279 HP)
+  Alternatives: Play Strike on The Champ (279 HP) | Play Cleave | Play True Grit+ | Play Iron Wave+ on The Champ (279 HP) | End turn
+
+Turn 6 | HP 21/85 | Block 7 | Energy 3 | COMBAT_DECISION
+  Hand: Strike, Cleave, Writhe, True Grit+
+  Enemies: The Champ HP 272/440, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play True Grit+
+  Alternatives: Play Strike on The Champ (272 HP) | Play Cleave | Play True Grit+ | End turn
+
+Turn 6 | HP 21/85 | Block 16 | Energy 2 | HAND_SELECT_DECISION
+  Hand: Strike, Cleave, Writhe
+  Enemies: The Champ HP 272/440, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Select Writhe
+  Alternatives: Select Strike | Select Cleave | Select Writhe
+
+Turn 6 | HP 21/85 | Block 16 | Energy 2 | COMBAT_DECISION
+  Hand: Strike, Cleave
+  Enemies: The Champ HP 269/440, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Strike on The Champ (269 HP)
+  Alternatives: Play Strike on The Champ (269 HP) | Play Cleave | End turn
+
+Turn 6 | HP 21/85 | Block 16 | Energy 1 | COMBAT_DECISION
+  Hand: Cleave
+  Enemies: The Champ HP 263/440, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Cleave
+  Alternatives: Play Cleave | End turn
+
+Turn 7 | HP 15/85 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Strike, Evolve, Blood for Blood+, Strike, Shrug It Off
+  Enemies: The Champ HP 251/440, Block 0, Intent ATTACK
+  Chosen: Play Blood for Blood+ on The Champ (251 HP)
+  Alternatives: Play Strike on The Champ (251 HP) | Play Evolve | Play Blood for Blood+ on The Champ (251 HP) | Play Strike on The Champ (251 HP) | Play Shrug It Off | End turn
+
+Turn 7 | HP 15/85 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Strike, Evolve, Strike, Shrug It Off
+  Enemies: The Champ HP 229/440, Block 0, Intent ATTACK
+  Chosen: Play Shrug It Off
+  Alternatives: Play Strike on The Champ (229 HP) | Play Evolve | Play Strike on The Champ (229 HP) | Play Shrug It Off | End turn
+
+Turn 7 | HP 15/85 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Strike, Evolve, Strike, Shrug It Off
+  Enemies: The Champ HP 229/440, Block 0, Intent ATTACK
+  Chosen: Play Blood for Blood+ on The Champ (229 HP)
+  Alternatives: Play Strike on The Champ (229 HP) | Play Evolve | Play Strike on The Champ (229 HP) | Play Blood for Blood+ on The Champ (229 HP) | End turn
+
+Turn 7 | HP 15/85 | Block 6 | Energy 3 | COMBAT_DECISION
+  Hand: Strike, Evolve, Strike
+  Enemies: The Champ HP 207/440, Block 0, Intent ATTACK
+  Chosen: Play Strike on The Champ (207 HP)
+  Alternatives: Play Strike on The Champ (207 HP) | Play Evolve | Play Strike on The Champ (207 HP) | End turn
+
+Turn 7 | HP 15/85 | Block 6 | Energy 3 | COMBAT_DECISION
+  Hand: Strike, Evolve, Strike
+  Enemies: The Champ HP 207/440, Block 0, Intent ATTACK
+  Chosen: Play Strike on The Champ (201 HP)
+  Alternatives: Play Evolve | Play Strike on The Champ (201 HP) | End turn
+
+Turn 7 | HP 15/85 | Block 6 | Energy 3 | COMBAT_DECISION
+  Hand: Strike, Evolve, Strike
+  Enemies: The Champ HP 207/440, Block 0, Intent ATTACK
+  Chosen: End turn
+  Alternatives: Play Evolve | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.

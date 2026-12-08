@@ -1,0 +1,297 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 1
+Floor reached: 16
+Score: 168
+Death reason: DEATH
+Boss: The Guardian
+Final keys: ruby=False, emerald=False, sapphire=True
+Final enemies: The Guardian (185/250 HP)
+
+# FINAL BUILD
+Deck (21 cards): Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Sword Boomerang, Shrug It Off, Carnage+, Armaments, Reckless Charge, Doubt, Thunderclap, Flame Barrier, True Grit, Corruption
+Relics: Burning Blood, Stone Calendar, Darkstone Periapt, Kunai
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Lose 8 Max HP Obtain a random rare Relic ]
+  Alternatives: [ Remove a Card from your deck ] | [ Obtain 100 Gold ] | [ Lose 8 Max HP Obtain a random rare Relic ] | [ Lose your starting Relic Obtain a random boss Relic ]
+
+Act 1 Floor 0 | HP 72/72 | Gold 99 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=1 | x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 72/72 | Gold 109 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Sword Boomerang
+  Alternatives: Take Sword Boomerang | Take Havoc | Take Searing Blow | Skip this card reward
+
+Act 1 Floor 1 | HP 72/72 | Gold 109 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 2 | HP 66/72 | Gold 128 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shrug It Off
+  Alternatives: Take Disarm | Take Thunderclap | Take Shrug It Off | Skip this card reward
+
+Act 1 Floor 3 | HP 69/72 | Gold 147 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Carnage
+  Alternatives: Take Combust | Take Carnage | Take Havoc | Skip this card reward
+
+Act 1 Floor 3 | HP 69/72 | Gold 147 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 4 | HP 69/72 | Gold 147 | SHOP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Armaments for 54 gold
+  Alternatives: Buy card removal for 75 gold | Buy Carnage for 38 gold | Buy Reckless Charge for 79 gold | Buy Armaments for 54 gold | Buy Infernal Blade for 71 gold | Buy Inflame for 71 gold | Buy Madness for 86 gold | Buy potion Blood Potion for 50 gold | Buy potion Explosive Potion for 50 gold | Buy potion Energy Potion for 49 gold | Leave the merchant
+
+Act 1 Floor 4 | HP 69/72 | Gold 93 | SHOP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Reckless Charge for 79 gold
+  Alternatives: Buy card removal for 75 gold | Buy Carnage for 38 gold | Buy Reckless Charge for 79 gold | Buy Infernal Blade for 71 gold | Buy Inflame for 71 gold | Buy Madness for 86 gold | Buy potion Blood Potion for 50 gold | Buy potion Explosive Potion for 50 gold | Buy potion Energy Potion for 49 gold | Leave the merchant
+
+Act 1 Floor 5 | HP 69/72 | Gold 14 | EVENT_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Agree] Gain 175 Gold. Become Cursed - Doubt.
+  Alternatives: [Agree] Gain 175 Gold. Become Cursed - Doubt. | [Disagree]
+
+Act 1 Floor 6 | HP 69/72 | Gold 189 | REST_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: smith: Upgrade one card; usually opens a GRID selection.
+  Alternatives: rest | smith | recall
+  Follow-up selection: Select Carnage
+
+Act 1 Floor 7 | HP 67/72 | Gold 200 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Thunderclap
+  Alternatives: Take Clash | Take Havoc | Take Thunderclap | Skip this card reward
+
+Act 1 Floor 7 | HP 67/72 | Gold 200 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 8 | HP 23/72 | Gold 235 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Flame Barrier
+  Alternatives: Take Havoc | Take Flame Barrier | Take Burning Pact | Skip this card reward
+
+Act 1 Floor 9 | HP 23/72 | Gold 235 | SAPPHIRE_KEY_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take the Sapphire Key and give up Mercury Hourglass
+  Alternatives: Take linked relic Mercury Hourglass and give up the Sapphire Key | Take the Sapphire Key and give up Mercury Hourglass
+
+Act 1 Floor 9 | HP 23/72 | Gold 235 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=2
+  Alternatives: x=2 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 10 | HP 23/72 | Gold 235 | EVENT_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: [Destroy] Gain 50 - 80 Gold.
+  Alternatives: [Pray] Remove a card from your deck. Lose 7 HP. | [Destroy] Gain 50 - 80 Gold. | [Leave]
+
+Act 1 Floor 11 | HP 24/72 | Gold 321 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take True Grit
+  Alternatives: Take Twin Strike | Take True Grit | Take Iron Wave | Skip this card reward
+
+Act 1 Floor 11 | HP 24/72 | Gold 321 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=0
+  Alternatives: x=0 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 12 | HP 24/72 | Gold 321 | REST_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 13 | HP 23/72 | Gold 346 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Skip this card reward
+  Alternatives: Take Anger | Take Warcry | Take Body Slam | Skip this card reward
+
+Act 1 Floor 14 | HP 15/72 | Gold 363 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Corruption
+  Alternatives: Take Body Slam | Take Corruption | Take Burning Pact | Skip this card reward
+
+Act 1 Floor 15 | HP 15/72 | Gold 363 | REST_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 10 LLM combat decisions, first logged HP 72/72, last logged HP 69/72
+  Actions: Play Bash on Louse (15 HP) -> Play Defend -> Play Strike on Louse (7 HP) -> Play Strike on Louse (1 HP) -> ... -> Play Strike on Louse (12 HP) -> Play Defend -> Play Bash on Louse (12 HP) -> Play Strike on Louse (6 HP)
+  Combat context: Louse HP 15/15, Block 0, Intent DEBUG | Louse HP 16/16, Block 0, Intent DEBUG
+Act 1 Floor 2: 8 LLM combat decisions, first logged HP 72/72, last logged HP 60/72
+  Actions: Play Bash on Spike Slime (S) (15 HP) -> Play Strike on Spike Slime (S) (7 HP) -> Play Sword Boomerang -> Play Strike on Acid Slime (M) (25 HP) -> Play Strike on Acid Slime (M) (19 HP) -> Play Bash on Acid Slime (M) (13 HP) -> Play Strike on Acid Slime (M) (7 HP) -> Play Strike on Acid Slime (M) (1 HP)
+  Combat context: Spike Slime (S) HP 15/15, Block 0, Intent DEBUG | Acid Slime (M) HP 34/34, Block 0, Intent DEBUG
+Act 1 Floor 3: 12 LLM combat decisions, first logged HP 66/72, last logged HP 63/72
+  Actions: Play Strike on Cultist (51 HP) -> Play Strike on Cultist (45 HP) -> Play Strike on Cultist (39 HP) -> End turn -> ... -> Play Bash on Cultist (18 HP) -> Play Shrug It Off -> End turn -> Play Sword Boomerang
+  Combat context: Cultist HP 51/51, Block 0, Intent DEBUG
+Act 1 Floor 7: 14 LLM combat decisions, first logged HP 69/72, last logged HP 61/72
+  Actions: Play Bash on Fungi Beast (27 HP) -> Play Defend -> End turn -> Play Armaments -> ... -> Play Strike on Spike Slime (M) (16 HP) -> Play Strike on Spike Slime (M) (10 HP) -> Use Blood Potion -> Play Reckless Charge on Spike Slime (M) (4 HP)
+  Combat context: Fungi Beast HP 27/27, Block 0, Intent DEBUG | Spike Slime (M) HP 29/29, Block 0, Intent DEBUG
+Act 1 Floor 8: 24 LLM combat decisions, first logged HP 67/72, last logged HP 17/72
+  Actions: Play Strike on Lagavulin (114 HP) -> Play Strike on Lagavulin (114 HP) -> Play Sword Boomerang -> Play Armaments -> ... -> Play Sword Boomerang -> Play Strike on Lagavulin (32 HP) -> Play Strike on Lagavulin (27 HP) -> End turn
+  Combat context: Lagavulin HP 114/114, Block 8, Intent DEBUG
+Act 1 Floor 11: 16 LLM combat decisions, first logged HP 23/72, last logged HP 18/72
+  Actions: Play Shrug It Off -> Play Strike on Fungi Beast (24 HP) -> Play Defend -> End turn -> ... -> Play Armaments -> Play Carnage+ on Fungi Beast (4 HP) -> End turn -> Play Strike on Fungi Beast (1 HP)
+  Combat context: Fungi Beast HP 24/24, Block 0, Intent DEBUG | Fungi Beast HP 27/27, Block 0, Intent DEBUG
+Act 1 Floor 13: 12 LLM combat decisions, first logged HP 45/72, last logged HP 17/72
+  Actions: Play Bash on Gremlin Nob (90 HP) -> Play Strike on Gremlin Nob (82 HP) -> End turn -> Play Carnage+ on Gremlin Nob (73 HP) -> ... -> Use Power Potion -> Choose temporary/generated card: Skip this card reward -> Play Thunderclap -> Play Strike on Gremlin Nob (9 HP)
+  Combat context: Gremlin Nob HP 90/90, Block 0, Intent DEBUG
+Act 1 Floor 14: 11 LLM combat decisions, first logged HP 23/72, last logged HP 9/72
+  Actions: Play Carnage+ on Louse (18 HP) -> Play Reckless Charge on Louse (14 HP) -> Play Strike on Louse (7 HP) -> Play Shrug It Off -> ... -> Play Strike on Louse (8 HP) -> Play Armaments -> Select Strike -> Play Strike on Louse (2 HP)
+  Combat context: Louse HP 18/18, Block 0, Intent DEBUG | Louse HP 14/14, Block 0, Intent DEBUG | Louse HP 17/17, Block 0, Intent DEBUG
+Act 1 Floor 16: 15 LLM combat decisions, first logged HP 36/72, last logged HP 2/72
+  Actions: Play Strike on The Guardian (250 HP) -> Play Strike on The Guardian (244 HP) -> Play Defend -> Play Bash on The Guardian (238 HP) -> ... -> Play Sword Boomerang -> Play Strike on The Guardian (210 HP) -> Play Carnage+ on The Guardian (210 HP) -> Play Strike on The Guardian (189 HP)
+  Combat context: The Guardian HP 250/250, Block 0, Intent DEBUG
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 2 | HP 36/72 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Reckless Charge, Ascender's Bane, Bash, Defend, Strike
+  Enemies: The Guardian HP 238/250, Block 9, Intent ATTACK
+  Chosen: Play Bash on The Guardian (238 HP)
+  Alternatives: Play Reckless Charge on The Guardian (238 HP) | Play Bash on The Guardian (238 HP) | Play Defend | Play Strike on The Guardian (238 HP) | End turn
+
+Turn 2 | HP 36/72 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Reckless Charge, Ascender's Bane, Defend, Strike
+  Enemies: The Guardian HP 238/250, Block 1, Intent ATTACK
+  Chosen: Play Reckless Charge on The Guardian (238 HP)
+  Alternatives: Play Reckless Charge on The Guardian (238 HP) | Play Defend | Play Strike on The Guardian (238 HP) | End turn
+
+Turn 2 | HP 36/72 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Reckless Charge, Ascender's Bane, Defend, Strike
+  Enemies: The Guardian HP 238/250, Block 1, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Defend | Play Strike on The Guardian (229 HP) | End turn
+
+Turn 3 | HP 5/72 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Thunderclap, Defend, Armaments, Dazed, True Grit
+  Enemies: The Guardian HP 229/250, Block 0, Intent STRONG_DEBUFF
+  Chosen: Play Armaments
+  Alternatives: Play Thunderclap | Play Defend | Play Armaments | Play True Grit | End turn
+
+Turn 3 | HP 5/72 | Block 5 | Energy 2 | HAND_SELECT_DECISION
+  Hand: Thunderclap, Defend, True Grit
+  Enemies: The Guardian HP 229/250, Block 0, Intent STRONG_DEBUFF
+  Chosen: Select Thunderclap
+  Alternatives: Select Thunderclap | Select Defend | Select True Grit
+
+Turn 3 | HP 5/72 | Block 5 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, True Grit, Thunderclap+, Dazed
+  Enemies: The Guardian HP 229/250, Block 0, Intent STRONG_DEBUFF
+  Chosen: Play Thunderclap+
+  Alternatives: Play Defend | Play True Grit | Play Thunderclap+ | End turn
+
+Turn 3 | HP 5/72 | Block 5 | Energy 1 | COMBAT_DECISION
+  Hand: Defend, True Grit, Dazed
+  Enemies: The Guardian HP 219/250, Block 0, Intent STRONG_DEBUFF
+  Chosen: End turn
+  Alternatives: Play Defend | Play True Grit | End turn
+
+Turn 4 | HP 5/72 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Defend, Strike, Doubt, Corruption, Sword Boomerang
+  Enemies: The Guardian HP 219/250, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Defend | Play Strike on The Guardian (219 HP) | Play Corruption | Play Sword Boomerang | End turn
+
+Turn 4 | HP 5/72 | Block 5 | Energy 2 | COMBAT_DECISION
+  Hand: Strike, Doubt, Corruption, Sword Boomerang
+  Enemies: The Guardian HP 219/250, Block 0, Intent ATTACK
+  Chosen: Play Sword Boomerang
+  Alternatives: Play Strike on The Guardian (219 HP) | Play Sword Boomerang | End turn
+
+Turn 4 | HP 5/72 | Block 5 | Energy 2 | COMBAT_DECISION
+  Hand: Strike, Doubt, Corruption, Sword Boomerang
+  Enemies: The Guardian HP 219/250, Block 0, Intent ATTACK
+  Chosen: Play Strike on The Guardian (210 HP)
+  Alternatives: Play Strike on The Guardian (210 HP) | End turn
+
+Turn 5 | HP 5/72 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Carnage+, Strike, Armaments, Strike, Strike
+  Enemies: The Guardian HP 210/250, Block 0, Intent ATTACK
+  Chosen: Play Carnage+ on The Guardian (210 HP)
+  Alternatives: Play Carnage+ on The Guardian (210 HP) | Play Strike on The Guardian (210 HP) | Play Armaments | Play Strike on The Guardian (210 HP) | Play Strike on The Guardian (210 HP) | End turn
+
+Turn 5 | HP 2/72 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Strike, Armaments, Strike, Strike
+  Enemies: The Guardian HP 189/250, Block 0, Intent ATTACK
+  Chosen: Play Strike on The Guardian (189 HP)
+  Alternatives: Play Strike on The Guardian (189 HP) | Play Armaments | Play Strike on The Guardian (189 HP) | Play Strike on The Guardian (189 HP) | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.
+# RUN48+ CAUSAL ATTRIBUTION (controller and verifier audit)
+Events of interest: 57; showing 20.
+These records identify WHO proposed or changed a plan, not whether the change was objectively good. A verifier substitution must NOT be attributed to the original acting LLM.
+A queued-target invalidation is a controller safety decision; evaluate executed ACTION records and later states before inferring HP impact.
+If a counterfactual requires unknown intents, future draws or hidden card interactions, label it uncertain rather than guaranteed.
+Audit 1: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 1, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "fb9aba84-6e18-48cd-b34c-7a36416102c2"}, "candidate_count": 2, "selected_command": "PLAY 1", "match_reason": "exact original card instance and target"}
+Audit 2: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_REJECTED", "act": 1, "floor": 1, "reason": "same physical hand card scheduled more than once", "original_actor_plan": ["Play Strike on Louse (7 HP)", "Play Strike on Louse (7 HP)"], "replacement_plan": ["Play Strike on Louse (7 HP)", "Play Strike on Louse (16 HP)"], "bound_actions": null, "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 3: {"source": "VERIFIER", "act": 1, "floor": 1, "original_actor_plan": ["Play Strike on Louse (7 HP)", "Play Strike on Louse (7 HP)"], "verifier_replaced": false, "replacement_plan": null, "final_action": "Play Strike on Louse (7 HP)", "parse_error": "ValueError: Run-48 verifier feasibility gate: same physical hand card scheduled more than once"}
+Audit 4: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_REJECTED", "act": 1, "floor": 1, "reason": "same physical hand card scheduled more than once", "original_actor_plan": ["Play Strike on Louse (16 HP)", "Play Strike on Louse (16 HP)", "Play Defend", "End turn"], "replacement_plan": ["Play Strike on Louse (16 HP)", "Play Defend", "Play Defend"], "bound_actions": null, "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 5: {"source": "VERIFIER", "act": 1, "floor": 1, "original_actor_plan": ["Play Strike on Louse (16 HP)", "Play Strike on Louse (16 HP)", "Play Defend", "End turn"], "verifier_replaced": false, "replacement_plan": null, "final_action": "Play Strike on Louse (16 HP)", "parse_error": "ValueError: Run-48 verifier feasibility gate: same physical hand card scheduled more than once"}
+Audit 6: {"source": "VERIFIER", "act": 1, "floor": 14, "original_actor_plan": ["Play Reckless Charge on Louse (18 HP)", "Play Carnage+ on Louse (18 HP)", "Play Strike on Louse (18 HP)"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Carnage+ on Louse (18 HP)", "signature": "play carnage+ on louse", "target_slot": 0, "target_name": "Louse", "target_max_hp": 18, "roster_size": 3, "target_identity_field": "id", "target_identity_value": "FuzzyLouseDefensive", "card_effect_profile": {"name": "Carnage+", "id": "Carnage", "type": "ATTACK", "upgrades": 1, "cost": 2, "ethereal": true, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "013c1cf4-e4f1-4471-8d8e-f4fa73998514"}, {"description": "Play Reckless Charge on Louse (14 HP)", "signature": "play reckless charge on louse", "target_slot": 1, "target_name": "Louse", "target_max_hp": 14, "roster_size": 3, "target_identity_field": "id", "target_identity_value": "FuzzyLouseDefensive", "card_effect_profile": {"name": "Reckless Charge", "id": "Reckless Charge", "type": "ATTACK", "upgrades": 0, "cost": 0, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "36c9f9ba-4bda-407d-9d51-842e80e2ed6a"}, {"description": "Play Strike on Louse (14 HP)", "signature": "play strike on louse", "target_slot": 1, "target_name": "Louse", "target_max_hp": 14, "roster_size": 3, "target_identity_field": "id", "target_identity_value": "FuzzyLouseDefensive", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "de14c85a-d687-48ce-9768-a364af433708"}], "final_action": "Play Carnage+ on Louse (18 HP)", "parse_error": null}
+Audit 7: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 1, "floor": 14, "reason": null, "original_actor_plan": ["Play Thunderclap", "Play Sword Boomerang"], "replacement_plan": null, "bound_actions": [{"description": "Play Shrug It Off", "signature": "play shrug it off"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 8: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 1, "floor": 14, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Shrug It Off", "signature": "play shrug it off", "card_effect_profile": {"name": "Shrug It Off", "id": "Shrug It Off", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "80ccc072-08ec-4ee1-a595-10ba5856017b"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 9: {"source": "VERIFIER", "act": 1, "floor": 14, "original_actor_plan": ["Play Thunderclap", "Play Sword Boomerang"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Shrug It Off", "signature": "play shrug it off", "card_effect_profile": {"name": "Shrug It Off", "id": "Shrug It Off", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "80ccc072-08ec-4ee1-a595-10ba5856017b"}], "final_action": "Play Shrug It Off", "parse_error": null}
+Audit 10: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 1, "floor": 14, "reason": null, "original_actor_plan": ["Play Bash on Louse (14 HP)", "Play Defend"], "replacement_plan": null, "bound_actions": [{"description": "Play Bash on Louse (14 HP)", "signature": "play bash on louse", "target_slot": 2, "target_name": "Louse", "target_max_hp": 17, "roster_size": 3, "target_identity_field": "id", "target_identity_value": "FuzzyLouseDefensive"}, {"description": "Play Strike on Louse (14 HP)", "signature": "play strike on louse", "target_slot": 2, "target_name": "Louse", "target_max_hp": 17, "roster_size": 3, "target_identity_field": "id", "target_identity_value": "FuzzyLouseDefensive"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 11: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 1, "floor": 14, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Bash on Louse (14 HP)", "signature": "play bash on louse", "target_slot": 2, "target_name": "Louse", "target_max_hp": 17, "roster_size": 3, "target_identity_field": "id", "target_identity_value": "FuzzyLouseDefensive", "card_effect_profile": {"name": "Bash", "id": "Bash", "type": "ATTACK", "upgrades": 0, "cost": 2, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "d8d94aa1-546e-4086-858f-296cb115dca9"}, {"description": "Play Strike on Louse (14 HP)", "signature": "play strike on louse", "target_slot": 2, "target_name": "Louse", "target_max_hp": 17, "roster_size": 3, "target_identity_field": "id", "target_identity_value": "FuzzyLouseDefensive", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "5d35d6f8-77f5-404e-9d7d-1659638a5c17"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 12: {"source": "VERIFIER", "act": 1, "floor": 14, "original_actor_plan": ["Play Bash on Louse (14 HP)", "Play Defend"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Bash on Louse (14 HP)", "signature": "play bash on louse", "target_slot": 2, "target_name": "Louse", "target_max_hp": 17, "roster_size": 3, "target_identity_field": "id", "target_identity_value": "FuzzyLouseDefensive", "card_effect_profile": {"name": "Bash", "id": "Bash", "type": "ATTACK", "upgrades": 0, "cost": 2, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "d8d94aa1-546e-4086-858f-296cb115dca9"}, {"description": "Play Strike on Louse (14 HP)", "signature": "play strike on louse", "target_slot": 2, "target_name": "Louse", "target_max_hp": 17, "roster_size": 3, "target_identity_field": "id", "target_identity_value": "FuzzyLouseDefensive", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "5d35d6f8-77f5-404e-9d7d-1659638a5c17"}], "final_action": "Play Bash on Louse (14 HP)", "parse_error": null}
+Audit 13: {"source": "CONTROLLER", "event_type": "STABLE_STICKY_PLAN_INVALIDATED", "act": 1, "floor": 14, "reason": "encounter_or_room_changed", "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 14: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 1, "floor": 16, "reason": null, "original_actor_plan": ["Play Strike on The Guardian (250 HP)", "Play Strike on The Guardian (250 HP)", "End turn"], "replacement_plan": null, "bound_actions": [{"description": "Play Strike on The Guardian (250 HP)", "signature": "play strike on the guardian", "target_slot": 0, "target_name": "The Guardian", "target_max_hp": 250, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "TheGuardian"}, {"description": "Play Strike on The Guardian (250 HP)", "signature": "play strike on the guardian", "target_slot": 0, "target_name": "The Guardian", "target_max_hp": 250, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "TheGuardian"}, {"description": "Play Defend", "signature": "play defend"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 15: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 1, "floor": 16, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Strike on The Guardian (250 HP)", "signature": "play strike on the guardian", "target_slot": 0, "target_name": "The Guardian", "target_max_hp": 250, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "TheGuardian", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "de14c85a-d687-48ce-9768-a364af433708"}, {"description": "Play Strike on The Guardian (250 HP)", "signature": "play strike on the guardian", "target_slot": 0, "target_name": "The Guardian", "target_max_hp": 250, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "TheGuardian", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "1f4b3151-055d-4919-a397-e35b6499bc6d"}, {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "3e64e4aa-4939-404d-9d4c-6da32a6ff70a"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 16: {"source": "VERIFIER", "act": 1, "floor": 16, "original_actor_plan": ["Play Strike on The Guardian (250 HP)", "Play Strike on The Guardian (250 HP)", "End turn"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Strike on The Guardian (250 HP)", "signature": "play strike on the guardian", "target_slot": 0, "target_name": "The Guardian", "target_max_hp": 250, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "TheGuardian", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "de14c85a-d687-48ce-9768-a364af433708"}, {"description": "Play Strike on The Guardian (250 HP)", "signature": "play strike on the guardian", "target_slot": 0, "target_name": "The Guardian", "target_max_hp": 250, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "TheGuardian", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "1f4b3151-055d-4919-a397-e35b6499bc6d"}, {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "3e64e4aa-4939-404d-9d4c-6da32a6ff70a"}], "final_action": "Play Strike on The Guardian (250 HP)", "parse_error": null}
+Audit 17: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 1, "floor": 16, "reason": null, "original_actor_plan": ["Play Armaments", "Play Thunderclap", "Play Defend"], "replacement_plan": null, "bound_actions": [{"description": "Play Armaments", "signature": "play armaments"}, {"description": "Play Thunderclap", "signature": "play thunderclap"}, {"description": "Play True Grit", "signature": "play true grit"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 18: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 1, "floor": 16, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Armaments", "signature": "play armaments", "card_effect_profile": {"name": "Armaments", "id": "Armaments", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "101e1826-3816-40b7-83d0-3eddc027606f"}, {"description": "Play Thunderclap", "signature": "play thunderclap", "card_effect_profile": {"name": "Thunderclap", "id": "Thunderclap", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "3ddc8005-9a04-482d-a536-cffa714374fb"}, {"description": "Play True Grit", "signature": "play true grit", "card_effect_profile": {"name": "True Grit", "id": "True Grit", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "06c21b8e-6a7d-4097-a3ea-0b4c0ef10d5c"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 19: {"source": "VERIFIER", "act": 1, "floor": 16, "original_actor_plan": ["Play Armaments", "Play Thunderclap", "Play Defend"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Armaments", "signature": "play armaments", "card_effect_profile": {"name": "Armaments", "id": "Armaments", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "101e1826-3816-40b7-83d0-3eddc027606f"}, {"description": "Play Thunderclap", "signature": "play thunderclap", "card_effect_profile": {"name": "Thunderclap", "id": "Thunderclap", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "3ddc8005-9a04-482d-a536-cffa714374fb"}, {"description": "Play True Grit", "signature": "play true grit", "card_effect_profile": {"name": "True Grit", "id": "True Grit", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "06c21b8e-6a7d-4097-a3ea-0b4c0ef10d5c"}], "final_action": "Play Armaments", "parse_error": null}
+Audit 20: {"source": "CONTROLLER", "event_type": "STABLE_STICKY_PLAN_INVALIDATED", "act": 1, "floor": 16, "reason": "encounter_or_room_changed", "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}

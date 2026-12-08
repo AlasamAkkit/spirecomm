@@ -1,0 +1,314 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 2
+Floor reached: 21
+Score: 278
+Death reason: DEATH
+Boss: Automaton
+Final keys: ruby=False, emerald=False, sapphire=False
+Final enemies: Centurion (61/81 HP), Mystic (55/55 HP)
+
+# FINAL BUILD
+Deck (20 cards): Ascender's Bane, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Inflame, Armaments, True Grit, Battle Trance, Thunderclap, Anger, Rampage, Iron Wave, Uppercut, Disarm+, Clothesline, Feel No Pain
+Relics: Burning Blood, Odd Mushroom, Singing Bowl, Blue Candle, Runic Pyramid, Meal Ticket
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Remove a Card from your deck ]
+  Alternatives: [ Remove a Card from your deck ] | [ Obtain 3 random Potions ] | [ Take 21 damage Max HP +16 ] | [ Lose your starting Relic Obtain a random boss Relic ]
+  Follow-up selection: Select Strike
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=0
+  Alternatives: x=0 | x=2 | x=3 | x=4 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 69/80 | Gold 119 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Inflame
+  Alternatives: Take Headbutt | Take Inflame | Take Infernal Blade | Skip this card reward
+
+Act 1 Floor 2 | HP 64/80 | Gold 137 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Armaments
+  Alternatives: Take Burning Pact | Take Armaments | Take Wild Strike | Skip this card reward
+
+Act 1 Floor 2 | HP 64/80 | Gold 137 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 3 | HP 67/80 | Gold 155 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take True Grit
+  Alternatives: Take True Grit | Take Second Wind | Take Heavy Blade | Skip this card reward
+
+Act 1 Floor 4 | HP 42/80 | Gold 172 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Battle Trance
+  Alternatives: Take Twin Strike | Take Battle Trance | Take Perfected Strike | Skip this card reward
+
+Act 1 Floor 4 | HP 42/80 | Gold 172 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 5 | HP 44/80 | Gold 187 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Thunderclap
+  Alternatives: Take Clash | Take Thunderclap | Take Dual Wield | Skip this card reward
+
+Act 1 Floor 6 | HP 44/80 | Gold 187 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 7 | HP 68/80 | Gold 187 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Stomp] Anger the Mushrooms.
+  Alternatives: [Stomp] Anger the Mushrooms. | [Eat] Heal 20 HP. Become Cursed - Parasite.
+
+Act 1 Floor 7 | HP 30/80 | Gold 207 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Anger
+  Alternatives: Take Anger | Take Armaments | Take Feel No Pain | Skip this card reward
+
+Act 1 Floor 7 | HP 30/80 | Gold 207 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=0
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 8 | HP 23/80 | Gold 221 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Rampage
+  Alternatives: Take Rampage | Take Armaments | Take Warcry | Skip this card reward
+
+Act 1 Floor 9 | HP 23/80 | Gold 221 | SAPPHIRE_KEY_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take linked relic Singing Bowl and give up the Sapphire Key
+  Alternatives: Take linked relic Singing Bowl and give up the Sapphire Key | Take the Sapphire Key and give up Singing Bowl
+
+Act 1 Floor 10 | HP 23/80 | Gold 237 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Iron Wave
+  Alternatives: Take Feel No Pain | Take Iron Wave | Take Anger | Use Singing Bowl instead of taking a card (+2 Max HP) | Skip this card reward
+
+Act 1 Floor 10 | HP 23/80 | Gold 237 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 11 | HP 23/80 | Gold 237 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 12 | HP 28/80 | Gold 272 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Uppercut
+  Alternatives: Take Rage | Take Heavy Blade | Take Uppercut | Use Singing Bowl instead of taking a card (+2 Max HP) | Skip this card reward
+
+Act 1 Floor 13 | HP 11/80 | Gold 289 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Clash | Take Twin Strike | Take Clothesline | Use Singing Bowl instead of taking a card (+2 Max HP) | Skip this card reward
+
+Act 1 Floor 14 | HP 11/80 | Gold 289 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Pray] Remove a card from your deck.
+  Alternatives: [Pray] Remove a card from your deck. | [Leave]
+  Follow-up selection: Select Strike
+
+Act 1 Floor 15 | HP 11/80 | Gold 289 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 16 | HP 15/80 | Gold 392 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Offering | Take Immolate | Take Demon Form | Use Singing Bowl instead of taking a card (+2 Max HP) | Skip this card reward
+
+Act 1 Floor 17 | HP 15/80 | Gold 392 | BOSS_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take boss relic Runic Pyramid
+  Alternatives: Take boss relic Runic Pyramid | Take boss relic Tiny House | Take boss relic Calling Bell | Skip all boss relics
+
+Act 2 Floor 17 | HP 64/80 | Gold 392 | MAP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=3 | x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 18 | HP 15/80 | Gold 409 | CARD_REWARD_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Disarm+
+  Alternatives: Take Anger | Take Sever Soul+ | Take Disarm+ | Use Singing Bowl instead of taking a card (+2 Max HP) | Skip this card reward
+
+Act 2 Floor 19 | HP 15/80 | Gold 409 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Clothesline for 24 gold
+  Alternatives: Buy card removal for 75 gold | Buy Clothesline for 24 gold | Buy Pummel for 73 gold | Buy Spot Weakness for 69 gold | Buy Warcry for 50 gold | Buy Dark Embrace for 68 gold | Buy Purity for 83 gold | Buy Thinking Ahead for 164 gold | Buy relic Meal Ticket for 153 gold | Buy relic Strawberry for 143 gold | Buy relic Brimstone for 149 gold | Buy potion Fear Potion for 50 gold | Buy potion Colorless Potion for 50 gold | Buy potion Strength Potion for 48 gold | Leave the merchant
+
+Act 2 Floor 19 | HP 15/80 | Gold 385 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy potion Fear Potion for 50 gold
+  Alternatives: Buy card removal for 75 gold | Buy Pummel for 73 gold | Buy Spot Weakness for 69 gold | Buy Warcry for 50 gold | Buy Dark Embrace for 68 gold | Buy Purity for 83 gold | Buy Thinking Ahead for 164 gold | Buy relic Meal Ticket for 153 gold | Buy relic Strawberry for 143 gold | Buy relic Brimstone for 149 gold | Buy potion Fear Potion for 50 gold | Buy potion Colorless Potion for 50 gold | Buy potion Strength Potion for 48 gold | Leave the merchant
+
+Act 2 Floor 19 | HP 15/80 | Gold 335 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy relic Meal Ticket for 153 gold
+  Alternatives: Buy card removal for 75 gold | Buy Pummel for 73 gold | Buy Spot Weakness for 69 gold | Buy Warcry for 50 gold | Buy Dark Embrace for 68 gold | Buy Purity for 83 gold | Buy Thinking Ahead for 164 gold | Buy relic Meal Ticket for 153 gold | Buy relic Strawberry for 143 gold | Buy relic Brimstone for 149 gold | Buy potion Colorless Potion for 50 gold | Buy potion Strength Potion for 48 gold | Leave the merchant
+
+Act 2 Floor 19 | HP 15/80 | Gold 182 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy potion Strength Potion for 48 gold
+  Alternatives: Buy card removal for 75 gold | Buy Pummel for 73 gold | Buy Spot Weakness for 69 gold | Buy Warcry for 50 gold | Buy Dark Embrace for 68 gold | Buy Purity for 83 gold | Buy Thinking Ahead for 164 gold | Buy relic Strawberry for 143 gold | Buy relic Brimstone for 149 gold | Buy potion Colorless Potion for 50 gold | Buy potion Strength Potion for 48 gold | Leave the merchant
+
+Act 2 Floor 19 | HP 15/80 | Gold 134 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy card removal for 75 gold
+  Alternatives: Buy card removal for 75 gold | Buy Pummel for 73 gold | Buy Spot Weakness for 69 gold | Buy Warcry for 50 gold | Buy Dark Embrace for 68 gold | Buy Purity for 83 gold | Discard Essence of Steel from slot 0 to make room for a shop potion | Discard Fear Potion from slot 1 to make room for a shop potion | Discard Strength Potion from slot 2 to make room for a shop potion | Leave the merchant
+  Follow-up selection: Select Strike
+
+Act 2 Floor 19 | HP 15/80 | Gold 59 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Leave the merchant
+  Alternatives: Buy Warcry for 50 gold | Discard Essence of Steel from slot 0 to make room for a shop potion | Discard Fear Potion from slot 1 to make room for a shop potion | Discard Strength Potion from slot 2 to make room for a shop potion | Leave the merchant
+
+Act 2 Floor 20 | HP 14/80 | Gold 72 | CARD_REWARD_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Feel No Pain
+  Alternatives: Take Feel No Pain | Take Carnage+ | Take Second Wind | Use Singing Bowl instead of taking a card (+2 Max HP) | Skip this card reward
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 14 LLM combat decisions, first logged HP 72/80, last logged HP 63/80
+  Actions: Play Bash on Jaw Worm (45 HP) -> Play Defend -> Play Strike on Jaw Worm (37 HP) -> Play Defend -> ... -> Play Bash on Jaw Worm (25 HP) -> Play Strike on Jaw Worm (17 HP) -> Play Bash on Jaw Worm (8 HP) -> Play Strike on Jaw Worm (2 HP)
+  Combat context: Jaw Worm HP 45/45, Block 0, Intent DEBUG
+Act 1 Floor 2: 9 LLM combat decisions, first logged HP 69/80, last logged HP 58/80
+  Actions: Play Bash on Cultist (55 HP) -> Play Defend -> Play Inflame -> Play Strike on Cultist (47 HP) -> ... -> Play Strike on Cultist (23 HP) -> Play Strike on Cultist (15 HP) -> Play Defend -> Play Bash on Cultist (7 HP)
+  Combat context: Cultist HP 55/55, Block 0, Intent DEBUG
+Act 1 Floor 3: 9 LLM combat decisions, first logged HP 64/80, last logged HP 61/80
+  Actions: Use Fire Potion on Louse -> Play Inflame -> Play Defend -> Play Defend -> ... -> Play Defend -> Play Armaments -> Select Strike -> Play Strike+ on Louse (2 HP)
+  Combat context: Louse HP 12/12, Block 0, Intent DEBUG | Louse HP 12/12, Block 0, Intent DEBUG
+Act 1 Floor 4: 35 LLM combat decisions, first logged HP 67/80, last logged HP 36/80
+  Actions: Play Inflame -> Play Defend -> Play Defend -> End turn -> ... -> Play Strike+ on Acid Slime (S) (3 HP) -> Play Armaments -> Play Bash+ on Acid Slime (S) (10 HP) -> Play Strike on Acid Slime (S) (1 HP)
+  Combat context: Spike Slime (S) HP 13/13, Block 0, Intent DEBUG | Acid Slime (S) HP 10/10, Block 0, Intent DEBUG | Spike Slime (S) HP 14/14, Block 0, Intent DEBUG | Spike Slime (S) HP 14/14, Block 0, Intent DEBUG | Acid Slime (S) HP 10/10, Block 0, Intent DEBUG
+Act 1 Floor 5: 16 LLM combat decisions, first logged HP 42/80, last logged HP 38/80
+  Actions: Play Battle Trance -> Play Inflame -> Play Defend -> Play Defend -> ... -> Play Defend -> Play Strike on Slaver (19 HP) -> Play Strike on Slaver (11 HP) -> Play Strike on Slaver (3 HP)
+  Combat context: Slaver HP 49/49, Block 0, Intent DEBUG
+Act 1 Floor 7: 27 LLM combat decisions, first logged HP 68/80, last logged HP 24/80
+  Actions: Play Defend -> Play True Grit -> End turn -> Play Armaments -> ... -> Play Armaments -> Select Bash -> Play Thunderclap+ -> Play Strike+ on Fungi Beast (10 HP)
+  Combat context: Fungi Beast HP 24/24, Block 0, Intent DEBUG | Fungi Beast HP 25/25, Block 0, Intent DEBUG | Fungi Beast HP 25/25, Block 0, Intent DEBUG
+Act 1 Floor 8: 22 LLM combat decisions, first logged HP 30/80, last logged HP 17/80
+  Actions: Play Armaments -> Select Defend -> Play Battle Trance -> Play Thunderclap -> ... -> Play Anger on Fat Gremlin (10 HP) -> Play Strike on Fat Gremlin (5 HP) -> Play Battle Trance -> Play Strike on Shield Gremlin (8 HP)
+  Combat context: Mad Gremlin HP 23/23, Block 0, Intent DEBUG | Sneaky Gremlin HP 11/11, Block 0, Intent DEBUG | Fat Gremlin HP 14/14, Block 0, Intent DEBUG | Shield Gremlin HP 16/16, Block 0, Intent DEBUG
+Act 1 Floor 10: 13 LLM combat decisions, first logged HP 23/80, last logged HP 17/80
+  Actions: Play Thunderclap -> Play Rampage on Fungi Beast (23 HP) -> Play Defend -> Play Anger on Fungi Beast (11 HP) -> ... -> Play Anger+ on Fungi Beast (16 HP) -> Play Strike on Fungi Beast (2 HP) -> Play Defend -> Play Rampage on Fungi Beast (4 HP)
+  Combat context: Fungi Beast HP 28/28, Block 0, Intent DEBUG | Fungi Beast HP 27/27, Block 0, Intent DEBUG
+Act 1 Floor 12: 30 LLM combat decisions, first logged HP 47/80, last logged HP 22/80
+  Actions: Play Thunderclap -> Play True Grit -> Play Defend -> End turn -> ... -> Play Anger on Sentry (7 HP) -> Play Strike on Sentry (31 HP) -> Play Rampage+ on Sentry (25 HP) -> Play Strike on Sentry (1 HP)
+  Combat context: Sentry HP 44/44, Block 0, Intent DEBUG | Sentry HP 45/45, Block 0, Intent DEBUG | Sentry HP 45/45, Block 0, Intent DEBUG
+Act 1 Floor 13: 19 LLM combat decisions, first logged HP 28/80, last logged HP 5/80
+  Actions: Play Uppercut on Spike Slime (L) (67 HP) -> Play Strike on Spike Slime (L) (54 HP) -> Play Armaments -> Select Iron Wave -> ... -> Select Strike -> Play Strike on Spike Slime (M) (1 HP) -> Play Strike+ on Spike Slime (M) (13 HP) -> Play Strike on Spike Slime (M) (4 HP)
+  Combat context: Spike Slime (L) HP 67/67, Block 0, Intent DEBUG
+Act 1 Floor 16: 41 LLM combat decisions, first logged HP 35/80, last logged HP 9/80
+  Actions: Play Inflame -> Play Strike on Hexaghost (264 HP) -> Play Strike on Hexaghost (256 HP) -> Play Rampage on Hexaghost (248 HP) -> ... -> Select Iron Wave -> Play Iron Wave+ on Hexaghost (27 HP) -> Play Anger on Hexaghost (14 HP) -> Play Strike on Hexaghost (2 HP)
+  Combat context: Hexaghost HP 264/264, Block 0, Intent DEBUG
+Act 2 Floor 18: 28 LLM combat decisions, first logged HP 64/80, last logged HP 9/80
+  Actions: Play Anger on Shelled Parasite (70 HP) -> Play Iron Wave on Shelled Parasite (70 HP) -> Play Defend -> Play Defend -> ... -> Play Iron Wave on Shelled Parasite (45 HP) -> Play Anger on Shelled Parasite (35 HP) -> Play Anger on Shelled Parasite (31 HP) -> Play Rampage+ on Shelled Parasite (19 HP)
+  Combat context: Shelled Parasite HP 70/70, Block 14, Intent DEBUG
+Act 2 Floor 20: 35 LLM combat decisions, first logged HP 15/80, last logged HP 8/80
+  Actions: Play Uppercut on Spheric Guardian (20 HP) -> Play Defend -> End turn -> Play Battle Trance -> ... -> Play Defend+ -> Play Anger on Spheric Guardian (20 HP) -> Play Thunderclap -> Play Rampage on Spheric Guardian (12 HP)
+  Combat context: Spheric Guardian HP 20/20, Block 40, Intent DEBUG
+Act 2 Floor 21: 2 LLM combat decisions, first logged HP 14/80, last logged HP 14/80
+  Actions: Play Uppercut on Centurion (81 HP) -> Play Iron Wave on Centurion (68 HP)
+  Combat context: Centurion HP 81/81, Block 0, Intent DEBUG | Mystic HP 55/55, Block 0, Intent DEBUG
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 1 | HP 14/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Defend, Inflame, Iron Wave, Defend, Uppercut
+  Enemies: Centurion HP 81/81, Block 0, Intent DEBUG | Mystic HP 55/55, Block 0, Intent DEBUG
+  Chosen: Play Uppercut on Centurion (81 HP)
+  Alternatives: Play Defend | Play Inflame | Play Iron Wave on Centurion (81 HP) | Play Iron Wave on Mystic (55 HP) | Play Defend | Play Uppercut on Centurion (81 HP) | Play Uppercut on Mystic (55 HP) | End turn
+
+Turn 1 | HP 14/80 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Defend, Inflame, Iron Wave, Defend
+  Enemies: Centurion HP 68/81, Block 0, Intent ATTACK | Mystic HP 55/55, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Iron Wave on Centurion (68 HP)
+  Alternatives: Play Defend | Play Inflame | Play Iron Wave on Centurion (68 HP) | Play Iron Wave on Mystic (55 HP) | Play Defend | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.
+# RUN48+ CAUSAL ATTRIBUTION (controller and verifier audit)
+Events of interest: 236; showing 20.
+These records identify WHO proposed or changed a plan, not whether the change was objectively good. A verifier substitution must NOT be attributed to the original acting LLM.
+A queued-target invalidation is a controller safety decision; evaluate executed ACTION records and later states before inferring HP impact.
+If a counterfactual requires unknown intents, future draws or hidden card interactions, label it uncertain rather than guaranteed.
+Audit 1: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 1, "floor": 1, "reason": null, "original_actor_plan": ["Play Bash on Jaw Worm (45 HP)", "Play Strike on Jaw Worm (45 HP)", "End turn"], "replacement_plan": null, "bound_actions": [{"description": "Play Bash on Jaw Worm (45 HP)", "signature": "play bash on jaw worm", "target_slot": 0, "target_name": "Jaw Worm", "target_max_hp": 45, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "JawWorm"}, {"description": "Play Defend", "signature": "play defend"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 2: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 1, "floor": 1, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Bash on Jaw Worm (45 HP)", "signature": "play bash on jaw worm", "target_slot": 0, "target_name": "Jaw Worm", "target_max_hp": 45, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "JawWorm", "card_effect_profile": {"name": "Bash", "id": "Bash", "type": "ATTACK", "upgrades": 0, "cost": 2, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "2e470a75-dcdc-41dc-be43-ab820caf0541"}, {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "446928d7-9d0d-4ad8-b850-838844a8fe7c"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 3: {"source": "VERIFIER", "act": 1, "floor": 1, "original_actor_plan": ["Play Bash on Jaw Worm (45 HP)", "Play Strike on Jaw Worm (45 HP)", "End turn"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Bash on Jaw Worm (45 HP)", "signature": "play bash on jaw worm", "target_slot": 0, "target_name": "Jaw Worm", "target_max_hp": 45, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "JawWorm", "card_effect_profile": {"name": "Bash", "id": "Bash", "type": "ATTACK", "upgrades": 0, "cost": 2, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "2e470a75-dcdc-41dc-be43-ab820caf0541"}, {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "446928d7-9d0d-4ad8-b850-838844a8fe7c"}], "final_action": "Play Bash on Jaw Worm (45 HP)", "parse_error": null}
+Audit 4: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 1, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "446928d7-9d0d-4ad8-b850-838844a8fe7c"}, "candidate_count": 2, "selected_command": "PLAY 2", "match_reason": "exact original card instance and target"}
+Audit 5: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 1, "floor": 1, "reason": null, "original_actor_plan": ["Play Strike on Jaw Worm (37 HP)", "Play Strike on Jaw Worm (37 HP)", "Play Defend"], "replacement_plan": null, "bound_actions": [{"description": "Play Strike on Jaw Worm (37 HP)", "signature": "play strike on jaw worm", "target_slot": 0, "target_name": "Jaw Worm", "target_max_hp": 45, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "JawWorm"}, {"description": "Play Defend", "signature": "play defend"}, {"description": "Play Defend", "signature": "play defend"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 6: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 2, "floor": 20, "reason": null, "original_actor_plan": ["Play Armaments"], "replacement_plan": null, "bound_actions": [{"description": "Play Armaments", "signature": "play armaments"}, {"description": "Play Defend", "signature": "play defend"}, {"description": "Play Defend", "signature": "play defend"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 7: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 2, "floor": 20, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Armaments", "signature": "play armaments", "card_effect_profile": {"name": "Armaments", "id": "Armaments", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "77cfa786-cbf9-471a-afe6-45ffbf91a3ab"}, {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "446928d7-9d0d-4ad8-b850-838844a8fe7c"}, {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "6458f311-5bd0-4128-af5e-df7c3112376e"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 8: {"source": "VERIFIER", "act": 2, "floor": 20, "original_actor_plan": ["Play Armaments"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Armaments", "signature": "play armaments", "card_effect_profile": {"name": "Armaments", "id": "Armaments", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "77cfa786-cbf9-471a-afe6-45ffbf91a3ab"}, {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "446928d7-9d0d-4ad8-b850-838844a8fe7c"}, {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "6458f311-5bd0-4128-af5e-df7c3112376e"}], "final_action": "Play Armaments", "parse_error": null}
+Audit 9: {"source": "CONTROLLER", "event_type": "STABLE_STICKY_PLAN_INVALIDATED", "act": 2, "floor": 20, "reason": "encounter_or_room_changed", "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 10: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 2, "floor": 20, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "6458f311-5bd0-4128-af5e-df7c3112376e"}, "candidate_count": 3, "selected_command": "PLAY 6", "match_reason": "exact original card instance and target"}
+Audit 11: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 2, "floor": 20, "reason": null, "original_actor_plan": ["Play Thunderclap", "Play Uppercut on Spheric Guardian (20 HP)", "End turn"], "replacement_plan": null, "bound_actions": [{"description": "Play Uppercut on Spheric Guardian (20 HP)", "signature": "play uppercut on spheric guardian", "target_slot": 0, "target_name": "Spheric Guardian", "target_max_hp": 20, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "SphericGuardian"}, {"description": "Play True Grit+", "signature": "play true grit+"}, {"description": "End turn", "signature": "end turn"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 12: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 2, "floor": 20, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Uppercut on Spheric Guardian (20 HP)", "signature": "play uppercut on spheric guardian", "target_slot": 0, "target_name": "Spheric Guardian", "target_max_hp": 20, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "SphericGuardian", "card_effect_profile": {"name": "Uppercut", "id": "Uppercut", "type": "ATTACK", "upgrades": 0, "cost": 2, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "53303431-0092-4f01-ac31-6e4415288a17"}, {"description": "Play True Grit+", "signature": "play true grit+", "card_effect_profile": {"name": "True Grit+", "id": "True Grit", "type": "SKILL", "upgrades": 1, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "a4e71820-4090-40a7-b2c6-5ff9809489cd"}, {"description": "End turn", "signature": "end turn"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 13: {"source": "VERIFIER", "act": 2, "floor": 20, "original_actor_plan": ["Play Thunderclap", "Play Uppercut on Spheric Guardian (20 HP)", "End turn"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Uppercut on Spheric Guardian (20 HP)", "signature": "play uppercut on spheric guardian", "target_slot": 0, "target_name": "Spheric Guardian", "target_max_hp": 20, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "SphericGuardian", "card_effect_profile": {"name": "Uppercut", "id": "Uppercut", "type": "ATTACK", "upgrades": 0, "cost": 2, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "53303431-0092-4f01-ac31-6e4415288a17"}, {"description": "Play True Grit+", "signature": "play true grit+", "card_effect_profile": {"name": "True Grit+", "id": "True Grit", "type": "SKILL", "upgrades": 1, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "a4e71820-4090-40a7-b2c6-5ff9809489cd"}, {"description": "End turn", "signature": "end turn"}], "final_action": "Play Uppercut on Spheric Guardian (20 HP)", "parse_error": null}
+Audit 14: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 2, "floor": 20, "reason": null, "original_actor_plan": ["Play Inflame", "Play Rampage on Spheric Guardian (18 HP)", "Play Strike on Spheric Guardian (18 HP)"], "replacement_plan": null, "bound_actions": [{"description": "Play Thunderclap", "signature": "play thunderclap"}, {"description": "Play Rampage on Spheric Guardian (18 HP)", "signature": "play rampage on spheric guardian", "target_slot": 0, "target_name": "Spheric Guardian", "target_max_hp": 20, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "SphericGuardian"}, {"description": "Play Strike on Spheric Guardian (18 HP)", "signature": "play strike on spheric guardian", "target_slot": 0, "target_name": "Spheric Guardian", "target_max_hp": 20, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "SphericGuardian"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 15: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 2, "floor": 20, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Thunderclap", "signature": "play thunderclap", "card_effect_profile": {"name": "Thunderclap", "id": "Thunderclap", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "86fe2e8d-effe-4cbf-89fb-102541433601"}, {"description": "Play Rampage on Spheric Guardian (18 HP)", "signature": "play rampage on spheric guardian", "target_slot": 0, "target_name": "Spheric Guardian", "target_max_hp": 20, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "SphericGuardian", "card_effect_profile": {"name": "Rampage", "id": "Rampage", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "4601499d-3984-41e8-8f9c-0b0c3f1b53eb"}, {"description": "Play Strike on Spheric Guardian (18 HP)", "signature": "play strike on spheric guardian", "target_slot": 0, "target_name": "Spheric Guardian", "target_max_hp": 20, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "SphericGuardian", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "fb2527ff-1acd-432c-965e-1bf0179769e2"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 16: {"source": "VERIFIER", "act": 2, "floor": 20, "original_actor_plan": ["Play Inflame", "Play Rampage on Spheric Guardian (18 HP)", "Play Strike on Spheric Guardian (18 HP)"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Thunderclap", "signature": "play thunderclap", "card_effect_profile": {"name": "Thunderclap", "id": "Thunderclap", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "86fe2e8d-effe-4cbf-89fb-102541433601"}, {"description": "Play Rampage on Spheric Guardian (18 HP)", "signature": "play rampage on spheric guardian", "target_slot": 0, "target_name": "Spheric Guardian", "target_max_hp": 20, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "SphericGuardian", "card_effect_profile": {"name": "Rampage", "id": "Rampage", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "4601499d-3984-41e8-8f9c-0b0c3f1b53eb"}, {"description": "Play Strike on Spheric Guardian (18 HP)", "signature": "play strike on spheric guardian", "target_slot": 0, "target_name": "Spheric Guardian", "target_max_hp": 20, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "SphericGuardian", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "fb2527ff-1acd-432c-965e-1bf0179769e2"}], "final_action": "Play Thunderclap", "parse_error": null}
+Audit 17: {"source": "CONTROLLER", "event_type": "STABLE_STICKY_PLAN_INVALIDATED", "act": 2, "floor": 20, "reason": "encounter_or_room_changed", "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 18: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 2, "floor": 21, "reason": null, "original_actor_plan": ["Play Inflame", "Play Uppercut on Centurion (81 HP)"], "replacement_plan": null, "bound_actions": [{"description": "Play Uppercut on Centurion (81 HP)", "signature": "play uppercut on centurion", "target_slot": 0, "target_name": "Centurion", "target_max_hp": 81, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "Centurion"}, {"description": "Play Iron Wave on Centurion (81 HP)", "signature": "play iron wave on centurion", "target_slot": 0, "target_name": "Centurion", "target_max_hp": 81, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "Centurion"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 19: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 2, "floor": 21, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Uppercut on Centurion (81 HP)", "signature": "play uppercut on centurion", "target_slot": 0, "target_name": "Centurion", "target_max_hp": 81, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "Centurion", "card_effect_profile": {"name": "Uppercut", "id": "Uppercut", "type": "ATTACK", "upgrades": 0, "cost": 2, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "53303431-0092-4f01-ac31-6e4415288a17"}, {"description": "Play Iron Wave on Centurion (81 HP)", "signature": "play iron wave on centurion", "target_slot": 0, "target_name": "Centurion", "target_max_hp": 81, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "Centurion", "card_effect_profile": {"name": "Iron Wave", "id": "Iron Wave", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "278ba4ac-0c09-4868-86c1-b5a8599dd400"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 20: {"source": "VERIFIER", "act": 2, "floor": 21, "original_actor_plan": ["Play Inflame", "Play Uppercut on Centurion (81 HP)"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Uppercut on Centurion (81 HP)", "signature": "play uppercut on centurion", "target_slot": 0, "target_name": "Centurion", "target_max_hp": 81, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "Centurion", "card_effect_profile": {"name": "Uppercut", "id": "Uppercut", "type": "ATTACK", "upgrades": 0, "cost": 2, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "53303431-0092-4f01-ac31-6e4415288a17"}, {"description": "Play Iron Wave on Centurion (81 HP)", "signature": "play iron wave on centurion", "target_slot": 0, "target_name": "Centurion", "target_max_hp": 81, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "Centurion", "card_effect_profile": {"name": "Iron Wave", "id": "Iron Wave", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "278ba4ac-0c09-4868-86c1-b5a8599dd400"}], "final_action": "Play Uppercut on Centurion (81 HP)", "parse_error": null}

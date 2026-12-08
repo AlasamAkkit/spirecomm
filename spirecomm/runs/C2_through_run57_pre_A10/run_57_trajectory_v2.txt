@@ -1,0 +1,527 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 2
+Floor reached: 33
+Score: 491
+Death reason: DEATH
+Boss: Automaton
+Final keys: ruby=False, emerald=False, sapphire=True
+Final enemies: Orb (0/56 HP), Bronze Automaton (234/320 HP), Orb (0/57 HP)
+
+# FINAL BUILD
+Deck (35 cards): Ascender's Bane, Strike, Strike, Strike, Defend+, Defend+, Defend, Defend, Bash, Pommel Strike, Armaments+, Clothesline, Reckless Charge, True Grit, Anger, Whirlwind, Pommel Strike, Inflame+, Iron Wave, Double Tap, Flame Barrier, Second Wind, Shrug It Off, Apparition, Apparition, Apparition, Apparition, Apparition, Apparition, Feel No Pain, Wild Strike+, Blood for Blood, Carnage, Dark Embrace, Shame
+Relics: Burning Blood, Golden Idol, War Paint, Art of War, Snecko Eye, Red Mask, Ginger, Ornamental Fan, Pocketwatch
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Remove a Card from your deck ]
+  Alternatives: [ Remove a Card from your deck ] | [ Max HP +8 ] | [ Take 21 damage Max HP +16 ] | [ Lose your starting Relic Obtain a random boss Relic ]
+  Follow-up selection: Select Strike
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=1 | x=2 | x=3 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 70/80 | Gold 110 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Pommel Strike
+  Alternatives: Take Clothesline | Take Pommel Strike | Take Anger | Skip this card reward
+
+Act 1 Floor 2 | HP 70/80 | Gold 110 | EVENT_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Take] Obtain Golden Idol. Trigger a trap.
+  Alternatives: [Take] Obtain Golden Idol. Trigger a trap. | [Leave]
+
+Act 1 Floor 2 | HP 70/80 | Gold 110 | EVENT_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Hide] Lose 6 Max HP.
+  Alternatives: [Outrun] Become Cursed - Injury. | [Smash] Take 20 Damage. | [Hide] Lose 6 Max HP.
+
+Act 1 Floor 2 | HP 70/74 | Gold 110 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=5
+  Alternatives: x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 3 | HP 70/74 | Gold 110 | SHOP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Armaments for 47 gold
+  Alternatives: Buy card removal for 75 gold | Buy Perfected Strike for 48 gold | Buy Clothesline for 52 gold | Buy Offering for 70 gold | Buy Armaments for 47 gold | Buy Rupture for 69 gold | Buy Madness for 90 gold | Buy potion Strength Potion for 50 gold | Buy potion Dexterity Potion for 49 gold | Buy potion Weak Potion for 51 gold | Leave the merchant
+
+Act 1 Floor 3 | HP 70/74 | Gold 63 | SHOP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Clothesline for 52 gold
+  Alternatives: Buy Perfected Strike for 48 gold | Buy Clothesline for 52 gold | Buy potion Strength Potion for 50 gold | Buy potion Dexterity Potion for 49 gold | Buy potion Weak Potion for 51 gold | Leave the merchant
+
+Act 1 Floor 4 | HP 71/74 | Gold 36 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Reckless Charge
+  Alternatives: Take Body Slam | Take Havoc | Take Reckless Charge | Skip this card reward
+
+Act 1 Floor 4 | HP 71/74 | Gold 36 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=5
+  Alternatives: x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 5 | HP 74/74 | Gold 59 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take True Grit
+  Alternatives: Take True Grit | Take Rampage | Take Headbutt | Skip this card reward
+
+Act 1 Floor 6 | HP 61/74 | Gold 73 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Anger
+  Alternatives: Take Havoc | Take Clash | Take Anger | Skip this card reward
+
+Act 1 Floor 7 | HP 61/74 | Gold 73 | REST_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: smith: Upgrade one card; usually opens a GRID selection.
+  Alternatives: rest | smith | recall
+  Follow-up selection: Select Armaments
+
+Act 1 Floor 7 | HP 61/74 | Gold 73 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=5
+  Alternatives: x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 8 | HP 61/74 | Gold 73 | EVENT_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Buy 3 Potions] 40 Gold.
+  Alternatives: [Buy 1 Potion] 20 Gold. | [Buy 2 Potions] 30 Gold. | [Buy 3 Potions] 40 Gold. | [Leave]
+
+Act 1 Floor 8 | HP 61/74 | Gold 33 | POTION_REWARD_REPLACEMENT_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Discard Speed Potion from slot 0 to make room for Snecko Oil
+  Alternatives: Discard Speed Potion from slot 0 to make room for Snecko Oil | Discard Liquid Bronze from slot 1 to make room for Snecko Oil | Discard Swift Potion from slot 2 to make room for Snecko Oil | Skip Snecko Oil and keep current potions
+
+Act 1 Floor 8 | HP 61/74 | Gold 33 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=4
+  Alternatives: x=4 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 9 | HP 61/74 | Gold 82 | SAPPHIRE_KEY_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take the Sapphire Key and give up Tiny Chest
+  Alternatives: Take linked relic Tiny Chest and give up the Sapphire Key | Take the Sapphire Key and give up Tiny Chest
+
+Act 1 Floor 9 | HP 61/74 | Gold 82 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=5
+  Alternatives: x=3 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 10 | HP 67/74 | Gold 107 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Whirlwind
+  Alternatives: Take Warcry | Take Whirlwind | Take Heavy Blade | Skip this card reward
+
+Act 1 Floor 10 | HP 67/74 | Gold 107 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=4
+  Alternatives: x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 11 | HP 67/74 | Gold 107 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=5
+  Alternatives: x=3 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 12 | HP 70/74 | Gold 132 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Pommel Strike
+  Alternatives: Take Pummel | Take Pommel Strike | Take Bludgeon | Skip this card reward
+
+Act 1 Floor 13 | HP 66/74 | Gold 170 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Inflame
+  Alternatives: Take Body Slam | Take Inflame | Take Bloodletting | Skip this card reward
+
+Act 1 Floor 14 | HP 66/74 | Gold 188 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Iron Wave
+  Alternatives: Take Clash | Take Cleave | Take Iron Wave | Skip this card reward
+
+Act 1 Floor 14 | HP 66/74 | Gold 188 | MAP_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=3
+  Alternatives: x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 15 | HP 66/74 | Gold 188 | REST_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: smith: Upgrade one card; usually opens a GRID selection.
+  Alternatives: rest | smith | recall
+  Follow-up selection: Select Inflame
+
+Act 1 Floor 16 | HP 19/74 | Gold 309 | CARD_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Double Tap
+  Alternatives: Take Double Tap | Take Berserk | Take Exhume | Skip this card reward
+
+Act 1 Floor 17 | HP 19/74 | Gold 309 | BOSS_REWARD_DECISION
+  Act boss: The Guardian
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take boss relic Snecko Eye
+  Alternatives: Take boss relic Snecko Eye | Take boss relic Coffee Dripper | Take boss relic Velvet Choker | Skip all boss relics
+
+Act 2 Floor 17 | HP 60/74 | Gold 309 | MAP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=1
+  Alternatives: x=0 | x=1 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 18 | HP 56/74 | Gold 329 | CARD_REWARD_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Flame Barrier
+  Alternatives: Take Sword Boomerang | Take Rampage+ | Take Flame Barrier | Skip this card reward
+
+Act 2 Floor 18 | HP 56/74 | Gold 329 | MAP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=2
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 19 | HP 56/74 | Gold 329 | EVENT_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: [Fight!]
+  Alternatives: [Pay] Lose ALL of your Gold. | [Fight!]
+
+Act 2 Floor 19 | HP 21/74 | Gold 360 | CARD_REWARD_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Skip this card reward
+  Alternatives: Take Heavy Blade | Take Armaments | Take Entrench | Skip this card reward
+
+Act 2 Floor 20 | HP 21/74 | Gold 360 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Buy potion Block Potion for 52 gold
+  Alternatives: Buy card removal for 75 gold | Buy Anger for 53 gold | Buy Pummel for 81 gold | Buy Second Wind for 72 gold | Buy Shrug It Off for 54 gold | Buy Combust for 34 gold | Buy Finesse for 96 gold | Buy Master of Strategy for 177 gold | Buy relic Girya for 307 gold | Buy relic Thread and Needle for 309 gold | Buy relic Orrery for 157 gold | Buy potion Block Potion for 52 gold | Buy potion Fruit Juice for 96 gold | Buy potion Weak Potion for 50 gold | Leave the merchant
+
+Act 2 Floor 20 | HP 21/74 | Gold 308 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Buy Second Wind for 72 gold
+  Alternatives: Buy card removal for 75 gold | Buy Anger for 53 gold | Buy Pummel for 81 gold | Buy Second Wind for 72 gold | Buy Shrug It Off for 54 gold | Buy Combust for 34 gold | Buy Finesse for 96 gold | Buy Master of Strategy for 177 gold | Buy relic Girya for 307 gold | Buy relic Orrery for 157 gold | Buy potion Fruit Juice for 96 gold | Buy potion Weak Potion for 50 gold | Leave the merchant
+
+Act 2 Floor 20 | HP 21/74 | Gold 236 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Buy Shrug It Off for 54 gold
+  Alternatives: Buy card removal for 75 gold | Buy Anger for 53 gold | Buy Pummel for 81 gold | Buy Shrug It Off for 54 gold | Buy Combust for 34 gold | Buy Finesse for 96 gold | Buy Master of Strategy for 177 gold | Buy relic Orrery for 157 gold | Buy potion Fruit Juice for 96 gold | Buy potion Weak Potion for 50 gold | Leave the merchant
+
+Act 2 Floor 20 | HP 21/74 | Gold 182 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Buy potion Fruit Juice for 96 gold
+  Alternatives: Buy card removal for 75 gold | Buy Anger for 53 gold | Buy Pummel for 81 gold | Buy Combust for 34 gold | Buy Finesse for 96 gold | Buy Master of Strategy for 177 gold | Buy relic Orrery for 157 gold | Buy potion Fruit Juice for 96 gold | Buy potion Weak Potion for 50 gold | Leave the merchant
+
+Act 2 Floor 20 | HP 21/74 | Gold 86 | OUT_OF_COMBAT_POTION_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Use Fruit Juice
+  Alternatives: Use Fruit Juice | Do not use a potion right now
+
+Act 2 Floor 20 | HP 26/79 | Gold 86 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Buy potion Weak Potion for 50 gold
+  Alternatives: Buy card removal for 75 gold | Buy Anger for 53 gold | Buy Pummel for 81 gold | Buy Combust for 34 gold | Buy potion Weak Potion for 50 gold | Leave the merchant
+
+Act 2 Floor 20 | HP 26/79 | Gold 36 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Leave the merchant
+  Alternatives: Buy Combust for 34 gold | Leave the merchant
+
+Act 2 Floor 20 | HP 26/79 | Gold 36 | MAP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=2
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 21 | HP 26/79 | Gold 36 | EVENT_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: [Accept] Receive 5 Apparition. Lose 40 Max HP.
+  Alternatives: [Accept] Receive 5 Apparition. Lose 40 Max HP. | [Refuse]
+
+Act 2 Floor 22 | HP 26/39 | Gold 36 | EVENT_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: [Pray] Duplicate a card in your deck.
+  Alternatives: [Pray] Duplicate a card in your deck. | [Leave]
+  Follow-up selection: Select Apparition
+
+Act 2 Floor 23 | HP 32/39 | Gold 79 | CARD_REWARD_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Feel No Pain
+  Alternatives: Take Offering | Take Feel No Pain | Take Carnage | Skip this card reward
+
+Act 2 Floor 23 | HP 32/39 | Gold 79 | MAP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=2
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 24 | HP 38/39 | Gold 99 | CARD_REWARD_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Skip this card reward
+  Alternatives: Take Blood for Blood | Take Cleave | Take Clash | Skip this card reward
+
+Act 2 Floor 24 | HP 38/39 | Gold 99 | MAP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=2
+  Alternatives: x=2 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 25 | HP 18/39 | Gold 124 | CARD_REWARD_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Wild Strike+
+  Alternatives: Take Wild Strike+ | Take Fire Breathing+ | Take Bloodletting | Skip this card reward
+
+Act 2 Floor 25 | HP 18/39 | Gold 124 | MAP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=2
+  Alternatives: x=2 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 27 | HP 18/39 | Gold 124 | REST_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 2 Floor 28 | HP 29/39 | Gold 124 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Buy card removal for 75 gold
+  Alternatives: Buy card removal for 75 gold | Buy Blood for Blood for 36 gold | Buy Clash for 49 gold | Buy Fire Breathing for 71 gold | Buy Deep Breath for 89 gold | Buy potion Heart of Iron for 104 gold | Buy potion Distilled Chaos for 77 gold | Buy potion Skill Potion for 50 gold | Leave the merchant
+  Follow-up selection: Select Strike
+
+Act 2 Floor 28 | HP 29/39 | Gold 49 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Buy Blood for Blood for 36 gold
+  Alternatives: Buy Blood for Blood for 36 gold | Buy Clash for 49 gold | Leave the merchant
+
+Act 2 Floor 28 | HP 29/39 | Gold 13 | MAP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=2 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 29 | HP 19/39 | Gold 32 | CARD_REWARD_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Carnage
+  Alternatives: Take Perfected Strike+ | Take Hemokinesis | Take Carnage | Skip this card reward
+
+Act 2 Floor 30 | HP 14/39 | Gold 48 | CARD_REWARD_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Dark Embrace
+  Alternatives: Take Rupture | Take Headbutt | Take Dark Embrace | Skip this card reward
+
+Act 2 Floor 30 | HP 14/39 | Gold 48 | MAP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=0
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 31 | HP 14/39 | Gold 48 | EVENT_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: [Rob] Obtain a Relic. Become Cursed - Shame.
+  Alternatives: [Rob] Obtain a Relic. Become Cursed - Shame. | [Leave]
+
+Act 2 Floor 32 | HP 14/39 | Gold 48 | REST_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 16 LLM combat decisions, first logged HP 72/80, last logged HP 64/80
+  Actions: Play Defend -> Play Defend -> Play Defend -> Play Bash on Jaw Worm (44 HP) -> ... -> Play Defend -> Play Strike on Jaw Worm (14 HP) -> Play Strike on Jaw Worm (10 HP) -> Play Strike on Jaw Worm (1 HP)
+  Combat context: Jaw Worm HP 44/44, Block 0, Intent DEBUG
+Act 1 Floor 4: 6 LLM combat decisions, first logged HP 70/74, last logged HP 65/74
+  Actions: Play Clothesline on Louse (16 HP) -> Play Defend -> Play Bash on Louse (17 HP) -> Play Strike on Louse (4 HP) -> Play Strike on Louse (9 HP) -> Play Strike on Louse (3 HP)
+  Combat context: Louse HP 17/17, Block 0, Intent DEBUG | Louse HP 16/16, Block 0, Intent DEBUG
+Act 1 Floor 5: 9 LLM combat decisions, first logged HP 71/74, last logged HP 71/74
+  Actions: Play Clothesline on Cultist (52 HP) -> Play Pommel Strike on Cultist (40 HP) -> End turn -> Play Bash on Cultist (31 HP) -> ... -> End turn -> Play Reckless Charge on Cultist (23 HP) -> Play Strike on Cultist (13 HP) -> Play Strike on Cultist (4 HP)
+  Combat context: Cultist HP 52/52, Block 0, Intent DEBUG
+Act 1 Floor 6: 20 LLM combat decisions, first logged HP 74/74, last logged HP 55/74
+  Actions: Play Clothesline on Acid Slime (M) (29 HP) -> Play Defend -> Use Liquid Bronze -> Play Reckless Charge on Acid Slime (M) (14 HP) -> ... -> Play Strike on Cultist (28 HP) -> Play Bash on Cultist (19 HP) -> Play True Grit -> Play Strike on Cultist (8 HP)
+  Combat context: Acid Slime (M) HP 29/29, Block 0, Intent DEBUG | Cultist HP 56/56, Block 0, Intent DEBUG
+Act 1 Floor 10: 14 LLM combat decisions, first logged HP 61/74, last logged HP 61/74
+  Actions: Play Strike on Slaver (49 HP) -> Play Strike on Slaver (43 HP) -> Play Defend -> Use Snecko Oil -> ... -> Play True Grit -> Play Anger on Slaver (9 HP) -> Use Liquid Bronze -> End turn
+  Combat context: Slaver HP 49/49, Block 0, Intent DEBUG
+Act 1 Floor 12: 13 LLM combat decisions, first logged HP 67/74, last logged HP 64/74
+  Actions: Play Clothesline on Looter (49 HP) -> Play Anger on Looter (37 HP) -> Play Defend -> End turn -> ... -> Play Bash on Looter (18 HP) -> Play Strike on Looter (10 HP) -> End turn -> Play Pommel Strike on Looter (1 HP)
+  Combat context: Looter HP 49/49, Block 0, Intent DEBUG
+Act 1 Floor 13: 26 LLM combat decisions, first logged HP 70/74, last logged HP 60/74
+  Actions: Play Anger on Sentry (42 HP) -> Play Strike on Sentry (36 HP) -> Play True Grit -> Use Cultist Potion -> ... -> Play Clothesline on Sentry (37 HP) -> Play Defend+ -> Play Bash on Sentry (20 HP) -> Play Strike on Sentry (6 HP)
+  Combat context: Sentry HP 45/45, Block 0, Intent DEBUG | Sentry HP 42/42, Block 0, Intent DEBUG | Sentry HP 44/44, Block 0, Intent DEBUG
+Act 1 Floor 14: 12 LLM combat decisions, first logged HP 66/74, last logged HP 60/74
+  Actions: Play Anger on Slaver (49 HP) -> Play Strike on Slaver (43 HP) -> Play True Grit -> Play Armaments+ -> ... -> Play Strike on Slaver (19 HP) -> Play Defend+ -> Play Anger on Slaver (13 HP) -> Play Pommel Strike on Slaver (7 HP)
+  Combat context: Slaver HP 49/49, Block 0, Intent DEBUG
+Act 1 Floor 16: 40 LLM combat decisions, first logged HP 66/74, last logged HP 13/74
+  Actions: Play Bash on The Guardian (250 HP) -> Play Anger on The Guardian (242 HP) -> Play Pommel Strike on The Guardian (233 HP) -> End turn -> ... -> Play Defend+ -> Play Anger on The Guardian (23 HP) -> Play Anger on The Guardian (10 HP) -> Play Strike+ on The Guardian (1 HP)
+  Combat context: The Guardian HP 250/250, Block 0, Intent DEBUG
+Act 2 Floor 18: 16 LLM combat decisions, first logged HP 60/74, last logged HP 50/74
+  Actions: Play Clothesline on Shelled Parasite (71 HP) -> Play Defend+ -> Play Defend -> End turn -> ... -> Play True Grit -> Play Bash on Shelled Parasite (30 HP) -> Play Strike on Shelled Parasite (24 HP) -> Play Strike on Shelled Parasite (11 HP)
+  Combat context: Shelled Parasite HP 71/71, Block 14, Intent DEBUG
+Act 2 Floor 19: 20 LLM combat decisions, first logged HP 56/74, last logged HP 15/74
+  Actions: Play Bash on Pointy (34 HP) -> Play Pommel Strike on Pointy (26 HP) -> Play Iron Wave on Pointy (13 HP) -> Use Ancient Potion -> ... -> Play Defend+ -> Play Defend+ -> Play Pommel Strike+ on Bear (19 HP) -> Play Clothesline on Bear (15 HP)
+  Combat context: Pointy HP 34/34, Block 0, Intent DEBUG | Romeo HP 38/38, Block 0, Intent DEBUG | Bear HP 41/41, Block 0, Intent DEBUG
+Act 2 Floor 23: 23 LLM combat decisions, first logged HP 26/39, last logged HP 26/39
+  Actions: Play Apparition -> Play Inflame+ -> Play Reckless Charge on Taskmaster (61 HP) -> Play Whirlwind -> ... -> Play Defend+ -> End turn -> Play Double Tap -> Play Pommel Strike on Slaver (13 HP)
+  Combat context: Slaver HP 52/52, Block 0, Intent ATTACK_DEBUFF | Taskmaster HP 61/61, Block 0, Intent ATTACK_DEBUFF | Slaver HP 52/52, Block 0, Intent ATTACK
+Act 2 Floor 24: 13 LLM combat decisions, first logged HP 32/39, last logged HP 32/39
+  Actions: Play Armaments+ -> Play Shrug It Off+ -> Play Anger+ on Chosen (101 HP) -> Play Whirlwind -> ... -> Play Strike on Chosen (26 HP) -> End turn -> Play Strike on Chosen (17 HP) -> Play Reckless Charge on Chosen (8 HP)
+  Combat context: Chosen HP 101/101, Block 0, Intent ATTACK
+Act 2 Floor 25: 34 LLM combat decisions, first logged HP 38/39, last logged HP 12/39
+  Actions: Play Apparition -> Play Whirlwind -> Play Flame Barrier -> Play Reckless Charge on Fungi Beast (19 HP) -> ... -> Play Defend -> Play Defend+ -> Play Double Tap+ -> Play Pommel Strike on Shelled Parasite (9 HP)
+  Combat context: Shelled Parasite HP 70/70, Block 14, Intent ATTACK_BUFF | Fungi Beast HP 24/24, Block 0, Intent BUFF
+Act 2 Floor 29: 24 LLM combat decisions, first logged HP 29/39, last logged HP 13/39
+  Actions: Play Clothesline on Cultist (56 HP) -> Play Iron Wave on Cultist (44 HP) -> End turn -> Play Apparition -> ... -> Play Strike on Cultist (33 HP) -> Play True Grit -> Play Wild Strike+ on Cultist (27 HP) -> Play Clothesline on Cultist (10 HP)
+  Combat context: Cultist HP 56/56, Block 0, Intent BUFF | Cultist HP 52/52, Block 0, Intent BUFF | Cultist HP 52/52, Block 0, Intent BUFF
+Act 2 Floor 30: 18 LLM combat decisions, first logged HP 19/39, last logged HP 8/39
+  Actions: Use Flex Potion -> Play Carnage on Snecko (123 HP) -> Play Strike on Snecko (98 HP) -> End turn -> ... -> Play Clothesline on Snecko (45 HP) -> Play Anger on Snecko (27 HP) -> Play True Grit -> Play Carnage on Snecko (18 HP)
+  Combat context: Snecko HP 123/123, Block 0, Intent STRONG_DEBUFF
+Act 2 Floor 33: 27 LLM combat decisions, first logged HP 25/39, last logged HP 25/39
+  Actions: Play Inflame+ -> Play Reckless Charge on Bronze Automaton (320 HP) -> Play Defend+ -> End turn -> ... -> Play Clothesline on Bronze Automaton (260 HP) -> Play Armaments+ -> Play Anger+ on Bronze Automaton (257 HP) -> Play Strike+ on Bronze Automaton (246 HP)
+  Combat context: Bronze Automaton HP 320/320, Block 0, Intent UNKNOWN
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 4 | HP 25/39 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Apparition, Bash, Wild Strike+, True Grit, Iron Wave, Strike, Pommel Strike, Defend, Strike
+  Enemies: Bronze Automaton HP 278/320, Block 3, Intent ATTACK | Orb HP 21/57, Block 0, Intent DEFEND
+  Chosen: Play Apparition
+  Alternatives: Play Apparition | Play Wild Strike+ on Bronze Automaton (269 HP) | Play Wild Strike+ on Orb (21 HP) | Play True Grit | Play Strike on Bronze Automaton (269 HP) | Play Strike on Orb (21 HP) | Play Defend | Play Strike on Bronze Automaton (269 HP) | Play Strike on Orb (21 HP) | Play Reckless Charge on Bronze Automaton (269 HP) | Play Reckless Charge on Orb (21 HP) | End turn
+
+Turn 4 | HP 25/39 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Apparition, Bash, Wild Strike+, True Grit, Iron Wave, Strike, Pommel Strike, Defend, Strike
+  Enemies: Bronze Automaton HP 278/320, Block 3, Intent ATTACK | Orb HP 21/57, Block 0, Intent DEFEND
+  Chosen: Play Strike on Bronze Automaton (269 HP)
+  Alternatives: Play Strike on Bronze Automaton (269 HP) | Play Strike on Orb (21 HP) | End turn
+
+Turn 5 | HP 25/39 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Shrug It Off, Defend, Blood for Blood, Armaments+, Strike, Defend+, Flame Barrier
+  Enemies: Bronze Automaton HP 260/320, Block 12, Intent DEFEND_BUFF | Orb HP 21/57, Block 0, Intent DEFEND
+  Chosen: Play Armaments+
+  Alternatives: Play Shrug It Off | Play Defend | Play Blood for Blood on Bronze Automaton (260 HP) | Play Blood for Blood on Orb (21 HP) | Play Armaments+ | Play Strike on Bronze Automaton (260 HP) | Play Strike on Orb (21 HP) | Play Defend+ | Play Flame Barrier | End turn
+
+Turn 5 | HP 25/39 | Block 5 | Energy 2 | COMBAT_DECISION
+  Hand: Shrug It Off+, Defend+, Blood for Blood+, Strike+, Defend+, Flame Barrier+
+  Enemies: Bronze Automaton HP 260/320, Block 12, Intent DEFEND_BUFF | Orb HP 21/57, Block 0, Intent DEFEND
+  Chosen: Play Blood for Blood+ on Orb (21 HP)
+  Alternatives: Play Shrug It Off+ | Play Defend+ | Play Blood for Blood+ on Bronze Automaton (260 HP) | Play Blood for Blood+ on Orb (21 HP) | Play Strike+ on Bronze Automaton (260 HP) | Play Strike+ on Orb (21 HP) | Play Defend+ | Play Flame Barrier+ | End turn
+
+Turn 5 | HP 25/39 | Block 5 | Energy 1 | COMBAT_DECISION
+  Hand: Shrug It Off+, Defend+, Strike+, Defend+, Flame Barrier+, Carnage
+  Enemies: Bronze Automaton HP 260/320, Block 12, Intent DEFEND_BUFF
+  Chosen: Play Strike+ on Bronze Automaton (260 HP)
+  Alternatives: Play Shrug It Off+ | Play Strike+ on Bronze Automaton (260 HP) | Play Defend+ | Play Flame Barrier+ | End turn
+
+Turn 5 | HP 25/39 | Block 5 | Energy 1 | COMBAT_DECISION
+  Hand: Shrug It Off+, Defend+, Strike+, Defend+, Flame Barrier+, Carnage
+  Enemies: Bronze Automaton HP 260/320, Block 12, Intent DEFEND_BUFF
+  Chosen: Play Shrug It Off+
+  Alternatives: Play Shrug It Off+ | Play Defend+ | Play Flame Barrier+ | End turn
+
+Turn 5 | HP 25/39 | Block 16 | Energy 0 | COMBAT_DECISION
+  Hand: Defend+, Defend+, Flame Barrier+, Carnage, Whirlwind
+  Enemies: Bronze Automaton HP 260/320, Block 0, Intent DEFEND_BUFF
+  Chosen: End turn
+  Alternatives: Play Whirlwind | End turn
+
+Turn 6 | HP 25/39 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Feel No Pain, Double Tap, Clothesline, Pommel Strike, Second Wind, Shame, Anger, Pommel Strike
+  Enemies: Bronze Automaton HP 260/320, Block 12, Intent ATTACK
+  Chosen: Play Second Wind
+  Alternatives: Play Feel No Pain | Play Double Tap | Play Clothesline on Bronze Automaton (260 HP) | Play Pommel Strike on Bronze Automaton (260 HP) | Play Second Wind | Play Anger on Bronze Automaton (260 HP) | Play Pommel Strike on Bronze Automaton (260 HP) | End turn
+
+Turn 6 | HP 25/39 | Block 15 | Energy 3 | COMBAT_DECISION
+  Hand: Clothesline, Pommel Strike, Anger, Pommel Strike, Bash, Armaments+, Strike+
+  Enemies: Bronze Automaton HP 260/320, Block 12, Intent ATTACK
+  Chosen: Play Clothesline on Bronze Automaton (260 HP)
+  Alternatives: Play Clothesline on Bronze Automaton (260 HP) | Play Pommel Strike on Bronze Automaton (260 HP) | Play Anger on Bronze Automaton (260 HP) | Play Pommel Strike on Bronze Automaton (260 HP) | Play Bash on Bronze Automaton (260 HP) | Play Armaments+ | Play Strike+ on Bronze Automaton (260 HP) | End turn
+
+Turn 6 | HP 25/39 | Block 15 | Energy 3 | COMBAT_DECISION
+  Hand: Clothesline, Pommel Strike, Anger, Pommel Strike, Bash, Armaments+, Strike+
+  Enemies: Bronze Automaton HP 260/320, Block 12, Intent ATTACK
+  Chosen: Play Armaments+
+  Alternatives: Play Anger on Bronze Automaton (257 HP) | Play Armaments+ | Play Strike+ on Bronze Automaton (257 HP) | End turn
+
+Turn 6 | HP 25/39 | Block 20 | Energy 0 | COMBAT_DECISION
+  Hand: Pommel Strike+, Anger+, Pommel Strike+, Bash+, Strike+
+  Enemies: Bronze Automaton HP 257/320, Block 0, Intent ATTACK
+  Chosen: Play Anger+ on Bronze Automaton (257 HP)
+  Alternatives: Play Anger+ on Bronze Automaton (257 HP) | Play Strike+ on Bronze Automaton (257 HP) | End turn
+
+Turn 6 | HP 25/39 | Block 20 | Energy 0 | COMBAT_DECISION
+  Hand: Pommel Strike+, Pommel Strike+, Bash+, Strike+
+  Enemies: Bronze Automaton HP 246/320, Block 0, Intent ATTACK
+  Chosen: Play Strike+ on Bronze Automaton (246 HP)
+  Alternatives: Play Strike+ on Bronze Automaton (246 HP) | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.

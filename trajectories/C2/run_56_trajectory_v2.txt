@@ -1,0 +1,470 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 2
+Floor reached: 33
+Score: 422
+Death reason: DEATH
+Boss: Collector
+Final keys: ruby=True, emerald=True, sapphire=True
+Final enemies: Torch Head (0/40 HP), Torch Head (0/44 HP), Torch Head (0/40 HP), Torch Head (34/41 HP), Torch Head (0/43 HP), The Collector (254/300 HP)
+
+# FINAL BUILD
+Deck (29 cards): Ascender's Bane, Strike, Strike, Strike, Strike, Defend+, Defend, Defend+, Defend, Bash, Power Through, Apotheosis+, Pommel Strike, Rampage, True Grit, True Grit, Power Through, Thunderclap, Impervious, Shockwave+, Inflame, Pommel Strike, Shrug It Off, Carnage, Offering, Shrug It Off, Dual Wield, Cleave+, Body Slam
+Relics: Burning Blood, War Paint, Happy Flower, Bag of Preparation, Bag of Marbles, Velvet Choker
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Obtain a random common Relic ]
+  Alternatives: [ Obtain a random rare Card ] | [ Obtain a random common Relic ] | [ Obtain a Curse Max HP +16 ] | [ Lose your starting Relic Obtain a random boss Relic ]
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: x=2 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 68/80 | Gold 113 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Power Through
+  Alternatives: Take Power Through | Take Thunderclap | Take Dual Wield | Skip this card reward
+
+Act 1 Floor 1 | HP 68/80 | Gold 113 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 2 | HP 68/80 | Gold 113 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Pray] Gain 100 Gold.
+  Alternatives: [Pray] Gain 100 Gold. | [Desecrate] Gain 275 Gold. Become Cursed - Regret. | [Leave]
+
+Act 1 Floor 3 | HP 68/80 | Gold 213 | SHOP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Apotheosis for 166 gold
+  Alternatives: Buy card removal for 75 gold | Buy Pommel Strike for 48 gold | Buy Searing Blow for 71 gold | Buy Armaments for 26 gold | Buy Flex for 49 gold | Buy Rupture for 67 gold | Buy Forethought for 97 gold | Buy Apotheosis for 166 gold | Buy relic Blood Vial for 145 gold | Buy relic The Boot for 143 gold | Buy relic Dolly's Mirror for 157 gold | Buy potion Essence of Steel for 77 gold | Buy potion Fire Potion for 50 gold | Buy potion Duplication Potion for 75 gold | Leave the merchant
+
+Act 1 Floor 3 | HP 68/80 | Gold 47 | SHOP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Leave the merchant
+  Alternatives: Buy Armaments for 26 gold | Leave the merchant
+
+Act 1 Floor 4 | HP 68/80 | Gold 47 | SHOP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Pommel Strike for 45 gold
+  Alternatives: Buy Thunderclap for 46 gold | Buy Pommel Strike for 45 gold | Buy Armaments for 47 gold | Buy Fire Breathing for 37 gold | Leave the merchant
+
+Act 1 Floor 5 | HP 74/80 | Gold 19 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Dark Embrace | Take Iron Wave | Take Entrench | Skip this card reward
+
+Act 1 Floor 5 | HP 74/80 | Gold 19 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 6 | HP 37/80 | Gold 52 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Rampage
+  Alternatives: Take Seeing Red | Take Body Slam | Take Rampage | Skip this card reward
+
+Act 1 Floor 6 | HP 37/80 | Gold 52 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 7 | HP 43/80 | Gold 67 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take True Grit
+  Alternatives: Take Perfected Strike | Take True Grit | Take Sentinel | Skip this card reward
+
+Act 1 Floor 8 | HP 48/80 | Gold 77 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Headbutt | Take Armaments | Take Sever Soul | Skip this card reward
+
+Act 1 Floor 8 | HP 48/80 | Gold 77 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 9 | HP 48/80 | Gold 103 | SAPPHIRE_KEY_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take linked relic Bag of Preparation and give up the Sapphire Key
+  Alternatives: Take linked relic Bag of Preparation and give up the Sapphire Key | Take the Sapphire Key and give up Bag of Preparation
+
+Act 1 Floor 10 | HP 48/80 | Gold 103 | SHOP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy potion Strength Potion for 49 gold
+  Alternatives: Buy card removal for 75 gold | Buy Pommel Strike for 46 gold | Buy Twin Strike for 50 gold | Buy Havoc for 53 gold | Buy True Grit for 23 gold | Buy Inflame for 73 gold | Buy Impatience for 92 gold | Buy potion Dexterity Potion for 51 gold | Buy potion Gambler's Brew for 74 gold | Buy potion Strength Potion for 49 gold | Leave the merchant
+
+Act 1 Floor 10 | HP 48/80 | Gold 54 | SHOP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy True Grit for 23 gold
+  Alternatives: Buy Pommel Strike for 46 gold | Buy Twin Strike for 50 gold | Buy Havoc for 53 gold | Buy True Grit for 23 gold | Buy potion Dexterity Potion for 51 gold | Leave the merchant
+
+Act 1 Floor 11 | HP 48/80 | Gold 31 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: smith: Upgrade one card; usually opens a GRID selection.
+  Alternatives: rest | smith | recall
+  Follow-up selection: Select Apotheosis
+
+Act 1 Floor 12 | HP 37/80 | Gold 59 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Take Power Through
+  Alternatives: Take Power Through | Take Sentinel | Take True Grit | Skip this card reward
+
+Act 1 Floor 12 | HP 37/80 | Gold 59 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=1 | x=2 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 13 | HP 33/80 | Gold 73 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Take Thunderclap
+  Alternatives: Take Thunderclap | Take Corruption | Take Feel No Pain | Skip this card reward
+
+Act 1 Floor 13 | HP 33/80 | Gold 73 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Move to x=4
+  Alternatives: x=2 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 14 | HP 39/80 | Gold 84 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Iron Wave | Take Sentinel | Take Twin Strike | Skip this card reward
+
+Act 1 Floor 15 | HP 39/80 | Gold 84 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 16 | HP 35/80 | Gold 189 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Take Impervious
+  Alternatives: Take Barricade | Take Impervious | Take Berserk | Skip this card reward
+
+Act 1 Floor 17 | HP 35/80 | Gold 189 | BOSS_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Take boss relic Velvet Choker
+  Alternatives: Take boss relic Pandora's Box | Take boss relic Velvet Choker | Take boss relic Coffee Dripper | Skip all boss relics
+
+Act 2 Floor 17 | HP 69/80 | Gold 189 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Move to x=0
+  Alternatives: x=0 | x=1 | x=3 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 18 | HP 52/80 | Gold 206 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Take Shockwave+
+  Alternatives: Take Pommel Strike | Take Shockwave+ | Take Headbutt | Skip this card reward
+
+Act 2 Floor 19 | HP 52/80 | Gold 206 | EVENT_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: [Leave]
+  Alternatives: [Read] | [Leave]
+
+Act 2 Floor 20 | HP 47/80 | Gold 223 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Take Inflame
+  Alternatives: Take Twin Strike | Take Fire Breathing | Take Inflame | Skip this card reward
+
+Act 2 Floor 21 | HP 50/80 | Gold 235 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Take Pommel Strike
+  Alternatives: Take Anger | Take True Grit | Take Pommel Strike | Skip this card reward
+
+Act 2 Floor 21 | HP 50/80 | Gold 235 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: x=0 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 22 | HP 56/80 | Gold 250 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Take Shrug It Off
+  Alternatives: Take Shockwave+ | Take Shrug It Off | Take Thunderclap+ | Skip this card reward
+
+Act 2 Floor 23 | HP 56/80 | Gold 250 | REST_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 2 Floor 23 | HP 80/80 | Gold 250 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 24 | HP 80/80 | Gold 250 | SHOP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Buy Carnage for 38 gold
+  Alternatives: Buy card removal for 75 gold | Buy Pommel Strike for 52 gold | Buy Carnage for 38 gold | Buy Shrug It Off for 45 gold | Buy Offering for 153 gold | Buy Inflame for 68 gold | Buy Swift Strike for 95 gold | Buy The Bomb for 168 gold | Buy relic Dream Catcher for 154 gold | Buy relic Sling of Courage for 155 gold | Buy potion Strength Potion for 52 gold | Buy potion Fear Potion for 48 gold | Buy potion Attack Potion for 51 gold | Leave the merchant
+
+Act 2 Floor 24 | HP 80/80 | Gold 212 | SHOP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Buy Offering for 153 gold
+  Alternatives: Buy card removal for 75 gold | Buy Pommel Strike for 52 gold | Buy Shrug It Off for 45 gold | Buy Offering for 153 gold | Buy Inflame for 68 gold | Buy Swift Strike for 95 gold | Buy The Bomb for 168 gold | Buy relic Dream Catcher for 154 gold | Buy relic Sling of Courage for 155 gold | Buy potion Strength Potion for 52 gold | Buy potion Fear Potion for 48 gold | Buy potion Attack Potion for 51 gold | Leave the merchant
+
+Act 2 Floor 24 | HP 80/80 | Gold 59 | SHOP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Buy Shrug It Off for 45 gold
+  Alternatives: Buy Pommel Strike for 52 gold | Buy Shrug It Off for 45 gold | Buy potion Strength Potion for 52 gold | Buy potion Fear Potion for 48 gold | Buy potion Attack Potion for 51 gold | Leave the merchant
+
+Act 2 Floor 25 | HP 80/80 | Gold 24 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Bludgeon | Take Thunderclap | Take Sword Boomerang | Skip this card reward
+
+Act 2 Floor 25 | HP 80/80 | Gold 24 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=2 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 26 | HP 80/80 | Gold 24 | SAPPHIRE_KEY_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=False
+  Chosen: Take the Sapphire Key and give up Ink Bottle
+  Alternatives: Take linked relic Ink Bottle and give up the Sapphire Key | Take the Sapphire Key and give up Ink Bottle
+
+Act 2 Floor 27 | HP 80/80 | Gold 24 | EVENT_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: [Pray] Transform a card.
+  Alternatives: [Pray] Transform a card. | [Leave]
+  Follow-up selection: Select Strike
+
+Act 2 Floor 27 | HP 80/80 | Gold 24 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Move to x=3
+  Alternatives: x=2 | x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 28 | HP 78/80 | Gold 39 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Take Cleave+
+  Alternatives: Take Combust | Take Power Through | Take Cleave+ | Skip this card reward
+
+Act 2 Floor 29 | HP 80/80 | Gold 39 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Move to x=3
+  Alternatives: x=2 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 30 | HP 80/80 | Gold 39 | REST_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: recall: Take the Ruby Key.
+  Alternatives: rest | smith | recall
+
+Act 2 Floor 31 | HP 78/80 | Gold 51 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=True, emerald=True, sapphire=True
+  Chosen: Take Body Slam
+  Alternatives: Take Heavy Blade | Take Flex+ | Take Body Slam | Skip this card reward
+
+Act 2 Floor 31 | HP 78/80 | Gold 51 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=True, emerald=True, sapphire=True
+  Chosen: Move to x=5
+  Alternatives: x=3 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 32 | HP 78/80 | Gold 51 | REST_DECISION
+  Act boss: Collector
+  Keys: ruby=True, emerald=True, sapphire=True
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 10 LLM combat decisions, first logged HP 72/80, last logged HP 62/80
+  Actions: Play Bash on Jaw Worm (42 HP) -> Play Defend -> Play Strike on Jaw Worm (34 HP) -> Play Strike on Jaw Worm (25 HP) -> ... -> Play Strike on Jaw Worm (16 HP) -> Play Defend+ -> Play Bash on Jaw Worm (10 HP) -> Play Strike on Jaw Worm (7 HP)
+  Combat context: Jaw Worm HP 42/42, Block 0, Intent DEBUG
+Act 1 Floor 5: 9 LLM combat decisions, first logged HP 68/80, last logged HP 68/80
+  Actions: Play Bash on Cultist (55 HP) -> Play Pommel Strike on Cultist (47 HP) -> End turn -> Play Defend+ -> ... -> Play Strike on Cultist (25 HP) -> End turn -> Play Bash on Cultist (16 HP) -> Play Strike on Cultist (8 HP)
+  Combat context: Cultist HP 55/55, Block 0, Intent DEBUG
+Act 1 Floor 6: 18 LLM combat decisions, first logged HP 74/80, last logged HP 31/80
+  Actions: Play Strike on Gremlin Nob (89 HP) -> Play Strike on Gremlin Nob (83 HP) -> Play Pommel Strike on Gremlin Nob (77 HP) -> End turn -> ... -> Play Strike on Gremlin Nob (14 HP) -> Play Defend+ -> Play Defend -> Play Strike on Gremlin Nob (5 HP)
+  Combat context: Gremlin Nob HP 89/89, Block 0, Intent DEBUG
+Act 1 Floor 7: 7 LLM combat decisions, first logged HP 37/80, last logged HP 37/80
+  Actions: Play Strike on Acid Slime (S) (12 HP) -> Play Strike on Acid Slime (S) (6 HP) -> Play Defend+ -> Use Distilled Chaos -> Play Bash on Spike Slime (M) (19 HP) -> Play Strike on Spike Slime (M) (11 HP) -> Play Rampage on Spike Slime (M) (2 HP)
+  Combat context: Acid Slime (S) HP 12/12, Block 0, Intent DEBUG | Spike Slime (M) HP 34/34, Block 0, Intent DEBUG
+Act 1 Floor 8: 15 LLM combat decisions, first logged HP 43/80, last logged HP 42/80
+  Actions: Play Power Through -> Play Strike on Slaver (48 HP) -> Play Strike on Slaver (42 HP) -> Play Bash on Slaver (36 HP) -> ... -> Play Power Through -> Play Strike on Slaver (16 HP) -> Play Strike on Slaver (10 HP) -> Play Strike on Slaver (4 HP)
+  Combat context: Slaver HP 48/48, Block 0, Intent DEBUG
+Act 1 Floor 12: 20 LLM combat decisions, first logged HP 48/80, last logged HP 31/80
+  Actions: Play Apotheosis+ -> End turn -> Use Strength Potion -> Play Strike+ on Lagavulin (141 HP) -> ... -> Play Strike+ on Lagavulin (36 HP) -> Play Defend+ -> Play Strike+ on Lagavulin (21 HP) -> Play Strike+ on Lagavulin (6 HP)
+  Combat context: Lagavulin HP 141/141, Block 8, Intent DEBUG
+Act 1 Floor 13: 22 LLM combat decisions, first logged HP 37/80, last logged HP 27/80
+  Actions: Play Bash on Sneaky Gremlin (11 HP) -> Play Defend+ -> Use Block Potion -> Play Apotheosis+ -> ... -> Play Strike+ on Mad Gremlin (21 HP) -> Play Defend+ -> Play Pommel Strike+ on Mad Gremlin (12 HP) -> Play Strike+ on Mad Gremlin (2 HP)
+  Combat context: Mad Gremlin HP 22/22, Block 0, Intent ATTACK | Gremlin Wizard HP 22/22, Block 0, Intent UNKNOWN | Sneaky Gremlin HP 11/11, Block 0, Intent ATTACK | Mad Gremlin HP 21/21, Block 0, Intent ATTACK
+Act 1 Floor 14: 9 LLM combat decisions, first logged HP 33/80, last logged HP 33/80
+  Actions: Play Bash on Fungi Beast (24 HP) -> Play Strike on Fungi Beast (12 HP) -> Play Power Through -> End turn -> ... -> Play Strike on Fungi Beast (24 HP) -> Play Pommel Strike on Fungi Beast (15 HP) -> End turn -> Play Strike on Fungi Beast (2 HP)
+  Combat context: Fungi Beast HP 28/28, Block 0, Intent ATTACK | Fungi Beast HP 24/24, Block 0, Intent ATTACK
+Act 1 Floor 16: 43 LLM combat decisions, first logged HP 63/80, last logged HP 29/80
+  Actions: Play Apotheosis+ -> Use Swift Potion -> Play Power Through+ -> Play Bash+ on Hexaghost (264 HP) -> ... -> Play Defend+ -> Play Pommel Strike+ on Hexaghost (44 HP) -> Play Strike+ on Hexaghost (34 HP) -> Play Rampage+ on Hexaghost (25 HP)
+  Combat context: Hexaghost HP 264/264, Block 0, Intent UNKNOWN
+Act 2 Floor 18: 33 LLM combat decisions, first logged HP 69/80, last logged HP 46/80
+  Actions: Play Impervious -> Play Pommel Strike on Shelled Parasite (73 HP) -> Play Strike on Shelled Parasite (73 HP) -> Play Bash on Shelled Parasite (65 HP) -> ... -> Play Defend+ -> Play Pommel Strike+ on Shelled Parasite (9 HP) -> End turn -> Play Rampage+ on Shelled Parasite (4 HP)
+  Combat context: Shelled Parasite HP 73/73, Block 14, Intent ATTACK
+Act 2 Floor 20: 12 LLM combat decisions, first logged HP 52/80, last logged HP 41/80
+  Actions: Play Thunderclap -> Play Shockwave+ -> Play Pommel Strike on Spheric Guardian (20 HP) -> Play Apotheosis+ -> ... -> Play Strike+ on Spheric Guardian (17 HP) -> Play Impervious+ -> End turn -> Play Bash+ on Spheric Guardian (4 HP)
+  Combat context: Spheric Guardian HP 20/20, Block 40, Intent DEFEND
+Act 2 Floor 21: 24 LLM combat decisions, first logged HP 47/80, last logged HP 44/80
+  Actions: Play Inflame -> Play Thunderclap -> Play Rampage on Snecko (116 HP) -> Play Strike on Snecko (101 HP) -> ... -> Play Power Through+ -> Play Strike+ on Snecko (23 HP) -> End turn -> Play Thunderclap+
+  Combat context: Snecko HP 125/125, Block 0, Intent STRONG_DEBUFF
+Act 2 Floor 22: 23 LLM combat decisions, first logged HP 50/80, last logged HP 50/80
+  Actions: Play Rampage on Centurion (81 HP) -> Play Strike on Centurion (69 HP) -> Play Pommel Strike on Centurion (60 HP) -> End turn -> ... -> Play Rampage+ on Mystic (33 HP) -> End turn -> Play Strike+ on Mystic (25 HP) -> Play Strike+ on Mystic (7 HP)
+  Combat context: Centurion HP 81/81, Block 0, Intent DEFEND | Mystic HP 51/51, Block 0, Intent BUFF
+Act 2 Floor 25: 21 LLM combat decisions, first logged HP 80/80, last logged HP 74/80
+  Actions: Play Inflame -> Play Carnage on Cultist (50 HP) -> Play Strike on Cultist (17 HP) -> Play Strike on Cultist (5 HP) -> ... -> Play Shrug It Off+ -> End turn -> Play Bash+ on Cultist (42 HP) -> Play Carnage+ on Cultist (24 HP)
+  Combat context: Cultist HP 55/55, Block 0, Intent BUFF | Cultist HP 55/55, Block 0, Intent BUFF | Cultist HP 50/50, Block 0, Intent BUFF
+Act 2 Floor 28: 30 LLM combat decisions, first logged HP 80/80, last logged HP 72/80
+  Actions: Play Pommel Strike on Fungi Beast (28 HP) -> Play Pommel Strike on Fungi Beast (15 HP) -> Play Defend -> Play True Grit -> ... -> Play Strike+ on Shelled Parasite (42 HP) -> End turn -> Play Strike+ on Shelled Parasite (26 HP) -> Play Rampage+ on Shelled Parasite (20 HP)
+  Combat context: Shelled Parasite HP 71/71, Block 14, Intent ATTACK | Fungi Beast HP 28/28, Block 0, Intent BUFF
+Act 2 Floor 29: 4 LLM combat decisions, first logged HP 78/80, last logged HP 78/80
+  Actions: Play Apotheosis+ -> Play Shockwave+ -> Play Shrug It Off+ -> Use Smoke Bomb on Slaver
+  Combat context: Slaver HP 50/50, Block 0, Intent ATTACK | Taskmaster HP 57/57, Block 0, Intent ATTACK_DEBUFF | Slaver HP 49/49, Block 0, Intent ATTACK
+Act 2 Floor 31: 14 LLM combat decisions, first logged HP 80/80, last logged HP 72/80
+  Actions: Play Inflame -> Play Shockwave+ -> Play Rampage on Snake Plant (82 HP) -> Play Shrug It Off -> ... -> Play Offering -> Play Dual Wield -> Play Apotheosis+ -> Play Carnage+ on Snake Plant (30 HP)
+  Combat context: Snake Plant HP 82/82, Block 0, Intent ATTACK
+Act 2 Floor 33: 40 LLM combat decisions, first logged HP 80/80, last logged HP 6/80
+  Actions: Play Shockwave+ -> Play Power Through -> Play Pommel Strike on The Collector (300 HP) -> Play Apotheosis+ -> ... -> Play Thunderclap+ -> Play Bash+ on Torch Head (33 HP) -> Play Strike+ on Torch Head (18 HP) -> Play Rampage+ on Torch Head (5 HP)
+  Combat context: The Collector HP 300/300, Block 0, Intent UNKNOWN
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 7 | HP 32/80 | Block 12 | Energy 4 | COMBAT_DECISION
+  Hand: Wound, Defend+, True Grit+, Rampage+, Strike+, Shrug It Off+, Carnage+
+  Enemies: Torch Head HP 22/44, Block 0, Intent ATTACK | The Collector HP 265/300, Block 0, Intent DEFEND_BUFF
+  Chosen: Play Carnage+ on Torch Head (22 HP)
+  Alternatives: Play Defend+ | Play True Grit+ | Play Rampage+ on Torch Head (22 HP) | Play Rampage+ on The Collector (265 HP) | Play Strike+ on Torch Head (22 HP) | Play Strike+ on The Collector (265 HP) | Play Shrug It Off+ | Play Carnage+ on Torch Head (22 HP) | Play Carnage+ on The Collector (265 HP) | End turn
+
+Turn 8 | HP 32/80 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Wound, Power Through+, Wound, Thunderclap+, Pommel Strike+
+  Enemies: Torch Head HP 1/44, Block 0, Intent ATTACK | The Collector HP 265/300, Block 18, Intent UNKNOWN
+  Chosen: Play Thunderclap+
+  Alternatives: Play Power Through+ | Play Thunderclap+ | Play Pommel Strike+ on Torch Head (1 HP) | Play Pommel Strike+ on The Collector (265 HP) | End turn
+
+Turn 8 | HP 32/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Wound, Power Through+, Wound, Pommel Strike+
+  Enemies: The Collector HP 265/300, Block 11, Intent UNKNOWN
+  Chosen: Play Power Through+
+  Alternatives: Play Power Through+ | Play Pommel Strike+ on The Collector (265 HP) | End turn
+
+Turn 8 | HP 32/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Wound, Power Through+, Wound, Pommel Strike+
+  Enemies: The Collector HP 265/300, Block 11, Intent UNKNOWN
+  Chosen: Play Pommel Strike+ on The Collector (265 HP)
+  Alternatives: Play Pommel Strike+ on The Collector (265 HP) | End turn
+
+Turn 8 | HP 32/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Wound, Power Through+, Wound, Pommel Strike+
+  Enemies: The Collector HP 265/300, Block 11, Intent UNKNOWN
+  Chosen: Play Shrug It Off+
+  Alternatives: Play Strike+ on The Collector (261 HP) | Play Shrug It Off+ | End turn
+
+Turn 9 | HP 32/80 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Wound, Wound, Defend+, True Grit+, Wound
+  Enemies: Torch Head HP 40/40, Block 0, Intent ATTACK | Torch Head HP 41/41, Block 0, Intent ATTACK | The Collector HP 261/300, Block 0, Intent ATTACK
+  Chosen: Play Defend+
+  Alternatives: Play Defend+ | Play True Grit+ | End turn
+
+Turn 9 | HP 32/80 | Block 8 | Energy 3 | COMBAT_DECISION
+  Hand: Wound, Wound, True Grit+, Wound
+  Enemies: Torch Head HP 40/40, Block 0, Intent ATTACK | Torch Head HP 41/41, Block 0, Intent ATTACK | The Collector HP 261/300, Block 0, Intent ATTACK
+  Chosen: Play True Grit+
+  Alternatives: Play True Grit+ | End turn
+
+Turn 9 | HP 32/80 | Block 17 | Energy 2 | HAND_SELECT_DECISION
+  Hand: Wound, Wound, Wound
+  Enemies: Torch Head HP 40/40, Block 0, Intent ATTACK | Torch Head HP 41/41, Block 0, Intent ATTACK | The Collector HP 261/300, Block 0, Intent ATTACK
+  Chosen: Select Wound
+  Alternatives: Select Wound | Select Wound | Select Wound
+
+Turn 10 | HP 6/80 | Block 0 | Energy 5 | COMBAT_DECISION
+  Hand: Strike+, Dual Wield+, Thunderclap+, Rampage+, Bash+
+  Enemies: Torch Head HP 40/40, Block 0, Intent ATTACK | Torch Head HP 41/41, Block 0, Intent ATTACK | The Collector HP 261/300, Block 0, Intent ATTACK
+  Chosen: Play Thunderclap+
+  Alternatives: Play Strike+ on Torch Head (40 HP) | Play Strike+ on Torch Head (41 HP) | Play Strike+ on The Collector (261 HP) | Play Dual Wield+ | Play Thunderclap+ | Play Rampage+ on Torch Head (40 HP) | Play Rampage+ on Torch Head (41 HP) | Play Rampage+ on The Collector (261 HP) | Play Bash+ on Torch Head (40 HP) | Play Bash+ on Torch Head (41 HP) | Play Bash+ on The Collector (261 HP) | End turn
+
+Turn 10 | HP 6/80 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Strike+, Dual Wield+, Rampage+, Bash+
+  Enemies: Torch Head HP 33/40, Block 0, Intent ATTACK | Torch Head HP 34/41, Block 0, Intent ATTACK | The Collector HP 254/300, Block 0, Intent ATTACK
+  Chosen: Play Bash+ on Torch Head (33 HP)
+  Alternatives: Play Strike+ on Torch Head (33 HP) | Play Strike+ on Torch Head (34 HP) | Play Strike+ on The Collector (254 HP) | Play Dual Wield+ | Play Rampage+ on Torch Head (33 HP) | Play Rampage+ on Torch Head (34 HP) | Play Rampage+ on The Collector (254 HP) | Play Bash+ on Torch Head (33 HP) | Play Bash+ on Torch Head (34 HP) | Play Bash+ on The Collector (254 HP) | End turn
+
+Turn 10 | HP 6/80 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Strike+, Dual Wield+, Rampage+, Bash+
+  Enemies: Torch Head HP 33/40, Block 0, Intent ATTACK | Torch Head HP 34/41, Block 0, Intent ATTACK | The Collector HP 254/300, Block 0, Intent ATTACK
+  Chosen: Play Strike+ on Torch Head (18 HP)
+  Alternatives: Play Strike+ on Torch Head (18 HP) | Play Strike+ on Torch Head (34 HP) | Play Strike+ on The Collector (254 HP) | Play Dual Wield+ | Play Rampage+ on Torch Head (18 HP) | Play Rampage+ on Torch Head (34 HP) | Play Rampage+ on The Collector (254 HP) | End turn
+
+Turn 10 | HP 6/80 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Strike+, Dual Wield+, Rampage+, Bash+
+  Enemies: Torch Head HP 33/40, Block 0, Intent ATTACK | Torch Head HP 34/41, Block 0, Intent ATTACK | The Collector HP 254/300, Block 0, Intent ATTACK
+  Chosen: Play Rampage+ on Torch Head (5 HP)
+  Alternatives: Play Dual Wield+ | Play Rampage+ on Torch Head (5 HP) | Play Rampage+ on Torch Head (34 HP) | Play Rampage+ on The Collector (254 HP) | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.

@@ -1,0 +1,46 @@
+{
+  "reflection_version": "reflection-v0.2",
+  "source_run": 63,
+  "source_run_id": "20261201T133558_757296Z",
+  "model": "gpt-5.6-luna",
+  "generated_at": "2026-12-01T15:24:20.519468+00:00",
+  "summary": "The run’s main failure was cumulative HP loss in Act 2, leaving only 22 HP for the Champ and little margin for combat mistakes. The deck had strong damage tools and several defensive cards, but the final combat still showed a failure to prioritize immediate survival. The run also repeatedly gave up the Sapphire Key for relics, which is a poor trade when the objective is to reach the Heart.",
+  "lessons": [
+    {
+      "category": "COMBAT",
+      "title": "At low HP, block before spending energy on modest damage or draw",
+      "situation": "When facing an attack at low HP and the enemy cannot be killed this turn, especially with zero block.",
+      "lesson": "Prioritize a legal block card before Pommel Strike or other non-defensive actions unless the damage directly prevents lethal. In the Champ fight, preserving HP for the next turn was more important than adding incremental damage.",
+      "evidence_points": [
+        "Turn 5 against the Champ: at 22/85 HP with 0 Block and 2 Energy, the hand contained two Defends and Pommel Strike+, but Pommel Strike+ was chosen.",
+        "Turn 6 began at 21/85 HP with 0 Block, confirming that the previous turn did not sufficiently mitigate the attack."
+      ],
+      "reasoning": "The Champ was still at 302 HP and could not be defeated by the available two-energy hand, while Defend was legal. The subsequent HP loss shows that choosing damage instead of immediate defense reduced the already-small survival margin.",
+      "confidence": "high"
+    },
+    {
+      "category": "CARD_REWARD",
+      "title": "Use shops to control deck size once damage is already abundant",
+      "situation": "When a shop offers removal and the deck already contains many attacks and several useful defensive cards.",
+      "lesson": "Prefer removing a weak or redundant card over buying another marginal attack/debuff card when the deck is becoming diluted. Keep adding cards only when they solve a clear need such as block, draw, or scaling.",
+      "evidence_points": [
+        "The final build contained 30 cards, including five Strikes and numerous additional attacks such as Bash, Hemokinesis, Sword Boomerang, Uppercut+, Blood for Blood, Bludgeon, Rampage, Clothesline, Cleave, and Pommel Strike+.",
+        "At the Act 2 shop, card removal for 75 gold was available, but the run instead bought Regen Potion, Power Through, and Clothesline."
+      ],
+      "reasoning": "The purchases did add useful tools, especially Power Through, but the final deck remained large and attack-heavy. In future shops, once core damage and defense are covered, removal can improve draw quality more reliably than another situational card.",
+      "confidence": "medium"
+    },
+    {
+      "category": "BOSS_REWARD",
+      "title": "Do not give up Heart keys for optional relics",
+      "situation": "When pursuing the Heart and choosing between a required key and a linked relic.",
+      "lesson": "Take the Sapphire Key unless the run has explicitly abandoned the Heart objective. Optional relic upgrades are not worth permanently preventing the Heart route.",
+      "evidence_points": [
+        "Act 1 Floor 9: the run chose Lantern and gave up the Sapphire Key.",
+        "Act 2 Floor 26: the run again chose Bottled Lightning and gave up the Sapphire Key; the final keys were ruby=False, emerald=True, sapphire=False."
+      ],
+      "reasoning": "Both decisions traded away the same required objective for optional relic value, leaving the run unable to complete the Heart key set regardless of later performance.",
+      "confidence": "high"
+    }
+  ]
+}

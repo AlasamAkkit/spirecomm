@@ -1,0 +1,265 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 1
+Floor reached: 13
+Score: 125
+Death reason: DEATH
+Boss: Slime Boss
+Final keys: ruby=False, emerald=False, sapphire=False
+Final enemies: Lagavulin (19/113 HP)
+
+# FINAL BUILD
+Deck (15 cards): Ascender's Bane, Strike, Strike, Strike, Defend, Defend, Defend, Bash, Shrug It Off, Hemokinesis, Shrug It Off, Thunderclap, Shockwave, Sword Boomerang, True Grit
+Relics: Burning Blood, Peace Pipe, Molten Egg, Self-Forming Clay
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Lose 8 Max HP Remove 2 Cards ]
+  Alternatives: [ Choose a colorless Card to obtain ] | [ Obtain 3 random Potions ] | [ Lose 8 Max HP Remove 2 Cards ] | [ Lose your starting Relic Obtain a random boss Relic ]
+  Follow-up selection: Select Strike
+  Follow-up selection: Select Defend
+
+Act 1 Floor 0 | HP 72/72 | Gold 99 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=4
+  Alternatives: x=1 | x=3 | x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 72/72 | Gold 116 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shrug It Off
+  Alternatives: Take Body Slam | Take Intimidate | Take Shrug It Off | Skip this card reward
+
+Act 1 Floor 2 | HP 72/72 | Gold 116 | EVENT_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Leave It] Lose 37 Gold.
+  Alternatives: [Gather Gold] Gain 75 Gold. Lose 11 HP. | [Leave It] Lose 37 Gold.
+
+Act 1 Floor 3 | HP 72/72 | Gold 79 | SHOP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Hemokinesis for 79 gold
+  Alternatives: Buy card removal for 75 gold | Buy Hemokinesis for 79 gold | Buy Havoc for 24 gold | Buy potion Regen Potion for 75 gold | Buy potion Flex Potion for 48 gold | Buy potion Block Potion for 48 gold | Leave the merchant
+
+Act 1 Floor 3 | HP 72/72 | Gold 0 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: x=2 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 4 | HP 72/72 | Gold 17 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shrug It Off
+  Alternatives: Take Shrug It Off | Take Rage | Take Heavy Blade | Skip this card reward
+
+Act 1 Floor 5 | HP 72/72 | Gold 17 | EVENT_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Forget] Remove a card from your deck.
+  Alternatives: [Forget] Remove a card from your deck. | [Change] Transform a card in your deck. | [Grow] Upgrade a card in your deck.
+  Follow-up selection: Select Strike
+
+Act 1 Floor 6 | HP 31/72 | Gold 50 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Thunderclap
+  Alternatives: Take Bloodletting | Take True Grit | Take Thunderclap | Skip this card reward
+
+Act 1 Floor 6 | HP 31/72 | Gold 50 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: x=0 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 7 | HP 33/72 | Gold 61 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shockwave
+  Alternatives: Take Sword Boomerang | Take Fiend Fire | Take Shockwave | Skip this card reward
+
+Act 1 Floor 8 | HP 12/72 | Gold 81 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Sword Boomerang
+  Alternatives: Take Sword Boomerang | Take Heavy Blade | Take Seeing Red | Skip this card reward
+
+Act 1 Floor 8 | HP 12/72 | Gold 81 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 9 | HP 12/72 | Gold 81 | SAPPHIRE_KEY_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take linked relic Molten Egg and give up the Sapphire Key
+  Alternatives: Take linked relic Molten Egg and give up the Sapphire Key | Take the Sapphire Key and give up Molten Egg
+
+Act 1 Floor 10 | HP 12/72 | Gold 81 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | toke | recall
+
+Act 1 Floor 11 | HP 33/72 | Gold 81 | SAPPHIRE_KEY_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take linked relic Self-Forming Clay and give up the Sapphire Key
+  Alternatives: Take linked relic Self-Forming Clay and give up the Sapphire Key | Take the Sapphire Key and give up Self-Forming Clay
+
+Act 1 Floor 11 | HP 33/72 | Gold 81 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: x=0 | x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 12 | HP 33/72 | Gold 81 | SHOP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy potion Fear Potion for 52 gold
+  Alternatives: Buy card removal for 75 gold | Buy Uppercut+ for 79 gold | Buy Thunderclap+ for 52 gold | Buy True Grit for 25 gold | Buy Armaments for 46 gold | Buy Combust for 72 gold | Buy potion Fear Potion for 52 gold | Buy potion Regen Potion for 72 gold | Buy potion Elixir for 77 gold | Leave the merchant
+
+Act 1 Floor 12 | HP 33/72 | Gold 29 | SHOP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy True Grit for 25 gold
+  Alternatives: Buy True Grit for 25 gold | Leave the merchant
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 7 LLM combat decisions, first logged HP 72/72, last logged HP 72/72
+  Actions: Play Bash on Acid Slime (S) (13 HP) -> Play Strike on Acid Slime (S) (5 HP) -> Play Strike on Spike Slime (M) (32 HP) -> Play Strike on Spike Slime (M) (26 HP) -> Play Strike on Spike Slime (M) (20 HP) -> Play Bash on Spike Slime (M) (14 HP) -> Play Strike on Spike Slime (M) (6 HP)
+  Combat context: Acid Slime (S) HP 13/13, Block 0, Intent DEBUG | Spike Slime (M) HP 32/32, Block 0, Intent DEBUG
+Act 1 Floor 4: 7 LLM combat decisions, first logged HP 72/72, last logged HP 70/72
+  Actions: Play Shrug It Off -> Play Strike on Jaw Worm (43 HP) -> Play Defend -> Play Bash on Jaw Worm (37 HP) -> Play Hemokinesis on Jaw Worm (29 HP) -> Play Strike on Jaw Worm (7 HP) -> Play Strike on Jaw Worm (4 HP)
+  Combat context: Jaw Worm HP 43/43, Block 0, Intent DEBUG
+Act 1 Floor 6: 28 LLM combat decisions, first logged HP 72/72, last logged HP 27/72
+  Actions: Play Hemokinesis on Sentry (41 HP) -> Play Defend -> Play Defend -> End turn -> ... -> Play Hemokinesis on Sentry (34 HP) -> Play Bash on Sentry (19 HP) -> Play Shrug It Off -> Play Hemokinesis on Sentry (11 HP)
+  Combat context: Sentry HP 42/42, Block 0, Intent DEBUG | Sentry HP 41/41, Block 0, Intent DEBUG | Sentry HP 42/42, Block 0, Intent DEBUG
+Act 1 Floor 7: 9 LLM combat decisions, first logged HP 31/72, last logged HP 29/72
+  Actions: Play Hemokinesis on Cultist (52 HP) -> Play Strike on Cultist (37 HP) -> Play Defend -> End turn -> ... -> Play Shrug It Off -> End turn -> Play Thunderclap -> Play Hemokinesis on Cultist (17 HP)
+  Combat context: Cultist HP 52/52, Block 0, Intent DEBUG
+Act 1 Floor 8: 29 LLM combat decisions, first logged HP 33/72, last logged HP 6/72
+  Actions: Play Shrug It Off -> Play Hemokinesis on Acid Slime (L) (71 HP) -> Play Defend -> End turn -> ... -> End turn -> Play Bash on Acid Slime (M) (18 HP) -> Play Strike on Acid Slime (M) (10 HP) -> Play Strike on Acid Slime (M) (1 HP)
+  Combat context: Acid Slime (L) HP 71/71, Block 0, Intent DEBUG
+Act 1 Floor 13: 23 LLM combat decisions, first logged HP 33/72, last logged HP 8/72
+  Actions: Use Fear Potion on Lagavulin -> Play Hemokinesis on Lagavulin (113 HP) -> Play Strike on Lagavulin (99 HP) -> Play Shrug It Off -> ... -> End turn -> Play Sword Boomerang -> Play Hemokinesis on Lagavulin (38 HP) -> Play Defend
+  Combat context: Lagavulin HP 113/113, Block 8, Intent DEBUG
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 5 | HP 19/72 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Hemokinesis, True Grit, Shrug It Off, Strike, Defend
+  Enemies: Lagavulin HP 57/113, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Hemokinesis on Lagavulin (57 HP) | Play True Grit | Play Shrug It Off | Play Strike on Lagavulin (57 HP) | Play Defend | End turn
+
+Turn 5 | HP 19/72 | Block 4 | Energy 2 | COMBAT_DECISION
+  Hand: Hemokinesis, True Grit, Shrug It Off, Strike
+  Enemies: Lagavulin HP 57/113, Block 0, Intent ATTACK
+  Chosen: Play Shrug It Off
+  Alternatives: Play Hemokinesis on Lagavulin (57 HP) | Play True Grit | Play Shrug It Off | Play Strike on Lagavulin (57 HP) | End turn
+
+Turn 5 | HP 19/72 | Block 4 | Energy 2 | COMBAT_DECISION
+  Hand: Hemokinesis, True Grit, Shrug It Off, Strike
+  Enemies: Lagavulin HP 57/113, Block 0, Intent ATTACK
+  Chosen: Play True Grit
+  Alternatives: Play Hemokinesis on Lagavulin (57 HP) | Play True Grit | Play Strike on Lagavulin (57 HP) | Play Thunderclap | End turn
+
+Turn 6 | HP 16/72 | Block 3 | Energy 3 | COMBAT_DECISION
+  Hand: Defend, Shrug It Off, Sword Boomerang, Bash, Defend
+  Enemies: Lagavulin HP 57/113, Block 0, Intent ATTACK
+  Chosen: Play Shrug It Off
+  Alternatives: Play Defend | Play Shrug It Off | Play Sword Boomerang | Play Bash on Lagavulin (57 HP) | Play Defend | End turn
+
+Turn 6 | HP 16/72 | Block 10 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Sword Boomerang, Bash, Defend, Strike
+  Enemies: Lagavulin HP 57/113, Block 0, Intent ATTACK
+  Chosen: Play Sword Boomerang
+  Alternatives: Play Defend | Play Sword Boomerang | Play Bash on Lagavulin (57 HP) | Play Defend | Play Strike on Lagavulin (57 HP) | End turn
+
+Turn 6 | HP 16/72 | Block 10 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Sword Boomerang, Bash, Defend, Strike
+  Enemies: Lagavulin HP 57/113, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Defend | Play Defend | Play Strike on Lagavulin (48 HP) | End turn
+
+Turn 7 | HP 10/72 | Block 3 | Energy 3 | COMBAT_DECISION
+  Hand: Strike, Shrug It Off, Defend, True Grit, Defend
+  Enemies: Lagavulin HP 48/113, Block 0, Intent STRONG_DEBUFF
+  Chosen: Play Strike on Lagavulin (48 HP)
+  Alternatives: Play Strike on Lagavulin (48 HP) | Play Shrug It Off | Play Defend | Play True Grit | Play Defend | End turn
+
+Turn 7 | HP 10/72 | Block 3 | Energy 2 | COMBAT_DECISION
+  Hand: Shrug It Off, Defend, True Grit, Defend
+  Enemies: Lagavulin HP 41/113, Block 0, Intent STRONG_DEBUFF
+  Chosen: Play Shrug It Off
+  Alternatives: Play Shrug It Off | Play Defend | Play True Grit | Play Defend | End turn
+
+Turn 7 | HP 10/72 | Block 10 | Energy 1 | COMBAT_DECISION
+  Hand: Defend, True Grit, Defend, Shrug It Off
+  Enemies: Lagavulin HP 41/113, Block 0, Intent STRONG_DEBUFF
+  Chosen: End turn
+  Alternatives: Play Defend | Play True Grit | Play Defend | Play Shrug It Off | End turn
+
+Turn 8 | HP 10/72 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Defend, Hemokinesis, Bash, Sword Boomerang, Thunderclap
+  Enemies: Lagavulin HP 41/113, Block 0, Intent ATTACK
+  Chosen: Play Sword Boomerang
+  Alternatives: Play Defend | Play Hemokinesis on Lagavulin (41 HP) | Play Bash on Lagavulin (41 HP) | Play Sword Boomerang | Play Thunderclap | End turn
+
+Turn 8 | HP 10/72 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Hemokinesis, Bash, Thunderclap
+  Enemies: Lagavulin HP 38/113, Block 0, Intent ATTACK
+  Chosen: Play Hemokinesis on Lagavulin (38 HP)
+  Alternatives: Play Defend | Play Hemokinesis on Lagavulin (38 HP) | Play Bash on Lagavulin (38 HP) | Play Thunderclap | End turn
+
+Turn 8 | HP 8/72 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Hemokinesis, Bash, Thunderclap
+  Enemies: Lagavulin HP 38/113, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Defend | Play Thunderclap | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.
+# RUN48+ CAUSAL ATTRIBUTION (controller and verifier audit)
+Events of interest: 72; showing 20.
+These records identify WHO proposed or changed a plan, not whether the change was objectively good. A verifier substitution must NOT be attributed to the original acting LLM.
+A queued-target invalidation is a controller safety decision; evaluate executed ACTION records and later states before inferring HP impact.
+If a counterfactual requires unknown intents, future draws or hidden card interactions, label it uncertain rather than guaranteed.
+Audit 1: {"source": "CONTROLLER", "event_type": "RUN48_FIRST_PASS_PLAN_REJECTED", "act": 1, "floor": 1, "reason": "same physical hand card scheduled more than once", "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 2: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 1, "floor": 1, "reason": null, "original_actor_plan": ["Play Bash on Acid Slime (S) (13 HP)"], "replacement_plan": null, "bound_actions": [{"description": "Play Bash on Acid Slime (S) (13 HP)", "signature": "play bash on acid slime (s)", "target_slot": 0, "target_name": "Acid Slime (S)", "target_max_hp": 13, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "AcidSlime_S"}, {"description": "Play Strike on Acid Slime (S) (13 HP)", "signature": "play strike on acid slime (s)", "target_slot": 0, "target_name": "Acid Slime (S)", "target_max_hp": 13, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "AcidSlime_S"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 3: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 1, "floor": 1, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Bash on Acid Slime (S) (13 HP)", "signature": "play bash on acid slime (s)", "target_slot": 0, "target_name": "Acid Slime (S)", "target_max_hp": 13, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "AcidSlime_S", "card_effect_profile": {"name": "Bash", "id": "Bash", "type": "ATTACK", "upgrades": 0, "cost": 2, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "5a84c0e8-a972-4fee-b4ba-62f705fce380"}, {"description": "Play Strike on Acid Slime (S) (13 HP)", "signature": "play strike on acid slime (s)", "target_slot": 0, "target_name": "Acid Slime (S)", "target_max_hp": 13, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "AcidSlime_S", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "49223abc-027d-4d2d-8671-591a65d8036e"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 4: {"source": "VERIFIER", "act": 1, "floor": 1, "original_actor_plan": ["Play Bash on Acid Slime (S) (13 HP)"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Bash on Acid Slime (S) (13 HP)", "signature": "play bash on acid slime (s)", "target_slot": 0, "target_name": "Acid Slime (S)", "target_max_hp": 13, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "AcidSlime_S", "card_effect_profile": {"name": "Bash", "id": "Bash", "type": "ATTACK", "upgrades": 0, "cost": 2, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "5a84c0e8-a972-4fee-b4ba-62f705fce380"}, {"description": "Play Strike on Acid Slime (S) (13 HP)", "signature": "play strike on acid slime (s)", "target_slot": 0, "target_name": "Acid Slime (S)", "target_max_hp": 13, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "AcidSlime_S", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "49223abc-027d-4d2d-8671-591a65d8036e"}], "final_action": "Play Bash on Acid Slime (S) (13 HP)", "parse_error": null}
+Audit 5: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 1, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Strike on Acid Slime (S) (13 HP)", "signature": "play strike on acid slime (s)", "target_slot": 0, "target_name": "Acid Slime (S)", "target_max_hp": 13, "roster_size": 2, "target_identity_field": "id", "target_identity_value": "AcidSlime_S", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "49223abc-027d-4d2d-8671-591a65d8036e"}, "candidate_count": 2, "selected_command": "PLAY 1 0", "match_reason": "exact original card instance and target"}
+Audit 6: {"source": "VERIFIER", "act": 1, "floor": 8, "original_actor_plan": ["Play Bash on Acid Slime (M) (18 HP)", "Play Defend"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Bash on Acid Slime (M) (18 HP)", "signature": "play bash on acid slime (m)", "target_slot": 0, "target_name": "Acid Slime (M)", "target_max_hp": 28, "roster_size": 3, "target_identity_field": "id", "target_identity_value": "AcidSlime_M", "card_effect_profile": {"name": "Bash", "id": "Bash", "type": "ATTACK", "upgrades": 0, "cost": 2, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "5a84c0e8-a972-4fee-b4ba-62f705fce380"}, {"description": "Play Strike on Acid Slime (M) (18 HP)", "signature": "play strike on acid slime (m)", "target_slot": 0, "target_name": "Acid Slime (M)", "target_max_hp": 28, "roster_size": 3, "target_identity_field": "id", "target_identity_value": "AcidSlime_M", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "6bc7e925-adf2-4af0-8aea-78297e28dc0d"}], "final_action": "Play Bash on Acid Slime (M) (18 HP)", "parse_error": null}
+Audit 7: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 8, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Strike on Acid Slime (M) (18 HP)", "signature": "play strike on acid slime (m)", "target_slot": 0, "target_name": "Acid Slime (M)", "target_max_hp": 28, "roster_size": 3, "target_identity_field": "id", "target_identity_value": "AcidSlime_M", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "6bc7e925-adf2-4af0-8aea-78297e28dc0d"}, "candidate_count": 2, "selected_command": "PLAY 2 0", "match_reason": "exact original card instance and target"}
+Audit 8: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 1, "floor": 13, "reason": null, "original_actor_plan": ["Play Shrug It Off"], "replacement_plan": null, "bound_actions": [{"description": "Play Shrug It Off", "signature": "play shrug it off"}, {"description": "Play Sword Boomerang", "signature": "play sword boomerang"}, {"description": "Play Defend", "signature": "play defend"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 9: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 1, "floor": 13, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Shrug It Off", "signature": "play shrug it off", "card_effect_profile": {"name": "Shrug It Off", "id": "Shrug It Off", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "28a24a9e-b8e1-47f1-a59d-9671e74e2364"}, {"description": "Play Sword Boomerang", "signature": "play sword boomerang", "card_effect_profile": {"name": "Sword Boomerang", "id": "Sword Boomerang", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "01a127e5-9ed4-4ee0-bd42-b3c5b4f73d57"}, {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "8fb64868-9fe6-4b98-b365-886f0f2cb102"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 10: {"source": "VERIFIER", "act": 1, "floor": 13, "original_actor_plan": ["Play Shrug It Off"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Shrug It Off", "signature": "play shrug it off", "card_effect_profile": {"name": "Shrug It Off", "id": "Shrug It Off", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "28a24a9e-b8e1-47f1-a59d-9671e74e2364"}, {"description": "Play Sword Boomerang", "signature": "play sword boomerang", "card_effect_profile": {"name": "Sword Boomerang", "id": "Sword Boomerang", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "01a127e5-9ed4-4ee0-bd42-b3c5b4f73d57"}, {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "8fb64868-9fe6-4b98-b365-886f0f2cb102"}], "final_action": "Play Shrug It Off", "parse_error": null}
+Audit 11: {"source": "CONTROLLER", "event_type": "RUN49_EQUIVALENT_CARD_MATCH", "act": 1, "floor": 13, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": null, "expected_action": {"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "8fb64868-9fe6-4b98-b365-886f0f2cb102"}, "candidate_count": 2, "selected_command": "PLAY 1", "match_reason": "exact original card instance and target"}
+Audit 12: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 1, "floor": 13, "reason": null, "original_actor_plan": ["Play Shrug It Off"], "replacement_plan": null, "bound_actions": [{"description": "Play Strike on Lagavulin (48 HP)", "signature": "play strike on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 113, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin"}, {"description": "End turn", "signature": "end turn"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 13: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 1, "floor": 13, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Strike on Lagavulin (48 HP)", "signature": "play strike on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 113, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "49223abc-027d-4d2d-8671-591a65d8036e"}, {"description": "End turn", "signature": "end turn"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 14: {"source": "VERIFIER", "act": 1, "floor": 13, "original_actor_plan": ["Play Shrug It Off"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Strike on Lagavulin (48 HP)", "signature": "play strike on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 113, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin", "card_effect_profile": {"name": "Strike", "id": "Strike_R", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "49223abc-027d-4d2d-8671-591a65d8036e"}, {"description": "End turn", "signature": "end turn"}], "final_action": "Play Strike on Lagavulin (48 HP)", "parse_error": null}
+Audit 15: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 1, "floor": 13, "reason": null, "original_actor_plan": ["Play Bash on Lagavulin (41 HP)", "Play Hemokinesis on Lagavulin (41 HP)"], "replacement_plan": null, "bound_actions": [{"description": "Play Sword Boomerang", "signature": "play sword boomerang"}, {"description": "Play Hemokinesis on Lagavulin (41 HP)", "signature": "play hemokinesis on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 113, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 16: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 1, "floor": 13, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Sword Boomerang", "signature": "play sword boomerang", "card_effect_profile": {"name": "Sword Boomerang", "id": "Sword Boomerang", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "01a127e5-9ed4-4ee0-bd42-b3c5b4f73d57"}, {"description": "Play Hemokinesis on Lagavulin (41 HP)", "signature": "play hemokinesis on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 113, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin", "card_effect_profile": {"name": "Hemokinesis", "id": "Hemokinesis", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "79ac963e-60ec-48fc-a206-2d8cc94d8ebb"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 17: {"source": "VERIFIER", "act": 1, "floor": 13, "original_actor_plan": ["Play Bash on Lagavulin (41 HP)", "Play Hemokinesis on Lagavulin (41 HP)"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Sword Boomerang", "signature": "play sword boomerang", "card_effect_profile": {"name": "Sword Boomerang", "id": "Sword Boomerang", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "01a127e5-9ed4-4ee0-bd42-b3c5b4f73d57"}, {"description": "Play Hemokinesis on Lagavulin (41 HP)", "signature": "play hemokinesis on lagavulin", "target_slot": 0, "target_name": "Lagavulin", "target_max_hp": 113, "roster_size": 1, "target_identity_field": "id", "target_identity_value": "Lagavulin", "card_effect_profile": {"name": "Hemokinesis", "id": "Hemokinesis", "type": "ATTACK", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "79ac963e-60ec-48fc-a206-2d8cc94d8ebb"}], "final_action": "Play Sword Boomerang", "parse_error": null}
+Audit 18: {"source": "CONTROLLER", "event_type": "RUN48_VERIFIER_REPLACEMENT_ACCEPTED", "act": 1, "floor": 13, "reason": null, "original_actor_plan": ["Play Thunderclap", "End turn"], "replacement_plan": null, "bound_actions": [{"description": "Play Defend", "signature": "play defend"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 19: {"source": "CONTROLLER", "event_type": "RUN49_VERIFIER_CARD_BINDING", "act": 1, "floor": 13, "reason": null, "original_actor_plan": null, "replacement_plan": null, "bound_actions": [{"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "876f6821-2274-4c55-8d0d-432afac72699"}], "expected_action": null, "candidate_count": null, "selected_command": null, "match_reason": null}
+Audit 20: {"source": "VERIFIER", "act": 1, "floor": 13, "original_actor_plan": ["Play Thunderclap", "End turn"], "verifier_replaced": true, "replacement_plan": [{"description": "Play Defend", "signature": "play defend", "card_effect_profile": {"name": "Defend", "id": "Defend_R", "type": "SKILL", "upgrades": 0, "cost": 1, "ethereal": false, "is_playable": true}, "card_instance_field": "uuid", "card_instance_value": "876f6821-2274-4c55-8d0d-432afac72699"}], "final_action": "Play Defend", "parse_error": null}

@@ -1,0 +1,433 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 2
+Floor reached: 29
+Score: 362
+Death reason: DEATH
+Boss: Collector
+Final keys: ruby=False, emerald=False, sapphire=True
+Final enemies: Gremlin Wizard (0/26 HP), Fat Gremlin (0/16 HP), Gremlin Wizard (0/22 HP), Mad Gremlin (21/21 HP), Gremlin Leader (125/150 HP)
+
+# FINAL BUILD
+Deck (27 cards): Ascender's Bane, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash+, Disarm, Blood for Blood, Body Slam, Ghostly Armor, Ghostly Armor, Battle Trance, Clothesline, True Grit, Fire Breathing, Carnage, Impervious, Flame Barrier, Ritual Dagger, Spot Weakness+, Inflame, Reckless Charge, Flame Barrier, Exhume
+Relics: Burning Blood, Neow's Lament, Question Card, Fusion Hammer, Mutagenic Strength, Toy Ornithopter, Wing Boots
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Enemies in your next three combats have 1 HP ]
+  Alternatives: [ Remove a Card from your deck ] | [ Enemies in your next three combats have 1 HP ] | [ Lose all Gold Obtain a random rare Relic ] | [ Lose your starting Relic Obtain a random boss Relic ]
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=4
+  Alternatives: x=0 | x=3 | x=4 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 78/80 | Gold 119 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Disarm
+  Alternatives: Take Perfected Strike | Take Disarm | Take Flex | Skip this card reward
+
+Act 1 Floor 2 | HP 80/80 | Gold 137 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Blood for Blood
+  Alternatives: Take Perfected Strike | Take Pummel | Take Blood for Blood | Skip this card reward
+
+Act 1 Floor 2 | HP 80/80 | Gold 137 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=5
+  Alternatives: x=3 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 3 | HP 80/80 | Gold 137 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Reach Inside] Lose 3 HP. 25%: Find a Relic.
+  Alternatives: [Reach Inside] Lose 3 HP. 25%: Find a Relic. | [Leave]
+
+Act 1 Floor 4 | HP 80/80 | Gold 155 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Body Slam
+  Alternatives: Take Rage | Take Twin Strike | Take Body Slam | Take Armaments | Skip this card reward
+
+Act 1 Floor 5 | HP 51/80 | Gold 175 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Ghostly Armor
+  Alternatives: Take Ghostly Armor | Take Perfected Strike | Take Burning Pact | Take True Grit | Skip this card reward
+
+Act 1 Floor 5 | HP 51/80 | Gold 175 | OUT_OF_COMBAT_POTION_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Use Fruit Juice
+  Alternatives: Use Fruit Juice | Do not use a potion right now
+
+Act 1 Floor 5 | HP 56/85 | Gold 175 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=6
+  Alternatives: x=4 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 6 | HP 56/85 | Gold 175 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 7 | HP 72/85 | Gold 194 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Ghostly Armor
+  Alternatives: Take Sever Soul | Take Pommel Strike | Take Ghostly Armor | Take Whirlwind | Skip this card reward
+
+Act 1 Floor 8 | HP 72/85 | Gold 194 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: smith: Upgrade one card; usually opens a GRID selection.
+  Alternatives: rest | smith | recall
+  Follow-up selection: Select Bash
+
+Act 1 Floor 9 | HP 72/85 | Gold 194 | SAPPHIRE_KEY_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take the Sapphire Key and give up Captain's Wheel
+  Alternatives: Take linked relic Captain's Wheel and give up the Sapphire Key | Take the Sapphire Key and give up Captain's Wheel
+
+Act 1 Floor 9 | HP 72/85 | Gold 194 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=4
+  Alternatives: x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 10 | HP 72/85 | Gold 194 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: [Banana] Heal 28 HP.
+  Alternatives: [Banana] Heal 28 HP. | [Donut] Max HP +5. | [Box] Obtain a Relic. Become Cursed - Regret.
+
+Act 1 Floor 11 | HP 77/85 | Gold 205 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Battle Trance
+  Alternatives: Take Infernal Blade | Take Anger | Take Battle Trance | Take Limit Break | Skip this card reward
+
+Act 1 Floor 12 | HP 77/85 | Gold 205 | SHOP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Buy card removal for 75 gold
+  Alternatives: Buy card removal for 75 gold | Buy Uppercut for 80 gold | Buy Clothesline for 51 gold | Buy True Grit for 52 gold | Buy Intimidate for 82 gold | Buy Feel No Pain for 37 gold | Buy Swift Strike for 96 gold | Buy Mayhem for 164 gold | Buy relic Centennial Puzzle for 144 gold | Buy relic Clockwork Souvenir for 155 gold | Buy potion Blood Potion for 52 gold | Buy potion Fear Potion for 50 gold | Buy potion Energy Potion for 51 gold | Leave the merchant
+  Follow-up selection: Select Strike
+
+Act 1 Floor 12 | HP 77/85 | Gold 130 | SHOP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Buy Clothesline for 51 gold
+  Alternatives: Buy Uppercut for 80 gold | Buy Clothesline for 51 gold | Buy True Grit for 52 gold | Buy Intimidate for 82 gold | Buy Feel No Pain for 37 gold | Buy Swift Strike for 96 gold | Buy potion Blood Potion for 52 gold | Buy potion Fear Potion for 50 gold | Buy potion Energy Potion for 51 gold | Leave the merchant
+
+Act 1 Floor 12 | HP 77/85 | Gold 79 | SHOP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Buy True Grit for 52 gold
+  Alternatives: Buy True Grit for 52 gold | Buy Feel No Pain for 37 gold | Buy potion Blood Potion for 52 gold | Buy potion Fear Potion for 50 gold | Buy potion Energy Potion for 51 gold | Leave the merchant
+
+Act 1 Floor 13 | HP 69/85 | Gold 47 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Fire Breathing
+  Alternatives: Take Rage | Take Fire Breathing | Take Iron Wave | Take Body Slam | Skip this card reward
+
+Act 1 Floor 13 | HP 69/85 | Gold 47 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=2
+  Alternatives: x=2 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 14 | HP 39/85 | Gold 65 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Carnage
+  Alternatives: Take Carnage | Take Flex | Take Pommel Strike | Take Uppercut | Skip this card reward
+
+Act 1 Floor 14 | HP 39/85 | Gold 65 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 15 | HP 39/85 | Gold 65 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 16 | HP 15/85 | Gold 163 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Impervious
+  Alternatives: Take Impervious | Take Brutality | Take Corruption | Take Bludgeon | Skip this card reward
+
+Act 1 Floor 17 | HP 15/85 | Gold 163 | BOSS_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take boss relic Fusion Hammer
+  Alternatives: Take boss relic Philosopher's Stone | Take boss relic Astrolabe | Take boss relic Fusion Hammer | Skip all boss relics
+
+Act 2 Floor 17 | HP 68/85 | Gold 163 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=2
+  Alternatives: x=2 | x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 18 | HP 70/85 | Gold 177 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Flame Barrier
+  Alternatives: Take Disarm+ | Take Flame Barrier | Take Feel No Pain | Take Shockwave | Skip this card reward
+
+Act 2 Floor 19 | HP 70/85 | Gold 177 | EVENT_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: [Stay in Line] Obtain Ritual Dagger. Lose 6 HP.
+  Alternatives: [Smash and Grab] Obtain 99 Gold. | [Stay in Line] Obtain Ritual Dagger. Lose 6 HP.
+
+Act 2 Floor 20 | HP 55/85 | Gold 192 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Spot Weakness+
+  Alternatives: Take Spot Weakness+ | Take Sentinel | Take Heavy Blade | Take Rampage | Skip this card reward
+
+Act 2 Floor 21 | HP 55/85 | Gold 192 | EVENT_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: [Ingest Mutagens] Obtain a special relic.
+  Alternatives: [Test J.A.X.] Get JAXXED. | [Become Test Subject] Transform 2 cards. | [Ingest Mutagens] Obtain a special relic.
+
+Act 2 Floor 22 | HP 55/85 | Gold 208 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Skip this card reward
+  Alternatives: Take Clothesline | Take Fire Breathing+ | Take Blood for Blood | Take Flex | Skip this card reward
+
+Act 2 Floor 23 | HP 55/85 | Gold 208 | REST_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: rest: Heal HP.
+  Alternatives: rest | recall
+
+Act 2 Floor 23 | HP 80/85 | Gold 208 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=3
+  Alternatives: x=2 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 24 | HP 80/85 | Gold 208 | SHOP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Buy Inflame for 71 gold
+  Alternatives: Buy card removal for 100 gold | Buy Clash for 25 gold | Buy Wild Strike for 49 gold | Buy Ghostly Armor for 78 gold | Buy Flame Barrier for 69 gold | Buy Inflame for 71 gold | Buy Blind for 94 gold | Buy Mayhem for 196 gold | Buy relic Vajra for 151 gold | Buy relic Lee's Waffle for 153 gold | Buy potion Regen Potion for 78 gold | Buy potion Blood Potion for 50 gold | Buy potion Swift Potion for 51 gold | Leave the merchant
+
+Act 2 Floor 24 | HP 80/85 | Gold 137 | SHOP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Buy card removal for 100 gold
+  Alternatives: Buy card removal for 100 gold | Buy Clash for 25 gold | Buy Wild Strike for 49 gold | Buy Ghostly Armor for 78 gold | Buy Flame Barrier for 69 gold | Buy Blind for 94 gold | Buy potion Regen Potion for 78 gold | Buy potion Blood Potion for 50 gold | Buy potion Swift Potion for 51 gold | Leave the merchant
+  Follow-up selection: Select Strike
+
+Act 2 Floor 24 | HP 80/85 | Gold 37 | SHOP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Leave the merchant
+  Alternatives: Buy Clash for 25 gold | Leave the merchant
+
+Act 2 Floor 24 | HP 80/85 | Gold 37 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=4
+  Alternatives: x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 25 | HP 75/85 | Gold 49 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Reckless Charge
+  Alternatives: Take Perfected Strike | Take Reckless Charge | Take Headbutt+ | Take Cleave | Skip this card reward
+
+Act 2 Floor 26 | HP 75/85 | Gold 74 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=3
+  Alternatives: x=3 | x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 27 | HP 51/85 | Gold 106 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Flame Barrier
+  Alternatives: Take Havoc | Take Pommel Strike | Take Flame Barrier | Take Entrench+ | Skip this card reward
+
+Act 2 Floor 27 | HP 51/85 | Gold 106 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=2
+  Alternatives: x=2 | x=3 | x=4 | x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 28 | HP 48/85 | Gold 117 | CARD_REWARD_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Exhume
+  Alternatives: Take Perfected Strike | Take Exhume | Take Warcry | Take Wild Strike | Skip this card reward
+
+Act 2 Floor 28 | HP 48/85 | Gold 117 | MAP_DECISION
+  Act boss: Collector
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=4
+  Alternatives: x=3 | x=4 | x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 2 LLM combat decisions, first logged HP 72/80, last logged HP 72/80
+  Actions: Play Strike on Acid Slime (S) (1 HP) -> Play Strike on Spike Slime (M) (1 HP)
+  Combat context: Acid Slime (S) HP 1/10, Block 0, Intent DEBUG | Spike Slime (M) HP 1/32, Block 0, Intent DEBUG
+Act 1 Floor 2: 2 LLM combat decisions, first logged HP 78/80, last logged HP 78/80
+  Actions: Play Strike on Louse (1 HP) -> Play Strike on Louse (1 HP)
+  Combat context: Louse HP 1/11, Block 0, Intent DEBUG | Louse HP 1/13, Block 0, Intent DEBUG
+Act 1 Floor 4: 1 LLM combat decisions, first logged HP 77/80, last logged HP 77/80
+  Actions: Play Strike on Cultist (1 HP)
+  Combat context: Cultist HP 1/56, Block 0, Intent DEBUG
+Act 1 Floor 5: 17 LLM combat decisions, first logged HP 80/80, last logged HP 45/80
+  Actions: Play Bash on Sneaky Gremlin (14 HP) -> Play Strike on Sneaky Gremlin (6 HP) -> Use Colorless Potion -> Choose temporary/generated card: Take Good Instincts -> ... -> Play Bash on Gremlin Wizard (10 HP) -> Play Strike on Gremlin Wizard (2 HP) -> Play Blood for Blood on Mad Gremlin (22 HP) -> Play Strike on Mad Gremlin (4 HP)
+  Combat context: Sneaky Gremlin HP 14/14, Block 0, Intent DEBUG | Gremlin Wizard HP 22/22, Block 0, Intent DEBUG | Mad Gremlin HP 22/22, Block 0, Intent DEBUG | Mad Gremlin HP 21/21, Block 0, Intent DEBUG
+Act 1 Floor 7: 18 LLM combat decisions, first logged HP 81/85, last logged HP 66/85
+  Actions: Play Defend -> Play Defend -> Play Defend -> Play Defend -> ... -> Play Blood for Blood on Louse (17 HP) -> Play Strike on Louse (4 HP) -> End turn -> Play Strike on Louse (4 HP)
+  Combat context: Louse HP 17/17, Block 0, Intent DEBUG | Louse HP 12/12, Block 0, Intent DEBUG | Louse HP 17/17, Block 0, Intent DEBUG
+Act 1 Floor 11: 4 LLM combat decisions, first logged HP 85/85, last logged HP 71/85
+  Actions: Play Bash+ on Slaver (50 HP) -> Play Strike on Slaver (40 HP) -> Use Fire Potion on Slaver -> Play Blood for Blood on Slaver (11 HP)
+  Combat context: Slaver HP 50/50, Block 0, Intent DEBUG
+Act 1 Floor 13: 16 LLM combat decisions, first logged HP 77/85, last logged HP 63/85
+  Actions: Play Strike on Spike Slime (L) (71 HP) -> Play Strike on Spike Slime (L) (65 HP) -> Play Defend -> Play Bash+ on Spike Slime (L) (59 HP) -> ... -> Play Battle Trance -> Play Bash+ on Spike Slime (M) (22 HP) -> Play Defend -> Play Blood for Blood on Spike Slime (M) (12 HP)
+  Combat context: Spike Slime (L) HP 71/71, Block 0, Intent DEBUG
+Act 1 Floor 14: 16 LLM combat decisions, first logged HP 69/85, last logged HP 33/85
+  Actions: Play Ghostly Armor -> Play Body Slam on Acid Slime (S) (12 HP) -> Play Strike on Acid Slime (S) (2 HP) -> Play Blood for Blood on Acid Slime (S) (11 HP) -> ... -> Play Clothesline on Spike Slime (S) (14 HP) -> Play Blood for Blood on Spike Slime (S) (15 HP) -> Play Defend -> Play Bash+ on Spike Slime (S) (2 HP)
+  Combat context: Acid Slime (S) HP 12/12, Block 0, Intent DEBUG | Acid Slime (S) HP 11/11, Block 0, Intent DEBUG | Spike Slime (S) HP 12/12, Block 0, Intent DEBUG | Spike Slime (S) HP 15/15, Block 0, Intent DEBUG | Spike Slime (S) HP 14/14, Block 0, Intent DEBUG
+Act 1 Floor 16: 36 LLM combat decisions, first logged HP 64/85, last logged HP 9/85
+  Actions: Play Disarm on Hexaghost (264 HP) -> Play Bash+ on Hexaghost (264 HP) -> End turn -> Play Clothesline on Hexaghost (254 HP) -> ... -> Play Carnage on Hexaghost (71 HP) -> Play Strike on Hexaghost (41 HP) -> Play Clothesline on Hexaghost (26 HP) -> Play Strike on Hexaghost (8 HP)
+  Combat context: Hexaghost HP 264/264, Block 0, Intent DEBUG
+Act 2 Floor 18: 25 LLM combat decisions, first logged HP 68/85, last logged HP 64/85
+  Actions: Play Clothesline on Shelled Parasite (73 HP) -> Play Strike on Shelled Parasite (73 HP) -> Play True Grit -> Play Battle Trance -> ... -> Play Bash+ on Shelled Parasite (20 HP) -> Play Defend -> Play Defend -> Play Carnage on Shelled Parasite (17 HP)
+  Combat context: Shelled Parasite HP 73/73, Block 14, Intent DEBUG
+Act 2 Floor 20: 10 LLM combat decisions, first logged HP 64/85, last logged HP 49/85
+  Actions: Use Blessing of the Forge -> Play Blood for Blood+ on Spheric Guardian (20 HP) -> Play Strike+ on Spheric Guardian (20 HP) -> Play Flame Barrier -> ... -> Play Clothesline on Spheric Guardian (20 HP) -> Play Strike on Spheric Guardian (16 HP) -> Play Ghostly Armor -> Play Carnage on Spheric Guardian (10 HP)
+  Combat context: Spheric Guardian HP 20/20, Block 40, Intent DEBUG
+Act 2 Floor 22: 18 LLM combat decisions, first logged HP 55/85, last logged HP 49/85
+  Actions: Play Disarm on Snake Plant (78 HP) -> Play Ghostly Armor -> Play Defend -> Play Ritual Dagger on Snake Plant (78 HP) -> ... -> Play Flame Barrier -> End turn -> Use Strength Potion -> Play Clothesline on Snake Plant (8 HP)
+  Combat context: Snake Plant HP 78/78, Block 0, Intent DEBUG
+Act 2 Floor 25: 22 LLM combat decisions, first logged HP 80/85, last logged HP 69/85
+  Actions: Play Strike on Centurion (78 HP) -> Play Ghostly Armor -> End turn -> Play Flame Barrier -> ... -> End turn -> Play Bash+ on Mystic (32 HP) -> Play Strike on Mystic (18 HP) -> Play Strike on Mystic (3 HP)
+  Combat context: Centurion HP 78/78, Block 0, Intent DEFEND | Mystic HP 56/56, Block 0, Intent ATTACK_DEBUFF
+Act 2 Floor 27: 29 LLM combat decisions, first logged HP 75/85, last logged HP 45/85
+  Actions: Play Fire Breathing -> Play Reckless Charge on Slaver (48 HP) -> Play Impervious -> Play Defend -> ... -> Play Strike on Taskmaster (12 HP) -> Play Flame Barrier -> End turn -> Play Clothesline on Slaver (8 HP)
+  Combat context: Slaver HP 48/48, Block 0, Intent ATTACK | Taskmaster HP 59/59, Block 0, Intent ATTACK_DEBUFF | Slaver HP 48/48, Block 0, Intent ATTACK
+Act 2 Floor 28: 27 LLM combat decisions, first logged HP 51/85, last logged HP 42/85
+  Actions: Play Battle Trance -> Play Fire Breathing -> Play Clothesline on Snecko (121 HP) -> Play Reckless Charge on Snecko (106 HP) -> ... -> Play Flame Barrier -> Play Ghostly Armor -> Play Blood for Blood on Snecko (56 HP) -> Play Body Slam on Snecko (30 HP)
+  Combat context: Snecko HP 121/121, Block 0, Intent DEBUG
+Act 2 Floor 29: 22 LLM combat decisions, first logged HP 48/85, last logged HP 16/85
+  Actions: Play Spot Weakness+ on Gremlin Wizard (22 HP) -> Play Inflame -> Play Strike on Gremlin Wizard (26 HP) -> Play Defend -> ... -> Play Disarm on Gremlin Leader (125 HP) -> Play Ghostly Armor -> Play Defend -> Play Body Slam on Fat Gremlin (2 HP)
+  Combat context: Gremlin Wizard HP 26/26, Block 0, Intent UNKNOWN | Gremlin Wizard HP 22/22, Block 0, Intent UNKNOWN | Gremlin Leader HP 150/150, Block 0, Intent DEFEND_BUFF
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 3 | HP 28/85 | Block 10 | Energy 3 | COMBAT_DECISION
+  Hand: Flame Barrier, Ascender's Bane, Blood for Blood, Body Slam
+  Enemies: Gremlin Wizard HP 15/26, Block 0, Intent ATTACK | Gremlin Wizard HP 22/22, Block 0, Intent ATTACK | Gremlin Leader HP 125/150, Block 0, Intent DEFEND_BUFF
+  Chosen: Play Body Slam on Gremlin Wizard (15 HP)
+  Alternatives: Play Body Slam on Gremlin Wizard (15 HP) | Play Body Slam on Gremlin Wizard (22 HP) | Play Body Slam on Gremlin Leader (125 HP) | End turn
+
+Turn 4 | HP 16/85 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: True Grit, Carnage, Bash+, Battle Trance, Impervious
+  Enemies: Gremlin Wizard HP 18/22, Block 6, Intent UNKNOWN | Gremlin Leader HP 125/150, Block 0, Intent UNKNOWN
+  Chosen: Play Battle Trance
+  Alternatives: Play True Grit | Play Carnage on Gremlin Wizard (18 HP) | Play Carnage on Gremlin Leader (125 HP) | Play Bash+ on Gremlin Wizard (18 HP) | Play Bash+ on Gremlin Leader (125 HP) | Play Battle Trance | Play Impervious | End turn
+
+Turn 4 | HP 16/85 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: True Grit, Carnage, Bash+, Impervious, Reckless Charge, Disarm, Strike
+  Enemies: Gremlin Wizard HP 18/22, Block 6, Intent UNKNOWN | Gremlin Leader HP 125/150, Block 0, Intent UNKNOWN
+  Chosen: Play Carnage on Gremlin Wizard (18 HP)
+  Alternatives: Play True Grit | Play Carnage on Gremlin Wizard (18 HP) | Play Carnage on Gremlin Leader (125 HP) | Play Bash+ on Gremlin Wizard (18 HP) | Play Bash+ on Gremlin Leader (125 HP) | Play Impervious | Play Reckless Charge on Gremlin Wizard (18 HP) | Play Reckless Charge on Gremlin Leader (125 HP) | Play Disarm on Gremlin Wizard (18 HP) | Play Disarm on Gremlin Leader (125 HP) | Play Strike on Gremlin Wizard (18 HP) | Play Strike on Gremlin Leader (125 HP) | End turn
+
+Turn 4 | HP 16/85 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: True Grit, Bash+, Impervious, Reckless Charge, Disarm, Strike
+  Enemies: Gremlin Wizard HP 2/22, Block 0, Intent UNKNOWN | Gremlin Leader HP 125/150, Block 0, Intent UNKNOWN
+  Chosen: Play Reckless Charge on Gremlin Wizard (2 HP)
+  Alternatives: Play True Grit | Play Bash+ on Gremlin Wizard (2 HP) | Play Bash+ on Gremlin Leader (125 HP) | Play Impervious | Play Reckless Charge on Gremlin Wizard (2 HP) | Play Reckless Charge on Gremlin Leader (125 HP) | Play Disarm on Gremlin Wizard (2 HP) | Play Disarm on Gremlin Leader (125 HP) | Play Strike on Gremlin Wizard (2 HP) | Play Strike on Gremlin Leader (125 HP) | End turn
+
+Turn 4 | HP 16/85 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: True Grit, Bash+, Impervious, Reckless Charge, Disarm, Strike
+  Enemies: Gremlin Wizard HP 2/22, Block 0, Intent UNKNOWN | Gremlin Leader HP 125/150, Block 0, Intent UNKNOWN
+  Chosen: Play Impervious
+  Alternatives: Play True Grit | Play Bash+ on Gremlin Leader (125 HP) | Play Impervious | Play Disarm on Gremlin Leader (125 HP) | Play Strike on Gremlin Leader (125 HP) | End turn
+
+Turn 5 | HP 16/85 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Clothesline, Dazed, Exhume, Defend, Ghostly Armor
+  Enemies: Fat Gremlin HP 16/16, Block 0, Intent ATTACK_DEBUFF | Mad Gremlin HP 21/21, Block 0, Intent ATTACK | Gremlin Leader HP 125/150, Block 0, Intent DEFEND_BUFF
+  Chosen: Play Clothesline on Fat Gremlin (16 HP)
+  Alternatives: Play Clothesline on Fat Gremlin (16 HP) | Play Clothesline on Mad Gremlin (21 HP) | Play Clothesline on Gremlin Leader (125 HP) | Play Exhume | Play Defend | Play Ghostly Armor | End turn
+
+Turn 5 | HP 16/85 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Dazed, Exhume, Defend, Ghostly Armor
+  Enemies: Fat Gremlin HP 2/16, Block 0, Intent ATTACK_DEBUFF | Mad Gremlin HP 21/21, Block 0, Intent ATTACK | Gremlin Leader HP 125/150, Block 0, Intent DEFEND_BUFF
+  Chosen: Play Ghostly Armor
+  Alternatives: Play Exhume | Play Defend | Play Ghostly Armor | End turn
+
+Turn 5 | HP 16/85 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Dazed, Exhume, Defend, Ghostly Armor
+  Enemies: Fat Gremlin HP 2/16, Block 0, Intent ATTACK_DEBUFF | Mad Gremlin HP 21/21, Block 0, Intent ATTACK | Gremlin Leader HP 125/150, Block 0, Intent DEFEND_BUFF
+  Chosen: Play Defend
+  Alternatives: Play Exhume | Play Defend | End turn
+
+Turn 6 | HP 16/85 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Body Slam, Disarm, Bash+, Ghostly Armor, Defend
+  Enemies: Fat Gremlin HP 2/16, Block 6, Intent ATTACK_DEBUFF | Mad Gremlin HP 21/21, Block 6, Intent ATTACK | Gremlin Leader HP 125/150, Block 0, Intent ATTACK
+  Chosen: Play Disarm on Gremlin Leader (125 HP)
+  Alternatives: Play Body Slam on Fat Gremlin (2 HP) | Play Body Slam on Mad Gremlin (21 HP) | Play Body Slam on Gremlin Leader (125 HP) | Play Disarm on Fat Gremlin (2 HP) | Play Disarm on Mad Gremlin (21 HP) | Play Disarm on Gremlin Leader (125 HP) | Play Bash+ on Fat Gremlin (2 HP) | Play Bash+ on Mad Gremlin (21 HP) | Play Bash+ on Gremlin Leader (125 HP) | Play Ghostly Armor | Play Defend | End turn
+
+Turn 6 | HP 16/85 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Body Slam, Bash+, Ghostly Armor, Defend
+  Enemies: Fat Gremlin HP 2/16, Block 6, Intent ATTACK_DEBUFF | Mad Gremlin HP 21/21, Block 6, Intent ATTACK | Gremlin Leader HP 125/150, Block 0, Intent ATTACK
+  Chosen: Play Ghostly Armor
+  Alternatives: Play Body Slam on Fat Gremlin (2 HP) | Play Body Slam on Mad Gremlin (21 HP) | Play Body Slam on Gremlin Leader (125 HP) | Play Bash+ on Fat Gremlin (2 HP) | Play Bash+ on Mad Gremlin (21 HP) | Play Bash+ on Gremlin Leader (125 HP) | Play Ghostly Armor | Play Defend | End turn
+
+Turn 6 | HP 16/85 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Body Slam, Bash+, Ghostly Armor, Defend
+  Enemies: Fat Gremlin HP 2/16, Block 6, Intent ATTACK_DEBUFF | Mad Gremlin HP 21/21, Block 6, Intent ATTACK | Gremlin Leader HP 125/150, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Body Slam on Fat Gremlin (2 HP) | Play Body Slam on Mad Gremlin (21 HP) | Play Body Slam on Gremlin Leader (125 HP) | Play Bash+ on Fat Gremlin (2 HP) | Play Bash+ on Mad Gremlin (21 HP) | Play Bash+ on Gremlin Leader (125 HP) | Play Defend | End turn
+
+Turn 6 | HP 16/85 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Body Slam, Bash+, Ghostly Armor, Defend
+  Enemies: Fat Gremlin HP 2/16, Block 6, Intent ATTACK_DEBUFF | Mad Gremlin HP 21/21, Block 6, Intent ATTACK | Gremlin Leader HP 125/150, Block 0, Intent ATTACK
+  Chosen: Play Body Slam on Fat Gremlin (2 HP)
+  Alternatives: Play Body Slam on Fat Gremlin (2 HP) | Play Body Slam on Mad Gremlin (21 HP) | Play Body Slam on Gremlin Leader (125 HP) | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.

@@ -1,0 +1,362 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 2
+Floor reached: 23
+Score: 287
+Death reason: DEATH
+Boss: Automaton
+Final keys: ruby=False, emerald=True, sapphire=True
+Final enemies: Slaver (0/50 HP), Taskmaster (51/59 HP), Slaver (44/52 HP)
+
+# FINAL BUILD
+Deck (21 cards): Ascender's Bane, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Hemokinesis, Shrug It Off, Thunderclap, Twin Strike, Armaments, Demon Form, Pommel Strike, Second Wind, Feed, Dropkick+, Clothesline, Cleave
+Relics: Runic Pyramid, Golden Idol, Art of War, Philosopher's Stone, Bag of Preparation
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Lose your starting Relic Obtain a random boss Relic ]
+  Alternatives: [ Transform a Card ] | [ Obtain 100 Gold ] | [ Lose all Gold Transform 2 Cards ] | [ Lose your starting Relic Obtain a random boss Relic ]
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: x=2 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 60/80 | Gold 115 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Hemokinesis
+  Alternatives: Take Hemokinesis | Take Warcry | Take True Grit | Skip this card reward
+
+Act 1 Floor 1 | HP 60/80 | Gold 115 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 2 | HP 60/80 | Gold 115 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Banana] Heal 26 HP.
+  Alternatives: [Banana] Heal 26 HP. | [Donut] Max HP +5. | [Box] Obtain a Relic. Become Cursed - Regret.
+
+Act 1 Floor 3 | HP 63/80 | Gold 133 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shrug It Off
+  Alternatives: Take Warcry | Take Clothesline | Take Shrug It Off | Skip this card reward
+
+Act 1 Floor 3 | HP 63/80 | Gold 133 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=0
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 4 | HP 56/80 | Gold 143 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Thunderclap
+  Alternatives: Take Clash | Take Thunderclap | Take True Grit | Skip this card reward
+
+Act 1 Floor 5 | HP 36/80 | Gold 159 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Twin Strike
+  Alternatives: Take Twin Strike | Take Intimidate | Take Warcry | Skip this card reward
+
+Act 1 Floor 6 | HP 36/80 | Gold 159 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 6 | HP 60/80 | Gold 159 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 7 | HP 60/80 | Gold 159 | SHOP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy Armaments for 51 gold
+  Alternatives: Buy card removal for 75 gold | Buy Bludgeon for 146 gold | Buy Twin Strike for 54 gold | Buy Double Tap for 82 gold | Buy Armaments for 51 gold | Buy Fire Breathing for 78 gold | Buy Good Instincts for 98 gold | Buy relic Nunchaku for 148 gold | Buy relic Chemical X for 156 gold | Buy potion Essence of Steel for 72 gold | Buy potion Fear Potion for 48 gold | Buy potion Speed Potion for 49 gold | Leave the merchant
+
+Act 1 Floor 7 | HP 60/80 | Gold 108 | SHOP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy card removal for 75 gold
+  Alternatives: Buy card removal for 75 gold | Buy Twin Strike for 54 gold | Buy Double Tap for 82 gold | Buy Fire Breathing for 78 gold | Buy Good Instincts for 98 gold | Buy potion Essence of Steel for 72 gold | Buy potion Fear Potion for 48 gold | Buy potion Speed Potion for 49 gold | Leave the merchant
+  Follow-up selection: Select Strike
+
+Act 1 Floor 8 | HP 60/80 | Gold 33 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 8 | HP 80/80 | Gold 33 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 9 | HP 80/80 | Gold 83 | SAPPHIRE_KEY_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take the Sapphire Key and give up Juzu Bracelet
+  Alternatives: Take linked relic Juzu Bracelet and give up the Sapphire Key | Take the Sapphire Key and give up Juzu Bracelet
+
+Act 1 Floor 10 | HP 80/80 | Gold 83 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: [Take] Obtain Golden Idol. Trigger a trap.
+  Alternatives: [Take] Obtain Golden Idol. Trigger a trap. | [Leave]
+
+Act 1 Floor 10 | HP 80/80 | Gold 83 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: [Hide] Lose 6 Max HP.
+  Alternatives: [Outrun] Become Cursed - Injury. | [Smash] Take 20 Damage. | [Hide] Lose 6 Max HP.
+
+Act 1 Floor 10 | HP 74/74 | Gold 83 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 11 | HP 74/74 | Gold 83 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: [Pray] Remove a card from your deck. Lose 7 HP.
+  Alternatives: [Pray] Remove a card from your deck. Lose 7 HP. | [Destroy] Gain 50 - 80 Gold. | [Leave]
+  Follow-up selection: Select Strike
+
+Act 1 Floor 12 | HP 56/74 | Gold 101 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Demon Form
+  Alternatives: Take Pommel Strike | Take Demon Form | Take Second Wind | Skip this card reward
+
+Act 1 Floor 13 | HP 22/74 | Gold 132 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Take Pommel Strike
+  Alternatives: Take Twin Strike | Take Second Wind | Take Pommel Strike | Skip this card reward
+
+Act 1 Floor 14 | HP 19/74 | Gold 155 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Take Second Wind
+  Alternatives: Take Feel No Pain | Take Sword Boomerang | Take Second Wind | Skip this card reward
+
+Act 1 Floor 14 | HP 19/74 | Gold 155 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Move to x=0
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 15 | HP 19/74 | Gold 155 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 16 | HP 8/74 | Gold 276 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Take Feed
+  Alternatives: Take Feed | Take Demon Form | Take Limit Break | Skip this card reward
+
+Act 1 Floor 17 | HP 8/74 | Gold 276 | BOSS_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Take boss relic Philosopher's Stone
+  Alternatives: Take boss relic Philosopher's Stone | Take boss relic Busted Crown | Take boss relic Astrolabe | Skip all boss relics
+
+Act 2 Floor 17 | HP 58/74 | Gold 276 | MAP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Move to x=4
+  Alternatives: x=3 | x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 18 | HP 30/74 | Gold 301 | CARD_REWARD_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Take Dropkick+
+  Alternatives: Take Twin Strike | Take Headbutt | Take Dropkick+ | Skip this card reward
+
+Act 2 Floor 19 | HP 30/74 | Gold 301 | EVENT_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: [Leave]
+  Alternatives: [Open Coffin] Obtain a Relic. 50%: Become Cursed - Writhe. | [Leave]
+
+Act 2 Floor 20 | HP 30/74 | Gold 301 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Buy potion Explosive Potion for 48 gold
+  Alternatives: Buy card removal for 100 gold | Buy Dropkick for 68 gold | Buy Clothesline for 23 gold | Buy Seeing Red for 67 gold | Buy True Grit for 51 gold | Buy Inflame for 76 gold | Buy Deep Breath for 82 gold | Buy Master of Strategy for 190 gold | Buy relic Bronze Scales for 157 gold | Buy relic Bag of Preparation for 144 gold | Buy relic Brimstone for 149 gold | Buy potion Liquid Bronze for 76 gold | Buy potion Explosive Potion for 48 gold | Buy potion Explosive Potion for 48 gold | Leave the merchant
+
+Act 2 Floor 20 | HP 30/74 | Gold 249 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Buy relic Bag of Preparation for 144 gold
+  Alternatives: Buy card removal for 100 gold | Buy Dropkick for 68 gold | Buy Clothesline for 23 gold | Buy Seeing Red for 67 gold | Buy True Grit for 51 gold | Buy Inflame for 76 gold | Buy Deep Breath for 82 gold | Buy Master of Strategy for 190 gold | Buy relic Bronze Scales for 157 gold | Buy relic Bag of Preparation for 144 gold | Buy relic Brimstone for 149 gold | Buy potion Liquid Bronze for 76 gold | Buy potion Explosive Potion for 48 gold | Leave the merchant
+
+Act 2 Floor 20 | HP 30/74 | Gold 105 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Buy Clothesline for 23 gold
+  Alternatives: Buy card removal for 100 gold | Buy Dropkick for 68 gold | Buy Clothesline for 23 gold | Buy Seeing Red for 67 gold | Buy True Grit for 51 gold | Buy Inflame for 76 gold | Buy Deep Breath for 82 gold | Buy potion Liquid Bronze for 76 gold | Buy potion Explosive Potion for 48 gold | Leave the merchant
+
+Act 2 Floor 20 | HP 30/74 | Gold 82 | SHOP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Buy potion Explosive Potion for 48 gold
+  Alternatives: Buy Dropkick for 68 gold | Buy Seeing Red for 67 gold | Buy True Grit for 51 gold | Buy Inflame for 76 gold | Buy Deep Breath for 82 gold | Buy potion Liquid Bronze for 76 gold | Buy potion Explosive Potion for 48 gold | Leave the merchant
+
+Act 2 Floor 20 | HP 30/74 | Gold 34 | MAP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Move to x=5
+  Alternatives: x=4 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 21 | HP 30/74 | Gold 34 | EVENT_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: [Leave]
+  Alternatives: [Rob] Obtain a Relic. Become Cursed - Shame. | [Leave]
+
+Act 2 Floor 21 | HP 30/74 | Gold 34 | MAP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Move to x=5
+  Alternatives: x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 2 Floor 22 | HP 8/74 | Gold 48 | CARD_REWARD_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Take Cleave
+  Alternatives: Take Metallicize | Take Clash | Take Cleave | Skip this card reward
+
+Act 2 Floor 22 | HP 8/74 | Gold 48 | MAP_DECISION
+  Act boss: Automaton
+  Keys: ruby=False, emerald=True, sapphire=True
+  Chosen: Move to x=5
+  Alternatives: x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 7 LLM combat decisions, first logged HP 72/80, last logged HP 60/80
+  Actions: Play Bash on Jaw Worm (45 HP) -> Play Strike on Jaw Worm (37 HP) -> Play Strike on Jaw Worm (28 HP) -> Play Strike on Jaw Worm (19 HP) -> Play Strike on Jaw Worm (10 HP) -> Play Strike on Jaw Worm (1 HP) -> Play Strike on Jaw Worm (1 HP)
+  Combat context: Jaw Worm HP 45/45, Block 0, Intent DEBUG
+Act 1 Floor 3: 9 LLM combat decisions, first logged HP 80/80, last logged HP 63/80
+  Actions: Play Hemokinesis on Spike Slime (S) (12 HP) -> Play Strike on Acid Slime (M) (33 HP) -> Play Strike on Acid Slime (M) (27 HP) -> End turn -> ... -> Play Defend -> End turn -> Play Strike on Acid Slime (M) (13 HP) -> Play Strike on Acid Slime (M) (4 HP)
+  Combat context: Spike Slime (S) HP 12/12, Block 0, Intent DEBUG | Acid Slime (M) HP 33/33, Block 0, Intent DEBUG
+Act 1 Floor 4: 12 LLM combat decisions, first logged HP 63/80, last logged HP 56/80
+  Actions: Play Strike on Louse (16 HP) -> Play Strike on Louse (16 HP) -> Play Defend -> End turn -> ... -> Play Strike on Louse (2 HP) -> Play Bash on Louse (10 HP) -> End turn -> Play Strike on Louse (4 HP)
+  Combat context: Louse HP 16/16, Block 0, Intent DEBUG | Louse HP 16/16, Block 0, Intent DEBUG
+Act 1 Floor 5: 16 LLM combat decisions, first logged HP 56/80, last logged HP 36/80
+  Actions: Play Strike on Acid Slime (L) (71 HP) -> Play Strike on Acid Slime (L) (65 HP) -> Play Strike on Acid Slime (L) (59 HP) -> End turn -> ... -> Play Hemokinesis on Acid Slime (M) (16 HP) -> Play Strike on Acid Slime (M) (1 HP) -> Play Strike on Acid Slime (M) (8 HP) -> Play Strike on Acid Slime (M) (2 HP)
+  Combat context: Acid Slime (L) HP 71/71, Block 0, Intent DEBUG
+Act 1 Floor 12: 9 LLM combat decisions, first logged HP 67/74, last logged HP 56/74
+  Actions: Play Bash on Fungi Beast (27 HP) -> Play Hemokinesis on Fungi Beast (19 HP) -> End turn -> Play Armaments -> ... -> Play Twin Strike+ on Fungi Beast (26 HP) -> Play Strike on Fungi Beast (12 HP) -> End turn -> Play Twin Strike+ on Fungi Beast (6 HP)
+  Combat context: Fungi Beast HP 27/27, Block 0, Intent DEBUG | Fungi Beast HP 26/26, Block 0, Intent DEBUG
+Act 1 Floor 13: 40 LLM combat decisions, first logged HP 56/74, last logged HP 24/74
+  Actions: Play Armaments -> Select Demon Form -> Play Hemokinesis on Lagavulin (114 HP) -> Play Defend -> ... -> Play Defend -> Play Strike on Lagavulin (26 HP) -> Play Bash+ on Lagavulin (23 HP) -> Play Hemokinesis on Lagavulin (11 HP)
+  Combat context: Lagavulin HP 114/114, Block 8, Intent DEBUG
+Act 1 Floor 14: 12 LLM combat decisions, first logged HP 22/74, last logged HP 19/74
+  Actions: Play Armaments -> Select Defend -> Play Defend+ -> Play Strike on Looter (47 HP) -> ... -> End turn -> Use Strength Potion -> Play Twin Strike on Looter (33 HP) -> Play Pommel Strike on Looter (13 HP)
+  Combat context: Looter HP 47/47, Block 0, Intent DEBUG
+Act 1 Floor 16: 50 LLM combat decisions, first logged HP 41/74, last logged HP 8/74
+  Actions: Play Armaments -> Select Bash -> Play Bash+ on Hexaghost (264 HP) -> Use Explosive Potion on Hexaghost -> ... -> Play Bash+ on Hexaghost (47 HP) -> End turn -> Play Hemokinesis+ on Hexaghost (37 HP) -> Play Twin Strike+ on Hexaghost (7 HP)
+  Combat context: Hexaghost HP 264/264, Block 0, Intent DEBUG
+Act 2 Floor 18: 20 LLM combat decisions, first logged HP 58/74, last logged HP 30/74
+  Actions: Play Bash on Chosen (98 HP) -> Play Hemokinesis on Chosen (90 HP) -> Play Twin Strike on Chosen (68 HP) -> End turn -> ... -> Play Shrug It Off+ -> End turn -> Play Bash on Chosen (25 HP) -> Play Strike on Chosen (11 HP)
+  Combat context: Chosen HP 98/98, Block 0, Intent DEBUG
+Act 2 Floor 22: 14 LLM combat decisions, first logged HP 30/74, last logged HP 8/74
+  Actions: Use Explosive Potion on Byrd -> Use Explosive Potion on Byrd -> Play Clothesline on Byrd (6 HP) -> Play Strike on Byrd (13 HP) -> ... -> Play Armaments -> Select Demon Form -> Play Pommel Strike on Byrd (5 HP) -> Play Strike on Byrd (1 HP)
+  Combat context: Byrd HP 26/26, Block 0, Intent ATTACK | Byrd HP 33/33, Block 0, Intent ATTACK | Byrd HP 27/27, Block 0, Intent BUFF
+Act 2 Floor 23: 9 LLM combat decisions, first logged HP 8/74, last logged HP 7/74
+  Actions: Play Shrug It Off -> Play Defend -> Play Cleave -> Play Feed on Slaver (42 HP) -> ... -> Play Dropkick+ on Slaver (32 HP) -> Play Twin Strike on Slaver (24 HP) -> Play Strike on Slaver (14 HP) -> Play Pommel Strike on Slaver (8 HP)
+  Combat context: Slaver HP 50/50, Block 0, Intent ATTACK | Taskmaster HP 59/59, Block 0, Intent ATTACK_DEBUFF | Slaver HP 52/52, Block 0, Intent ATTACK
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 1 | HP 8/74 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Cleave, Ascender's Bane, Shrug It Off, Dropkick+, Defend, Strike, Feed
+  Enemies: Slaver HP 50/50, Block 0, Intent ATTACK | Taskmaster HP 59/59, Block 0, Intent ATTACK_DEBUFF | Slaver HP 52/52, Block 0, Intent ATTACK
+  Chosen: Play Shrug It Off
+  Alternatives: Play Cleave | Play Shrug It Off | Play Dropkick+ on Slaver (50 HP) | Play Dropkick+ on Taskmaster (59 HP) | Play Dropkick+ on Slaver (52 HP) | Play Defend | Play Strike on Slaver (50 HP) | Play Strike on Taskmaster (59 HP) | Play Strike on Slaver (52 HP) | Play Feed on Slaver (50 HP) | Play Feed on Taskmaster (59 HP) | Play Feed on Slaver (52 HP) | Discard Fairy in a Bottle from potion slot 0 | End turn
+
+Turn 1 | HP 8/74 | Block 8 | Energy 3 | COMBAT_DECISION
+  Hand: Cleave, Ascender's Bane, Dropkick+, Defend, Strike, Feed, Strike
+  Enemies: Slaver HP 50/50, Block 0, Intent ATTACK | Taskmaster HP 59/59, Block 0, Intent ATTACK_DEBUFF | Slaver HP 52/52, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Cleave | Play Dropkick+ on Slaver (50 HP) | Play Dropkick+ on Taskmaster (59 HP) | Play Dropkick+ on Slaver (52 HP) | Play Defend | Play Strike on Slaver (50 HP) | Play Strike on Taskmaster (59 HP) | Play Strike on Slaver (52 HP) | Play Feed on Slaver (50 HP) | Play Feed on Taskmaster (59 HP) | Play Feed on Slaver (52 HP) | Play Strike on Slaver (50 HP) | Play Strike on Taskmaster (59 HP) | Play Strike on Slaver (52 HP) | Discard Fairy in a Bottle from potion slot 0 | End turn
+
+Turn 1 | HP 8/74 | Block 8 | Energy 3 | COMBAT_DECISION
+  Hand: Cleave, Ascender's Bane, Dropkick+, Defend, Strike, Feed, Strike
+  Enemies: Slaver HP 50/50, Block 0, Intent ATTACK | Taskmaster HP 59/59, Block 0, Intent ATTACK_DEBUFF | Slaver HP 52/52, Block 0, Intent ATTACK
+  Chosen: Play Cleave
+  Alternatives: Play Cleave | Play Dropkick+ on Slaver (50 HP) | Play Dropkick+ on Taskmaster (59 HP) | Play Dropkick+ on Slaver (52 HP) | Play Strike on Slaver (50 HP) | Play Strike on Taskmaster (59 HP) | Play Strike on Slaver (52 HP) | Play Feed on Slaver (50 HP) | Play Feed on Taskmaster (59 HP) | Play Feed on Slaver (52 HP) | Play Strike on Slaver (50 HP) | Play Strike on Taskmaster (59 HP) | Play Strike on Slaver (52 HP) | Discard Fairy in a Bottle from potion slot 0 | End turn
+
+Turn 1 | HP 8/74 | Block 8 | Energy 3 | COMBAT_DECISION
+  Hand: Cleave, Ascender's Bane, Dropkick+, Defend, Strike, Feed, Strike
+  Enemies: Slaver HP 50/50, Block 0, Intent ATTACK | Taskmaster HP 59/59, Block 0, Intent ATTACK_DEBUFF | Slaver HP 52/52, Block 0, Intent ATTACK
+  Chosen: Play Feed on Slaver (42 HP)
+  Alternatives: Play Dropkick+ on Slaver (42 HP) | Play Dropkick+ on Taskmaster (51 HP) | Play Dropkick+ on Slaver (44 HP) | Play Strike on Slaver (42 HP) | Play Strike on Taskmaster (51 HP) | Play Strike on Slaver (44 HP) | Play Feed on Slaver (42 HP) | Play Feed on Taskmaster (51 HP) | Play Feed on Slaver (44 HP) | Play Strike on Slaver (42 HP) | Play Strike on Taskmaster (51 HP) | Play Strike on Slaver (44 HP) | Discard Fairy in a Bottle from potion slot 0 | End turn
+
+Turn 1 | HP 8/74 | Block 13 | Energy 0 | COMBAT_DECISION
+  Hand: Ascender's Bane, Dropkick+, Strike, Strike
+  Enemies: Slaver HP 32/50, Block 0, Intent ATTACK | Taskmaster HP 51/59, Block 0, Intent ATTACK_DEBUFF | Slaver HP 44/52, Block 0, Intent ATTACK
+  Chosen: End turn
+  Alternatives: Discard Fairy in a Bottle from potion slot 0 | End turn
+
+Turn 2 | HP 7/74 | Block 0 | Energy 4 | COMBAT_DECISION
+  Hand: Dropkick+, Strike, Strike, Defend, Demon Form, Twin Strike, Pommel Strike, Defend
+  Enemies: Slaver HP 32/50, Block 0, Intent ATTACK_DEBUFF | Taskmaster HP 51/59, Block 0, Intent ATTACK_DEBUFF | Slaver HP 44/52, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Dropkick+ on Slaver (32 HP)
+  Alternatives: Play Dropkick+ on Slaver (32 HP) | Play Dropkick+ on Taskmaster (51 HP) | Play Dropkick+ on Slaver (44 HP) | Play Strike on Slaver (32 HP) | Play Strike on Taskmaster (51 HP) | Play Strike on Slaver (44 HP) | Play Strike on Slaver (32 HP) | Play Strike on Taskmaster (51 HP) | Play Strike on Slaver (44 HP) | Play Defend | Play Demon Form | Play Twin Strike on Slaver (32 HP) | Play Twin Strike on Taskmaster (51 HP) | Play Twin Strike on Slaver (44 HP) | Play Pommel Strike on Slaver (32 HP) | Play Pommel Strike on Taskmaster (51 HP) | Play Pommel Strike on Slaver (44 HP) | Play Defend | End turn
+
+Turn 2 | HP 7/74 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Strike, Strike, Defend, Demon Form, Twin Strike, Pommel Strike, Defend
+  Enemies: Slaver HP 24/50, Block 0, Intent ATTACK_DEBUFF | Taskmaster HP 51/59, Block 0, Intent ATTACK_DEBUFF | Slaver HP 44/52, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Twin Strike on Slaver (24 HP)
+  Alternatives: Play Strike on Slaver (24 HP) | Play Strike on Taskmaster (51 HP) | Play Strike on Slaver (44 HP) | Play Strike on Slaver (24 HP) | Play Strike on Taskmaster (51 HP) | Play Strike on Slaver (44 HP) | Play Defend | Play Demon Form | Play Twin Strike on Slaver (24 HP) | Play Twin Strike on Taskmaster (51 HP) | Play Twin Strike on Slaver (44 HP) | Play Pommel Strike on Slaver (24 HP) | Play Pommel Strike on Taskmaster (51 HP) | Play Pommel Strike on Slaver (44 HP) | Play Defend | End turn
+
+Turn 2 | HP 7/74 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Strike, Strike, Defend, Demon Form, Twin Strike, Pommel Strike, Defend
+  Enemies: Slaver HP 24/50, Block 0, Intent ATTACK_DEBUFF | Taskmaster HP 51/59, Block 0, Intent ATTACK_DEBUFF | Slaver HP 44/52, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Strike on Slaver (14 HP)
+  Alternatives: Play Strike on Slaver (14 HP) | Play Strike on Taskmaster (51 HP) | Play Strike on Slaver (44 HP) | Play Strike on Slaver (14 HP) | Play Strike on Taskmaster (51 HP) | Play Strike on Slaver (44 HP) | Play Defend | Play Pommel Strike on Slaver (14 HP) | Play Pommel Strike on Taskmaster (51 HP) | Play Pommel Strike on Slaver (44 HP) | Play Defend | End turn
+
+Turn 2 | HP 7/74 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Strike, Strike, Defend, Demon Form, Twin Strike, Pommel Strike, Defend
+  Enemies: Slaver HP 24/50, Block 0, Intent ATTACK_DEBUFF | Taskmaster HP 51/59, Block 0, Intent ATTACK_DEBUFF | Slaver HP 44/52, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Pommel Strike on Slaver (8 HP)
+  Alternatives: Play Strike on Slaver (8 HP) | Play Strike on Taskmaster (51 HP) | Play Strike on Slaver (44 HP) | Play Defend | Play Pommel Strike on Slaver (8 HP) | Play Pommel Strike on Taskmaster (51 HP) | Play Pommel Strike on Slaver (44 HP) | Play Defend | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.

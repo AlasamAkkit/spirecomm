@@ -1,0 +1,1574 @@
+{
+  "review_version": "trajectory-feedback-v2",
+  "active_review_version": "active-review-v1",
+  "diagnostic_flags": [
+    {
+      "id": "hp-2-23",
+      "title": "Large observed HP loss",
+      "status": "CHECK",
+      "act": 2,
+      "floor": 23,
+      "evidence": "Observed intra-encounter HP range spans 43 HP.",
+      "assumption": "Check whether the loss could be prevented; the trace alone does not prove a tactical mistake."
+    },
+    {
+      "id": "hp-1-16",
+      "title": "Large observed HP loss",
+      "status": "CHECK",
+      "act": 1,
+      "floor": 16,
+      "evidence": "Observed intra-encounter HP range spans 41 HP.",
+      "assumption": "Check whether the loss could be prevented; the trace alone does not prove a tactical mistake."
+    },
+    {
+      "id": "hp-2-28",
+      "title": "Large observed HP loss",
+      "status": "CHECK",
+      "act": 2,
+      "floor": 28,
+      "evidence": "Observed intra-encounter HP range spans 37 HP.",
+      "assumption": "Check whether the loss could be prevented; the trace alone does not prove a tactical mistake."
+    },
+    {
+      "id": "verifier-interventions",
+      "title": "Combat-plan verifier interventions",
+      "status": "CHECK",
+      "act": null,
+      "floor": null,
+      "evidence": "Verifier replaced 58 combat plans during this run.",
+      "assumption": "Replacements require case-by-case review and are not themselves errors."
+    }
+  ],
+  "agent_questions": [
+    {
+      "id": "a0507",
+      "act": 2,
+      "floor": 26,
+      "decision_type": "SAPPHIRE_KEY_DECISION",
+      "selected_action": "Take linked relic Vajra and give up the Sapphire Key",
+      "alternatives": [
+        "Take linked relic Vajra and give up the Sapphire Key",
+        "Take the Sapphire Key and give up Vajra"
+      ],
+      "question": "Was taking Vajra instead of the Sapphire Key sound at 13/80 HP?",
+      "uncertainty": "The choice trades an immediate strength relic for access to the Heart route, but the available evidence does not show the intended run goal, remaining route, or whether the deck was strong enough to justify pursuing the Heart.",
+      "assumption_to_verify": "Verify whether the agent was intentionally abandoning a Heart attempt and whether Vajra provided enough immediate combat value to outweigh the key.",
+      "source": "post_run_model_question_unverified"
+    },
+    {
+      "id": "a0510",
+      "act": 2,
+      "floor": 27,
+      "decision_type": "REST_DECISION",
+      "selected_action": "rest: Heal HP.",
+      "alternatives": [
+        "rest",
+        "smith",
+        "recall"
+      ],
+      "question": "Was resting rather than smithing sound at 13/80 HP?",
+      "uncertainty": "Resting clearly improved immediate survival—the next recorded combat began at 37/80—but smithing could have provided a durable power increase, and the available map and deck state do not show how urgently either option was needed.",
+      "assumption_to_verify": "Check whether the upcoming route contained enough danger that survival required the heal, or whether an important upgrade would have materially improved the remaining fights.",
+      "source": "post_run_model_question_unverified"
+    },
+    {
+      "id": "a0461",
+      "act": 2,
+      "floor": 25,
+      "decision_type": "COMBAT_DECISION",
+      "selected_action": "End turn",
+      "alternatives": [
+        "Use Skill Potion",
+        "Discard Skill Potion from potion slot 0",
+        "Use Swift Potion",
+        "Discard Swift Potion from potion slot 1",
+        "Use Elixir",
+        "Discard Elixir from potion slot 2",
+        "End turn"
+      ],
+      "question": "Was ending the turn rather than using a potion sound in the Snecko fight?",
+      "uncertainty": "At 20/80 HP, the alternatives included Skill Potion, Swift Potion, and Elixir, so preserving potions competed directly with immediate survival; the available record does not show the incoming damage, block, or the likely value of the generated cards.",
+      "assumption_to_verify": "Verify whether ending the turn safely covered the enemy's attack and whether any potion could have prevented the later decline to 7/80 HP.",
+      "source": "post_run_model_question_unverified"
+    }
+  ],
+  "question_generation_error": null,
+  "question_reviews": [
+    {
+      "question_id": "a0507",
+      "decision": "CONFIRM",
+      "human_teaching_verbatim": ""
+    },
+    {
+      "question_id": "a0510",
+      "decision": "CONFIRM",
+      "human_teaching_verbatim": ""
+    },
+    {
+      "question_id": "a0461",
+      "decision": "CONFIRM",
+      "human_teaching_verbatim": ""
+    }
+  ],
+  "status": "FINALIZED",
+  "source_run": 59,
+  "source_run_id": "20261126T135325_455201Z",
+  "created_at": "2026-11-26T15:16:34.682168+00:00",
+  "trajectory_file": "C:\\Users\\Yusia\\OneDrive\\Desktop\\Codebases\\sts-llm-fyp\\reflection\\condition_c2_outputs\\run_59_trajectory_v2.txt",
+  "initial_reflection_file": "C:\\Users\\Yusia\\OneDrive\\Desktop\\Codebases\\sts-llm-fyp\\reflection\\condition_c2_outputs\\run_59_initial_reflection.json",
+  "run_summary": {
+    "result": "LOSS",
+    "act": 2,
+    "floor": 28,
+    "score": 348,
+    "end_reason": "DEATH",
+    "current_hp": 0,
+    "max_hp": 80,
+    "gold": 98,
+    "boss": "Automaton",
+    "final_keys": {
+      "ruby": false,
+      "emerald": false,
+      "sapphire": false
+    },
+    "final_enemies": [
+      "Fat Gremlin",
+      "Gremlin Wizard",
+      "Shield Gremlin",
+      "Gremlin Wizard",
+      "Mad Gremlin",
+      "Sneaky Gremlin",
+      "Gremlin Leader"
+    ],
+    "final_deck_size": 28,
+    "final_relics": [
+      "Burning Blood",
+      "Centennial Puzzle",
+      "Whetstone",
+      "Singing Bowl",
+      "Snecko Eye",
+      "Ceramic Fish",
+      "Vajra"
+    ]
+  },
+  "key_events": [
+    {
+      "kind": "FINAL_OUTCOME",
+      "title": "Final encounter / run outcome",
+      "act": 2,
+      "floor": 28,
+      "detail": "LOSS at Act 2 Floor 28 against Fat Gremlin, Gremlin Wizard, Shield Gremlin, Gremlin Wizard, Mad Gremlin, Sneaky Gremlin, Gremlin Leader."
+    },
+    {
+      "kind": "LARGE_SHOP_SPEND",
+      "title": "Large shop purchase",
+      "act": 1,
+      "floor": 5,
+      "detail": "Selected: Buy Ghostly Armor for 67 gold (66% of gold held before the purchase)."
+    },
+    {
+      "kind": "DECK_GROWTH",
+      "title": "Several card rewards taken without a skip",
+      "act": 1,
+      "floor": 7,
+      "detail": "At least 5 permanent card rewards had been taken with no recorded skips at this point."
+    },
+    {
+      "kind": "LARGE_SHOP_SPEND",
+      "title": "Large shop purchase",
+      "act": 1,
+      "floor": 11,
+      "detail": "Selected: Buy Armaments for 49 gold (69% of gold held before the purchase)."
+    },
+    {
+      "kind": "BOSS_REWARD",
+      "title": "Boss relic decision",
+      "act": 1,
+      "floor": 17,
+      "detail": "Selected: Take boss relic Snecko Eye."
+    },
+    {
+      "kind": "LARGE_SHOP_SPEND",
+      "title": "Large shop purchase",
+      "act": 2,
+      "floor": 22,
+      "detail": "Selected: Buy Impervious for 141 gold (75% of gold held before the purchase)."
+    },
+    {
+      "kind": "LARGE_SHOP_SPEND",
+      "title": "Large shop purchase",
+      "act": 2,
+      "floor": 22,
+      "detail": "Selected: Buy Blood for Blood for 40 gold (83% of gold held before the purchase)."
+    },
+    {
+      "kind": "LOW_HP_ELITE",
+      "title": "Elite encountered at reduced HP",
+      "act": 2,
+      "floor": 23,
+      "detail": "Observed during this elite encounter: 31/80 HP; this may be AFTER combat entry."
+    },
+    {
+      "kind": "LOW_HP_CAMPFIRE",
+      "title": "Low-HP campfire decision",
+      "act": 2,
+      "floor": 27,
+      "detail": "HP was 13/80; selected: rest: Heal HP.."
+    },
+    {
+      "kind": "LOW_HP_ELITE",
+      "title": "Elite encountered at reduced HP",
+      "act": 2,
+      "floor": 28,
+      "detail": "Observed during this elite encounter: 37/80 HP; this may be AFTER combat entry."
+    },
+    {
+      "kind": "KEY_PLANNING",
+      "title": "Uncollected keys late in the run",
+      "act": 2,
+      "floor": 28,
+      "detail": "Missing at run end: ruby, emerald, sapphire."
+    }
+  ],
+  "strategic_timeline": [
+    {
+      "act": 1,
+      "floor": 0,
+      "hp": 72,
+      "max_hp": 80,
+      "gold": 99,
+      "decision_type": "NEOW_BLESSING",
+      "category": "GENERAL",
+      "selected_action": "[ Obtain a random common Relic ]",
+      "alternatives": [
+        "[ Transform a Card ]",
+        "[ Obtain a random common Relic ]",
+        "[ Lose all Gold Choose a rare colorless Card to obtain ]",
+        "[ Lose your starting Relic Obtain a random boss Relic ]"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 0,
+      "hp": 72,
+      "max_hp": 80,
+      "gold": 99,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=1",
+      "alternatives": [
+        "x=0",
+        "x=1",
+        "x=4",
+        "x=5"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 1,
+      "hp": 55,
+      "max_hp": 80,
+      "gold": 111,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Burning Pact",
+      "alternatives": [
+        "Take Burning Pact",
+        "Take Clash",
+        "Take Rage",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 1,
+      "hp": 55,
+      "max_hp": 80,
+      "gold": 111,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=2",
+      "alternatives": [
+        "x=2"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 2,
+      "hp": 57,
+      "max_hp": 80,
+      "gold": 131,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Battle Trance",
+      "alternatives": [
+        "Take Clothesline",
+        "Take Battle Trance",
+        "Take True Grit",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 2,
+      "hp": 57,
+      "max_hp": 80,
+      "gold": 131,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=1",
+      "alternatives": [
+        "x=1"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 3,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 147,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Rampage",
+      "alternatives": [
+        "Take Rampage",
+        "Take Second Wind",
+        "Take Bloodletting",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 3,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 147,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=0",
+      "alternatives": [
+        "x=0"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 4,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 172,
+      "decision_type": "SAPPHIRE_KEY_DECISION",
+      "category": "GENERAL",
+      "selected_action": "Take linked relic Whetstone and give up the Sapphire Key",
+      "alternatives": [
+        "Take linked relic Whetstone and give up the Sapphire Key",
+        "Take the Sapphire Key and give up Whetstone"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 4,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 172,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=1",
+      "alternatives": [
+        "x=1"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 5,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 172,
+      "decision_type": "SHOP_DECISION",
+      "category": "SHOP",
+      "selected_action": "Buy Shrug It Off for 26 gold",
+      "alternatives": [
+        "Buy card removal for 75 gold",
+        "Buy Iron Wave for 45 gold",
+        "Buy Sword Boomerang for 46 gold",
+        "Buy Ghostly Armor for 67 gold",
+        "Buy Shrug It Off for 26 gold",
+        "Buy Feel No Pain for 70 gold",
+        "Buy Swift Strike for 89 gold",
+        "Buy Violence for 170 gold",
+        "Buy relic Prismatic Shard for 150 gold",
+        "Buy potion Entropic Brew for 99 gold",
+        "Buy potion Power Potion for 51 gold",
+        "Buy potion Colorless Potion for 51 gold"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 5,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 146,
+      "decision_type": "SHOP_DECISION",
+      "category": "SHOP",
+      "selected_action": "Buy Iron Wave for 45 gold",
+      "alternatives": [
+        "Buy card removal for 75 gold",
+        "Buy Iron Wave for 45 gold",
+        "Buy Sword Boomerang for 46 gold",
+        "Buy Ghostly Armor for 67 gold",
+        "Buy Feel No Pain for 70 gold",
+        "Buy Swift Strike for 89 gold",
+        "Buy potion Entropic Brew for 99 gold",
+        "Buy potion Power Potion for 51 gold",
+        "Buy potion Colorless Potion for 51 gold",
+        "Leave the merchant"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 5,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 101,
+      "decision_type": "SHOP_DECISION",
+      "category": "SHOP",
+      "selected_action": "Buy Ghostly Armor for 67 gold",
+      "alternatives": [
+        "Buy card removal for 75 gold",
+        "Buy Sword Boomerang for 46 gold",
+        "Buy Ghostly Armor for 67 gold",
+        "Buy Feel No Pain for 70 gold",
+        "Buy Swift Strike for 89 gold",
+        "Buy potion Entropic Brew for 99 gold",
+        "Buy potion Power Potion for 51 gold",
+        "Buy potion Colorless Potion for 51 gold",
+        "Leave the merchant"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 5,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 34,
+      "decision_type": "SHOP_DECISION",
+      "category": "SHOP",
+      "selected_action": "Leave the merchant",
+      "alternatives": [
+        "Leave the merchant"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 5,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 34,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=2",
+      "alternatives": [
+        "x=0",
+        "x=1",
+        "x=2"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 6,
+      "hp": 36,
+      "max_hp": 80,
+      "gold": 54,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Uppercut",
+      "alternatives": [
+        "Take Uppercut",
+        "Take Perfected Strike",
+        "Take Clash",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 6,
+      "hp": 36,
+      "max_hp": 80,
+      "gold": 54,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=2",
+      "alternatives": [
+        "x=2"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 7,
+      "hp": 33,
+      "max_hp": 80,
+      "gold": 74,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take True Grit",
+      "alternatives": [
+        "Take Headbutt",
+        "Take Rupture",
+        "Take True Grit",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 7,
+      "hp": 33,
+      "max_hp": 80,
+      "gold": 74,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=1",
+      "alternatives": [
+        "x=1",
+        "x=2",
+        "x=3"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 8,
+      "hp": 34,
+      "max_hp": 80,
+      "gold": 94,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Skip this card reward",
+      "alternatives": [
+        "Take Clothesline",
+        "Take Combust",
+        "Take Dark Embrace",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 8,
+      "hp": 34,
+      "max_hp": 80,
+      "gold": 94,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=1",
+      "alternatives": [
+        "x=1"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 9,
+      "hp": 34,
+      "max_hp": 80,
+      "gold": 94,
+      "decision_type": "SAPPHIRE_KEY_DECISION",
+      "category": "GENERAL",
+      "selected_action": "Take linked relic Singing Bowl and give up the Sapphire Key",
+      "alternatives": [
+        "Take linked relic Singing Bowl and give up the Sapphire Key",
+        "Take the Sapphire Key and give up Singing Bowl"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 9,
+      "hp": 34,
+      "max_hp": 80,
+      "gold": 94,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=2",
+      "alternatives": [
+        "x=0",
+        "x=1",
+        "x=2"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 10,
+      "hp": 34,
+      "max_hp": 80,
+      "gold": 94,
+      "decision_type": "REST_DECISION",
+      "category": "REST",
+      "selected_action": "rest: Heal HP.",
+      "alternatives": [
+        "rest",
+        "smith",
+        "recall"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 10,
+      "hp": 58,
+      "max_hp": 80,
+      "gold": 94,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=2",
+      "alternatives": [
+        "x=1",
+        "x=2"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 11,
+      "hp": 58,
+      "max_hp": 80,
+      "gold": 94,
+      "decision_type": "SHOP_DECISION",
+      "category": "SHOP",
+      "selected_action": "Buy Pommel Strike for 23 gold",
+      "alternatives": [
+        "Buy card removal for 75 gold",
+        "Buy Pommel Strike for 23 gold",
+        "Buy Thunderclap for 46 gold",
+        "Buy Armaments for 49 gold",
+        "Buy True Grit for 46 gold",
+        "Buy Combust for 81 gold",
+        "Buy Trip for 94 gold",
+        "Buy potion Essence of Steel for 78 gold",
+        "Buy potion Strength Potion for 50 gold",
+        "Buy potion Speed Potion for 49 gold",
+        "Leave the merchant"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 11,
+      "hp": 58,
+      "max_hp": 80,
+      "gold": 71,
+      "decision_type": "SHOP_DECISION",
+      "category": "SHOP",
+      "selected_action": "Buy Armaments for 49 gold",
+      "alternatives": [
+        "Buy Thunderclap for 46 gold",
+        "Buy Armaments for 49 gold",
+        "Buy True Grit for 46 gold",
+        "Buy potion Strength Potion for 50 gold",
+        "Buy potion Speed Potion for 49 gold",
+        "Leave the merchant"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 11,
+      "hp": 58,
+      "max_hp": 80,
+      "gold": 22,
+      "decision_type": "SHOP_DECISION",
+      "category": "SHOP",
+      "selected_action": "Leave the merchant",
+      "alternatives": [
+        "Leave the merchant"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 11,
+      "hp": 58,
+      "max_hp": 80,
+      "gold": 22,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=3",
+      "alternatives": [
+        "x=3"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 12,
+      "hp": 58,
+      "max_hp": 80,
+      "gold": 22,
+      "decision_type": "REST_DECISION",
+      "category": "REST",
+      "selected_action": "smith: Upgrade one card; usually opens a GRID selection.",
+      "alternatives": [
+        "rest",
+        "smith",
+        "recall"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 12,
+      "hp": 58,
+      "max_hp": 80,
+      "gold": 22,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=4",
+      "alternatives": [
+        "x=3",
+        "x=4"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 13,
+      "hp": 58,
+      "max_hp": 80,
+      "gold": 22,
+      "decision_type": "SHOP_DECISION",
+      "category": "SHOP",
+      "selected_action": "Leave the merchant",
+      "alternatives": [
+        "Leave the merchant"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 13,
+      "hp": 58,
+      "max_hp": 80,
+      "gold": 22,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=3",
+      "alternatives": [
+        "x=3"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 14,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 41,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Carnage",
+      "alternatives": [
+        "Take Carnage",
+        "Take Clothesline",
+        "Take Heavy Blade",
+        "Use Singing Bowl instead of taking a card (+2 Max HP)",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 14,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 41,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=3",
+      "alternatives": [
+        "x=3",
+        "x=4"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 15,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 41,
+      "decision_type": "REST_DECISION",
+      "category": "REST",
+      "selected_action": "rest: Heal HP.",
+      "alternatives": [
+        "rest",
+        "smith",
+        "recall"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 15,
+      "hp": 69,
+      "max_hp": 80,
+      "gold": 41,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "boss",
+      "alternatives": [
+        "boss"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 16,
+      "hp": 28,
+      "max_hp": 80,
+      "gold": 142,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Corruption",
+      "alternatives": [
+        "Take Bludgeon",
+        "Take Corruption",
+        "Take Demon Form",
+        "Use Singing Bowl instead of taking a card (+2 Max HP)",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 17,
+      "hp": 28,
+      "max_hp": 80,
+      "gold": 142,
+      "decision_type": "BOSS_REWARD_DECISION",
+      "category": "BOSS_REWARD",
+      "selected_action": "Take boss relic Snecko Eye",
+      "alternatives": [
+        "Take boss relic Philosopher's Stone",
+        "Take boss relic Snecko Eye",
+        "Take boss relic Tiny House",
+        "Skip all boss relics"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 17,
+      "hp": 67,
+      "max_hp": 80,
+      "gold": 142,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=3",
+      "alternatives": [
+        "x=1",
+        "x=3",
+        "x=6"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 18,
+      "hp": 66,
+      "max_hp": 80,
+      "gold": 157,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Sentinel",
+      "alternatives": [
+        "Take Reckless Charge+",
+        "Take Metallicize",
+        "Take Sentinel",
+        "Use Singing Bowl instead of taking a card (+2 Max HP)",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 18,
+      "hp": 66,
+      "max_hp": 80,
+      "gold": 157,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=3",
+      "alternatives": [
+        "x=3"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 19,
+      "hp": 53,
+      "max_hp": 80,
+      "gold": 171,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Skip this card reward",
+      "alternatives": [
+        "Take Perfected Strike+",
+        "Take Clothesline",
+        "Take Twin Strike",
+        "Use Singing Bowl instead of taking a card (+2 Max HP)",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 19,
+      "hp": 53,
+      "max_hp": 80,
+      "gold": 171,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=3",
+      "alternatives": [
+        "x=3"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 20,
+      "hp": 57,
+      "max_hp": 80,
+      "gold": 189,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Sword Boomerang",
+      "alternatives": [
+        "Take Sword Boomerang",
+        "Take Heavy Blade+",
+        "Take Wild Strike",
+        "Use Singing Bowl instead of taking a card (+2 Max HP)",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 20,
+      "hp": 57,
+      "max_hp": 80,
+      "gold": 189,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=2",
+      "alternatives": [
+        "x=2",
+        "x=4"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 21,
+      "hp": 57,
+      "max_hp": 80,
+      "gold": 189,
+      "decision_type": "EVENT_DECISION",
+      "category": "EVENT",
+      "selected_action": "[Pray] Remove a card from your deck.",
+      "alternatives": [
+        "[Pray] Remove a card from your deck.",
+        "[Leave]"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 21,
+      "hp": 57,
+      "max_hp": 80,
+      "gold": 189,
+      "decision_type": "EVENT_DECISION",
+      "category": "EVENT",
+      "selected_action": "[Leave]",
+      "alternatives": [
+        "[Leave]"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 21,
+      "hp": 57,
+      "max_hp": 80,
+      "gold": 189,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=3",
+      "alternatives": [
+        "x=1",
+        "x=3"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 22,
+      "hp": 57,
+      "max_hp": 80,
+      "gold": 189,
+      "decision_type": "SHOP_DECISION",
+      "category": "SHOP",
+      "selected_action": "Buy Impervious for 141 gold",
+      "alternatives": [
+        "Buy card removal for 75 gold",
+        "Buy Anger for 48 gold",
+        "Buy Blood for Blood for 40 gold",
+        "Buy Impervious for 141 gold",
+        "Buy Intimidate for 79 gold",
+        "Buy Combust for 70 gold",
+        "Buy Mind Blast for 95 gold",
+        "Buy Thinking Ahead for 165 gold",
+        "Buy relic Tiny Chest for 148 gold",
+        "Buy relic Red Skull for 144 gold",
+        "Buy relic Toolbox for 149 gold",
+        "Buy potion Attack Potion for 48 gold"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 22,
+      "hp": 57,
+      "max_hp": 80,
+      "gold": 48,
+      "decision_type": "SHOP_DECISION",
+      "category": "SHOP",
+      "selected_action": "Buy Blood for Blood for 40 gold",
+      "alternatives": [
+        "Buy Anger for 48 gold",
+        "Buy Blood for Blood for 40 gold",
+        "Buy potion Attack Potion for 48 gold",
+        "Buy potion Block Potion for 48 gold",
+        "Leave the merchant"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 22,
+      "hp": 57,
+      "max_hp": 80,
+      "gold": 8,
+      "decision_type": "SHOP_DECISION",
+      "category": "SHOP",
+      "selected_action": "Leave the merchant",
+      "alternatives": [
+        "Leave the merchant"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 22,
+      "hp": 57,
+      "max_hp": 80,
+      "gold": 8,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=2",
+      "alternatives": [
+        "x=2",
+        "x=4"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 23,
+      "hp": 20,
+      "max_hp": 80,
+      "gold": 42,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Cleave+",
+      "alternatives": [
+        "Take Cleave+",
+        "Take Thunderclap+",
+        "Take Perfected Strike+",
+        "Use Singing Bowl instead of taking a card (+2 Max HP)",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 23,
+      "hp": 20,
+      "max_hp": 80,
+      "gold": 51,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=2",
+      "alternatives": [
+        "x=2"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 24,
+      "hp": 20,
+      "max_hp": 80,
+      "gold": 51,
+      "decision_type": "EVENT_DECISION",
+      "category": "EVENT",
+      "selected_action": "[Search] Find some Potions!",
+      "alternatives": [
+        "[Search] Find some Potions!"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 24,
+      "hp": 20,
+      "max_hp": 80,
+      "gold": 51,
+      "decision_type": "POTION_REWARD_REPLACEMENT_DECISION",
+      "category": "POTION",
+      "selected_action": "Discard Smoke Bomb from slot 2 to make room for Elixir",
+      "alternatives": [
+        "Discard Skill Potion from slot 0 to make room for Elixir",
+        "Discard Swift Potion from slot 1 to make room for Elixir",
+        "Discard Smoke Bomb from slot 2 to make room for Elixir",
+        "Skip Elixir and keep current potions"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 24,
+      "hp": 20,
+      "max_hp": 80,
+      "gold": 51,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=3",
+      "alternatives": [
+        "x=3"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 25,
+      "hp": 13,
+      "max_hp": 80,
+      "gold": 66,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Second Wind",
+      "alternatives": [
+        "Take True Grit",
+        "Take Second Wind",
+        "Take Warcry+",
+        "Use Singing Bowl instead of taking a card (+2 Max HP)",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 25,
+      "hp": 13,
+      "max_hp": 80,
+      "gold": 75,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=2",
+      "alternatives": [
+        "x=2",
+        "x=3"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 26,
+      "hp": 13,
+      "max_hp": 80,
+      "gold": 98,
+      "decision_type": "SAPPHIRE_KEY_DECISION",
+      "category": "GENERAL",
+      "selected_action": "Take linked relic Vajra and give up the Sapphire Key",
+      "alternatives": [
+        "Take linked relic Vajra and give up the Sapphire Key",
+        "Take the Sapphire Key and give up Vajra"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 26,
+      "hp": 13,
+      "max_hp": 80,
+      "gold": 98,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=2",
+      "alternatives": [
+        "x=2"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 27,
+      "hp": 13,
+      "max_hp": 80,
+      "gold": 98,
+      "decision_type": "REST_DECISION",
+      "category": "REST",
+      "selected_action": "rest: Heal HP.",
+      "alternatives": [
+        "rest",
+        "smith",
+        "recall"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 2,
+      "floor": 27,
+      "hp": 37,
+      "max_hp": 80,
+      "gold": 98,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=3",
+      "alternatives": [
+        "x=3"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    }
+  ],
+  "initial_reflection": {
+    "summary": "The run accumulated substantial HP loss across Act 1 and Act 2, entering the final Gremlin Leader fight at only 37/80 HP and falling to 19/80 early in the logged sequence. The clearest immediate combat problem was spending attacks on Gremlin Leader while attacking minions remained alive, especially Mad Gremlin. Longer-term, the run repeatedly exchanged Sapphire Keys for relics and spent most of its Act 2 shop gold on cards, leaving little margin for survival.",
+    "lessons": [
+      {
+        "category": "COMBAT",
+        "title": "Kill threatening minions before committing damage to the leader",
+        "situation": "When fighting Gremlin Leader at low HP and an attacking Mad Gremlin or other minion is still alive.",
+        "lesson": "Prioritize removing or disabling the active attacking minions before repeatedly attacking Gremlin Leader. In the logged turn, use the legal attacks on Mad Gremlin or Shield Gremlin when they are more urgent than dealing small amounts of damage to the leader.",
+        "evidence_points": [
+          "At 19/80 HP on Turn 6, Mad Gremlin was alive at 24 HP with Intent ATTACK, Shield Gremlin was alive at 13 HP, and Gremlin Leader was at 138 HP.",
+          "The legal alternatives included Carnage and Blood for Blood+ on Mad Gremlin or Shield Gremlin, but the chosen sequence used Uppercut+, Iron Wave, Defend, and Blood for Blood+ on Gremlin Leader."
+        ],
+        "reasoning": "The player was already near lethal danger, yet the chosen attacks left both minions alive while only reducing the leader from 138 to 115 HP. Exact incoming damage is not logged, but the target priority clearly increased exposure to multiple enemy attacks.",
+        "confidence": "high"
+      },
+      {
+        "category": "MAP",
+        "title": "Do not repeatedly trade required keys for modest relic upgrades",
+        "situation": "When pursuing a normal Act 3 or Heart-capable run and a key is offered in exchange for a relic.",
+        "lesson": "Treat the three keys as a strategic objective rather than repeatedly taking linked relics. Only surrender a key when intentionally abandoning the Act 3/Heart path or when the relic is worth that run-defining cost.",
+        "evidence_points": [
+          "The run gave up the Sapphire Key for Whetstone on Act 1 Floor 4.",
+          "It later gave up the Sapphire Key for Singing Bowl on Act 1 Floor 9 and again for Vajra on Act 2 Floor 26; the final keys were ruby=False, emerald=False, sapphire=False."
+        ],
+        "reasoning": "These were three separate decisions that eliminated the Sapphire Key while the run was still progressing toward Act 3. The run ultimately died in Act 2, so this did not directly cause the recorded death, but it is a repeatable strategic error if the goal is to preserve access to later acts.",
+        "confidence": "high"
+      },
+      {
+        "category": "SHOP",
+        "title": "Preserve emergency resources when HP is already under pressure",
+        "situation": "When entering Act 2 with declining HP and a shop offering both powerful cards and immediate-use potions.",
+        "lesson": "Avoid spending nearly all available gold on additional cards unless they clearly solve the next combats; preserve or buy emergency potions when possible. A strong card such as Impervious is valuable, but the purchase should be weighed against leaving no gold for immediate survival tools.",
+        "evidence_points": [
+          "At the Act 2 Floor 22 shop, HP was 57/80 and the run bought Impervious for 141 gold and Blood for Blood for 40 gold, leaving only 8 gold.",
+          "That shop offered Fairy in a Bottle, Block Potion, and Attack Potion, and HP later fell from 57/80 to 20/80 at Floor 23 and 13/80 by Floor 25."
+        ],
+        "reasoning": "The subsequent HP collapse shows that the deck still needed short-term combat stabilization. The trajectory cannot prove that a potion would have saved the run, but spending almost all gold removed flexibility precisely before several damaging Act 2 fights.",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "review_decision": "HUMAN_TEACHING",
+  "human_feedback": "Run 59 successfully defeated the Act 1 Guardian and progressed to Act 2 Floor 28. The agent demonstrated reasonable deck-building and resource decisions, but failed to preserve sufficient HP across difficult encounters and did not consistently prioritize reducing immediate enemy threats.\r\n\r\n1. **Prioritize eliminating dangerous enemies when it prevents incoming damage.** During the Floor 28 Gremlin Leader fight, the agent had 19 HP while both Gremlin Leader and Mad Gremlin were attacking. After applying Weak to Gremlin Leader with Uppercut+, the agent used Blood for Blood+ on the Leader instead of the 24-HP Mad Gremlin. Blood for Blood+ dealt 34 damage and could have eliminated Mad Gremlin. When choosing attack targets, calculate whether an attack can kill an enemy and prevent its upcoming attack. Do not apply an unconditional minions-first rule; account for enemy intent, debuffs, lethal opportunities and the effects of each card.\r\n\r\n2. **Manage HP across multiple encounters rather than optimizing only individual turns.** The agent suffered substantial damage against the Slavers on Floor 23 and Snecko on Floor 25. Evaluate cumulative incoming damage, the number of turns needed to finish combat, and whether eliminating an enemy sooner is better than repeatedly blocking. At low HP, consider the risk of future elite encounters when choosing routes, where alternatives are available.\r\n\r\n3. **Evaluate purchases against immediate survival needs.** Purchasing Impervious on Floor 22 was defensible, especially with Corruption. However, after that purchase, the agent chose Blood for Blood instead of the available Block Potion, leaving only 8 gold. When approaching dangerous Act 2 fights, compare additional cards with immediate survival resources. Do not automatically prioritize either cards or potions; use the upcoming threats and existing deck to determine their relative value.\r\n\r\n4. **Treat Sapphire Keys according to the actual experimental objective.** The Sapphire Key is required for Act 4 access but not for completing Act 3. When prioritizing Ascension 10 wins, taking a useful relic instead of the key may be correct, particularly when survival is uncertain. Only prioritize collecting all three keys when attempting the Heart. Evaluate Whetstone, Singing Bowl and Vajra based on their actual benefits rather than assuming every missed key is a strategic error.\r\n\r\n5. **Continue making context-sensitive rest and potion decisions.** Resting at 13/80 HP before a dangerous encounter was appropriate. During the Snecko fight, the agent initially conserved its potions and subsequently used Elixir, Skill Potion and Swift Potion. Evaluate potion timing based on the immediate threat, expected damage and future needs rather than treating conservation or usage as inherently wrong.\r\n\r\n6. **Use accurate, evidence-grounded post-run reflections.** Distinguish confirmed tactical mistakes from uncertain counterfactuals. Avoid claiming that an alternative definitely would have prevented death unless the logged state and damage calculations support that conclusion.",
+  "finalized_at": "2026-12-01T03:25:07.979217+00:00"
+}

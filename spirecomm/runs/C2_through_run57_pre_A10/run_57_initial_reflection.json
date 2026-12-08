@@ -1,0 +1,34 @@
+{
+  "reflection_version": "reflection-v0.2",
+  "source_run": 57,
+  "source_run_id": "20261124T051318_848943Z",
+  "model": "gpt-5.6-luna",
+  "generated_at": "2026-11-24T06:36:44.262164+00:00",
+  "summary": "The run assembled strong defensive tools, especially Snecko Eye and multiple Apparitions, and successfully reached the Act 2 boss. However, the Apparition event left the character at only 39 maximum HP, and the run continued taking substantial damage while making several risky choices. The final boss was reached with 25/39 HP and no potions, leaving little margin for error.",
+  "lessons": [
+    {
+      "category": "EVENT",
+      "title": "Do not take optional curses immediately before a boss",
+      "situation": "When HP is already low and an event offers a relic in exchange for a curse shortly before the act boss.",
+      "lesson": "Prefer leaving rather than adding a curse for uncertain value when the deck and HP are already fragile. The immediate goal should be preserving draw quality and survivability for the boss.",
+      "evidence_points": [
+        "At Act 2 Floor 31, the character had 14/39 HP and chose '[Rob] Obtain a Relic. Become Cursed - Shame.'",
+        "Shame appears in the final 35-card deck, and the next recorded choice was only a rest before the Automaton fight."
+      ],
+      "reasoning": "This was an optional deck penalty taken at very low HP immediately before the boss. The curse permanently worsened future draws while providing no recorded evidence that the relic was necessary for survival.",
+      "confidence": "high"
+    },
+    {
+      "category": "REST",
+      "title": "Treat a large maximum-HP loss as a major change in risk tolerance",
+      "situation": "After accepting Apparitions or another effect that sharply lowers maximum HP while current HP remains low.",
+      "lesson": "Once maximum HP falls to roughly the current range, prioritize recovery and low-risk routes, avoid optional damage-taking events, and preserve defensive resources for unavoidable combats. Do not continue planning as if the former HP buffer still exists.",
+      "evidence_points": [
+        "At Act 2 Floor 21, accepting five Apparitions reduced maximum HP from 79 to 39 while current HP was 26.",
+        "After that event, HP fell to 18/39 by Floor 25 and 14/39 by Floor 31; the character reached the boss at only 25/39 HP."
+      ],
+      "reasoning": "The Apparitions were powerful, but the reduced maximum HP made each subsequent loss much more dangerous. The later trajectory shows repeated damage and only partial recovery, so future runs should shift immediately into preservation mode after this kind of trade.",
+      "confidence": "high"
+    }
+  ]
+}

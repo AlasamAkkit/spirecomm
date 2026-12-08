@@ -1,0 +1,263 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 1
+Floor reached: 16
+Score: 168
+Death reason: DEATH
+Boss: Hexaghost
+Final keys: ruby=False, emerald=False, sapphire=True
+Final enemies: Hexaghost (95/264 HP)
+
+# FINAL BUILD
+Deck (16 cards): Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash+, Carnage, Clothesline, Disarm, Shrug It Off, Shrug It Off, Pommel Strike
+Relics: Sacred Bark, Orichalcum, Darkstone Periapt
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Lose your starting Relic Obtain a random boss Relic ]
+  Alternatives: [ Choose a colorless Card to obtain ] | [ Max HP +8 ] | [ Lose all Gold Choose a rare colorless Card to obtain ] | [ Lose your starting Relic Obtain a random boss Relic ]
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 70/80 | Gold 111 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Burning Pact | Take Iron Wave | Take Perfected Strike | Skip this card reward
+
+Act 1 Floor 1 | HP 70/80 | Gold 111 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=1 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 2 | HP 69/80 | Gold 121 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Carnage
+  Alternatives: Take Dropkick | Take Carnage | Take Dark Embrace | Skip this card reward
+
+Act 1 Floor 3 | HP 69/80 | Gold 121 | EVENT_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Forget] Remove a card from your deck.
+  Alternatives: [Forget] Remove a card from your deck. | [Change] Transform a card in your deck. | [Grow] Upgrade a card in your deck.
+  Follow-up selection: Select Strike
+
+Act 1 Floor 3 | HP 69/80 | Gold 121 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=0
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 4 | HP 69/80 | Gold 134 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Clothesline
+  Alternatives: Take Clothesline | Take Anger | Take Blood for Blood | Skip this card reward
+
+Act 1 Floor 5 | HP 52/80 | Gold 150 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Disarm
+  Alternatives: Take Anger | Take Disarm | Take Flex | Skip this card reward
+
+Act 1 Floor 6 | HP 52/80 | Gold 150 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: smith: Upgrade one card; usually opens a GRID selection.
+  Alternatives: rest | smith | recall
+  Follow-up selection: Select Bash
+
+Act 1 Floor 7 | HP 35/80 | Gold 162 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shrug It Off
+  Alternatives: Take Shrug It Off | Take Juggernaut | Take Cleave | Skip this card reward
+
+Act 1 Floor 8 | HP 35/80 | Gold 162 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 9 | HP 59/80 | Gold 162 | SAPPHIRE_KEY_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take the Sapphire Key and give up Dream Catcher
+  Alternatives: Take linked relic Dream Catcher and give up the Sapphire Key | Take the Sapphire Key and give up Dream Catcher
+
+Act 1 Floor 10 | HP 42/80 | Gold 191 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Skip this card reward
+  Alternatives: Take Twin Strike | Take Sever Soul | Take Flex | Skip this card reward
+
+Act 1 Floor 11 | HP 42/80 | Gold 191 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+Act 1 Floor 11 | HP 66/80 | Gold 191 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=1
+  Alternatives: x=0 | x=1
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 12 | HP 28/80 | Gold 223 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Skip this card reward
+  Alternatives: Take Searing Blow | Take Dark Embrace | Take Double Tap | Skip this card reward
+
+Act 1 Floor 13 | HP 13/80 | Gold 237 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Shrug It Off
+  Alternatives: Take Whirlwind | Take Thunderclap | Take Shrug It Off | Skip this card reward
+
+Act 1 Floor 14 | HP 13/80 | Gold 207 | CARD_REWARD_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Take Pommel Strike
+  Alternatives: Take Infernal Blade | Take Pommel Strike | Take Wild Strike | Skip this card reward
+
+Act 1 Floor 14 | HP 13/80 | Gold 207 | MAP_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: Move to x=2
+  Alternatives: x=0 | x=2
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 15 | HP 13/80 | Gold 207 | REST_DECISION
+  Act boss: Hexaghost
+  Keys: ruby=False, emerald=False, sapphire=True
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 8 LLM combat decisions, first logged HP 72/80, last logged HP 70/80
+  Actions: Play Strike on Louse (13 HP) -> Play Strike on Louse (16 HP) -> Play Strike on Louse (10 HP) -> Play Strike on Louse (10 HP) -> Play Bash on Louse (6 HP) -> Play Bash on Louse (7 HP) -> Play Defend -> Play Strike on Louse (1 HP)
+  Combat context: Louse HP 16/16, Block 0, Intent DEBUG | Louse HP 13/13, Block 0, Intent DEBUG
+Act 1 Floor 2: 15 LLM combat decisions, first logged HP 70/80, last logged HP 69/80
+  Actions: Play Bash on Acid Slime (S) (9 HP) -> Play Strike on Acid Slime (S) (1 HP) -> End turn -> Play Defend -> ... -> Play Bash on Spike Slime (M) (23 HP) -> Play Strike on Spike Slime (M) (15 HP) -> End turn -> Play Strike on Spike Slime (M) (6 HP)
+  Combat context: Acid Slime (S) HP 9/9, Block 0, Intent DEBUG | Spike Slime (M) HP 29/29, Block 0, Intent DEBUG
+Act 1 Floor 4: 8 LLM combat decisions, first logged HP 69/80, last logged HP 69/80
+  Actions: Play Carnage on Jaw Worm (42 HP) -> Play Strike on Jaw Worm (22 HP) -> Use Block Potion -> Play Strike on Jaw Worm (16 HP) -> Play Defend -> Play Defend -> Play Bash on Jaw Worm (10 HP) -> Play Strike on Jaw Worm (7 HP)
+  Combat context: Jaw Worm HP 42/42, Block 0, Intent DEBUG
+Act 1 Floor 5: 5 LLM combat decisions, first logged HP 69/80, last logged HP 52/80
+  Actions: Play Carnage on Looter (46 HP) -> Play Strike on Looter (26 HP) -> Play Bash on Looter (20 HP) -> Play Defend -> Play Clothesline on Looter (12 HP)
+  Combat context: Looter HP 46/46, Block 0, Intent DEBUG
+Act 1 Floor 7: 7 LLM combat decisions, first logged HP 52/80, last logged HP 35/80
+  Actions: Play Bash+ on Looter (48 HP) -> Play Strike on Looter (38 HP) -> End turn -> Play Carnage on Looter (29 HP) -> Play Strike on Louse (16 HP) -> End turn -> Play Carnage on Louse (10 HP)
+  Combat context: Louse HP 16/16, Block 0, Intent DEBUG | Looter HP 48/48, Block 0, Intent DEBUG
+Act 1 Floor 10: 11 LLM combat decisions, first logged HP 59/80, last logged HP 42/80
+  Actions: Play Carnage on Lagavulin (114 HP) -> Play Strike on Lagavulin (102 HP) -> Use Liquid Memories -> Play Carnage on Lagavulin (96 HP) -> ... -> Play Shrug It Off -> Play Clothesline on Lagavulin (18 HP) -> Play Defend -> Play Carnage on Lagavulin (6 HP)
+  Combat context: Lagavulin HP 114/114, Block 8, Intent DEBUG
+Act 1 Floor 12: 20 LLM combat decisions, first logged HP 66/80, last logged HP 28/80
+  Actions: Play Strike on Gremlin Nob (89 HP) -> Play Strike on Gremlin Nob (83 HP) -> Play Strike on Gremlin Nob (77 HP) -> End turn -> ... -> Play Strike on Gremlin Nob (9 HP) -> Play Defend -> Play Defend -> Play Strike on Gremlin Nob (3 HP)
+  Combat context: Gremlin Nob HP 89/89, Block 0, Intent DEBUG
+Act 1 Floor 13: 9 LLM combat decisions, first logged HP 28/80, last logged HP 13/80
+  Actions: Play Clothesline on Spike Slime (S) (12 HP) -> Play Strike on Spike Slime (S) (13 HP) -> Play Carnage on Spike Slime (S) (7 HP) -> Play Defend -> ... -> Play Strike on Spike Slime (S) (4 HP) -> Play Clothesline on Acid Slime (S) (10 HP) -> Play Strike on Acid Slime (S) (1 HP) -> Play Carnage on Acid Slime (S) (10 HP)
+  Combat context: Spike Slime (S) HP 12/12, Block 0, Intent DEBUG | Spike Slime (S) HP 13/13, Block 0, Intent DEBUG | Acid Slime (S) HP 10/10, Block 0, Intent DEBUG | Acid Slime (S) HP 10/10, Block 0, Intent DEBUG | Spike Slime (S) HP 11/11, Block 0, Intent DEBUG
+Act 1 Floor 14: 10 LLM combat decisions, first logged HP 13/80, last logged HP 13/80
+  Actions: Play Clothesline on Looter (46 HP) -> Play Shrug It Off -> Play Disarm on Looter (34 HP) -> Play Defend -> ... -> Play Strike on Looter (28 HP) -> Play Shrug It Off -> Play Bash+ on Looter (22 HP) -> Play Strike on Looter (18 HP)
+  Combat context: Looter HP 46/46, Block 0, Intent DEBUG
+Act 1 Floor 16: 27 LLM combat decisions, first logged HP 37/80, last logged HP 1/80
+  Actions: Play Clothesline on Hexaghost (264 HP) -> Play Pommel Strike on Hexaghost (252 HP) -> Play Shrug It Off -> Play Defend -> ... -> Play Bash+ on Hexaghost (132 HP) -> Play Defend -> Play Clothesline on Hexaghost (122 HP) -> Play Strike on Hexaghost (104 HP)
+  Combat context: Hexaghost HP 264/264, Block 0, Intent DEBUG
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 7 | HP 31/80 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Strike, Shrug It Off, Pommel Strike, Strike
+  Enemies: Hexaghost HP 162/264, Block 0, Intent ATTACK
+  Chosen: Play Shrug It Off
+  Alternatives: Play Strike on Hexaghost (162 HP) | Play Shrug It Off | Play Pommel Strike on Hexaghost (162 HP) | Play Strike on Hexaghost (162 HP) | End turn
+
+Turn 8 | HP 23/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Defend, Strike, Strike, Strike, Burn
+  Enemies: Hexaghost HP 162/264, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Defend
+  Alternatives: Play Defend | Play Strike on Hexaghost (162 HP) | Play Strike on Hexaghost (162 HP) | Play Strike on Hexaghost (162 HP) | End turn
+
+Turn 8 | HP 23/80 | Block 5 | Energy 2 | COMBAT_DECISION
+  Hand: Strike, Strike, Strike, Burn
+  Enemies: Hexaghost HP 162/264, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Strike on Hexaghost (162 HP)
+  Alternatives: Play Strike on Hexaghost (162 HP) | Play Strike on Hexaghost (162 HP) | Play Strike on Hexaghost (162 HP) | End turn
+
+Turn 8 | HP 23/80 | Block 5 | Energy 2 | COMBAT_DECISION
+  Hand: Strike, Strike, Strike, Burn
+  Enemies: Hexaghost HP 162/264, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Strike on Hexaghost (153 HP)
+  Alternatives: Play Strike on Hexaghost (153 HP) | Play Strike on Hexaghost (153 HP) | End turn
+
+Turn 9 | HP 18/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Disarm, Clothesline, Strike, Pommel Strike, Carnage
+  Enemies: Hexaghost HP 144/264, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Disarm on Hexaghost (144 HP)
+  Alternatives: Play Disarm on Hexaghost (144 HP) | Play Clothesline on Hexaghost (144 HP) | Play Strike on Hexaghost (144 HP) | Play Pommel Strike on Hexaghost (144 HP) | Play Carnage on Hexaghost (144 HP) | End turn
+
+Turn 9 | HP 18/80 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Clothesline, Strike, Pommel Strike, Carnage
+  Enemies: Hexaghost HP 144/264, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Clothesline on Hexaghost (144 HP)
+  Alternatives: Play Clothesline on Hexaghost (144 HP) | Play Strike on Hexaghost (144 HP) | Play Pommel Strike on Hexaghost (144 HP) | Play Carnage on Hexaghost (144 HP) | End turn
+
+Turn 10 | HP 12/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Defend, Burn+, Defend, Defend, Shrug It Off
+  Enemies: Hexaghost HP 132/264, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Shrug It Off
+  Alternatives: Play Defend | Play Defend | Play Defend | Play Shrug It Off | End turn
+
+Turn 10 | HP 12/80 | Block 8 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Burn+, Defend, Defend, Shrug It Off
+  Enemies: Hexaghost HP 132/264, Block 0, Intent ATTACK_DEBUFF
+  Chosen: End turn
+  Alternatives: Play Defend | Play Defend | Play Defend | Play Shrug It Off | End turn
+
+Turn 11 | HP 12/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Bash+, Strike, Strike, Defend, Burn+
+  Enemies: Hexaghost HP 132/264, Block 0, Intent ATTACK
+  Chosen: Play Bash+ on Hexaghost (132 HP)
+  Alternatives: Play Bash+ on Hexaghost (132 HP) | Play Strike on Hexaghost (132 HP) | Play Strike on Hexaghost (132 HP) | Play Defend | End turn
+
+Turn 11 | HP 12/80 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Strike, Strike, Defend, Burn+
+  Enemies: Hexaghost HP 122/264, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Strike on Hexaghost (122 HP) | Play Strike on Hexaghost (122 HP) | Play Defend | End turn
+
+Turn 12 | HP 1/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Strike, Burn+, Clothesline, Burn+, Strike
+  Enemies: Hexaghost HP 122/264, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Clothesline on Hexaghost (122 HP)
+  Alternatives: Play Strike on Hexaghost (122 HP) | Play Clothesline on Hexaghost (122 HP) | Play Strike on Hexaghost (122 HP) | End turn
+
+Turn 12 | HP 1/80 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Strike, Burn+, Burn+, Strike
+  Enemies: Hexaghost HP 104/264, Block 0, Intent ATTACK_DEBUFF
+  Chosen: Play Strike on Hexaghost (104 HP)
+  Alternatives: Play Strike on Hexaghost (104 HP) | Play Strike on Hexaghost (104 HP) | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.

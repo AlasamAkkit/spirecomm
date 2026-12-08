@@ -1,0 +1,46 @@
+{
+  "reflection_version": "reflection-v0.2",
+  "source_run": 59,
+  "source_run_id": "20261126T135325_455201Z",
+  "model": "gpt-5.6-luna",
+  "generated_at": "2026-11-26T15:16:19.068235+00:00",
+  "summary": "The run accumulated substantial HP loss across Act 1 and Act 2, entering the final Gremlin Leader fight at only 37/80 HP and falling to 19/80 early in the logged sequence. The clearest immediate combat problem was spending attacks on Gremlin Leader while attacking minions remained alive, especially Mad Gremlin. Longer-term, the run repeatedly exchanged Sapphire Keys for relics and spent most of its Act 2 shop gold on cards, leaving little margin for survival.",
+  "lessons": [
+    {
+      "category": "COMBAT",
+      "title": "Kill threatening minions before committing damage to the leader",
+      "situation": "When fighting Gremlin Leader at low HP and an attacking Mad Gremlin or other minion is still alive.",
+      "lesson": "Prioritize removing or disabling the active attacking minions before repeatedly attacking Gremlin Leader. In the logged turn, use the legal attacks on Mad Gremlin or Shield Gremlin when they are more urgent than dealing small amounts of damage to the leader.",
+      "evidence_points": [
+        "At 19/80 HP on Turn 6, Mad Gremlin was alive at 24 HP with Intent ATTACK, Shield Gremlin was alive at 13 HP, and Gremlin Leader was at 138 HP.",
+        "The legal alternatives included Carnage and Blood for Blood+ on Mad Gremlin or Shield Gremlin, but the chosen sequence used Uppercut+, Iron Wave, Defend, and Blood for Blood+ on Gremlin Leader."
+      ],
+      "reasoning": "The player was already near lethal danger, yet the chosen attacks left both minions alive while only reducing the leader from 138 to 115 HP. Exact incoming damage is not logged, but the target priority clearly increased exposure to multiple enemy attacks.",
+      "confidence": "high"
+    },
+    {
+      "category": "MAP",
+      "title": "Do not repeatedly trade required keys for modest relic upgrades",
+      "situation": "When pursuing a normal Act 3 or Heart-capable run and a key is offered in exchange for a relic.",
+      "lesson": "Treat the three keys as a strategic objective rather than repeatedly taking linked relics. Only surrender a key when intentionally abandoning the Act 3/Heart path or when the relic is worth that run-defining cost.",
+      "evidence_points": [
+        "The run gave up the Sapphire Key for Whetstone on Act 1 Floor 4.",
+        "It later gave up the Sapphire Key for Singing Bowl on Act 1 Floor 9 and again for Vajra on Act 2 Floor 26; the final keys were ruby=False, emerald=False, sapphire=False."
+      ],
+      "reasoning": "These were three separate decisions that eliminated the Sapphire Key while the run was still progressing toward Act 3. The run ultimately died in Act 2, so this did not directly cause the recorded death, but it is a repeatable strategic error if the goal is to preserve access to later acts.",
+      "confidence": "high"
+    },
+    {
+      "category": "SHOP",
+      "title": "Preserve emergency resources when HP is already under pressure",
+      "situation": "When entering Act 2 with declining HP and a shop offering both powerful cards and immediate-use potions.",
+      "lesson": "Avoid spending nearly all available gold on additional cards unless they clearly solve the next combats; preserve or buy emergency potions when possible. A strong card such as Impervious is valuable, but the purchase should be weighed against leaving no gold for immediate survival tools.",
+      "evidence_points": [
+        "At the Act 2 Floor 22 shop, HP was 57/80 and the run bought Impervious for 141 gold and Blood for Blood for 40 gold, leaving only 8 gold.",
+        "That shop offered Fairy in a Bottle, Block Potion, and Attack Potion, and HP later fell from 57/80 to 20/80 at Floor 23 and 13/80 by Floor 25."
+      ],
+      "reasoning": "The subsequent HP collapse shows that the deck still needed short-term combat stabilization. The trajectory cannot prove that a potion would have saved the run, but spending almost all gold removed flexibility precisely before several damaging Act 2 fights.",
+      "confidence": "medium"
+    }
+  ]
+}

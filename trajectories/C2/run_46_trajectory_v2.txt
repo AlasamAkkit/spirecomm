@@ -1,0 +1,197 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 1
+Floor reached: 8
+Score: 87
+Death reason: DEATH
+Boss: Slime Boss
+Final keys: ruby=False, emerald=False, sapphire=False
+Final enemies: Sentry (0/44 HP), Sentry (21/44 HP), Sentry (0/42 HP)
+
+# FINAL BUILD
+Deck (13 cards): Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Bash+, Shockwave, Disarm, Pommel Strike, Cleave
+Relics: Burning Blood, Letter Opener
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Lose all Gold Remove 2 Cards ]
+  Alternatives: [ Transform a Card ] | [ Obtain a random common Relic ] | [ Lose all Gold Remove 2 Cards ] | [ Lose your starting Relic Obtain a random boss Relic ]
+  Follow-up selection: Select Strike
+  Follow-up selection: Select Defend
+
+Act 1 Floor 0 | HP 72/80 | Gold 0 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: x=0 | x=1 | x=5 | x=6
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 1 | HP 66/80 | Gold 17 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Shockwave
+  Alternatives: Take Combust | Take Shockwave | Take Seeing Red | Skip this card reward
+
+Act 1 Floor 2 | HP 72/80 | Gold 37 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Disarm
+  Alternatives: Take Clothesline | Take Pommel Strike | Take Disarm | Skip this card reward
+
+Act 1 Floor 2 | HP 72/80 | Gold 37 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=1 | x=3
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 3 | HP 72/80 | Gold 37 | EVENT_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Grow] Upgrade a card in your deck.
+  Alternatives: [Forget] Remove a card from your deck. | [Change] Transform a card in your deck. | [Grow] Upgrade a card in your deck.
+  Follow-up selection: Select Bash
+
+Act 1 Floor 4 | HP 75/80 | Gold 55 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Skip this card reward
+  Alternatives: Take Rupture | Take Dropkick | Take Iron Wave | Skip this card reward
+
+Act 1 Floor 5 | HP 67/80 | Gold 68 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Pommel Strike
+  Alternatives: Take Pommel Strike | Take Wild Strike | Take Flex | Skip this card reward
+
+Act 1 Floor 5 | HP 67/80 | Gold 68 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=3 | x=5
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 6 | HP 32/80 | Gold 98 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Cleave
+  Alternatives: Take Body Slam | Take Cleave | Take Rampage | Skip this card reward
+
+Act 1 Floor 6 | HP 32/80 | Gold 98 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: x=3 | x=4
+  Context note: baseline ACTION logs do not contain the full map topology/node symbols for this decision.
+
+Act 1 Floor 7 | HP 32/80 | Gold 98 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: Heal HP.
+  Alternatives: rest | smith | recall
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 9 LLM combat decisions, first logged HP 72/80, last logged HP 60/80
+  Actions: Play Bash on Jaw Worm (44 HP) -> Play Strike on Jaw Worm (36 HP) -> Play Defend -> Play Defend -> ... -> Play Bash on Jaw Worm (18 HP) -> Play Strike on Jaw Worm (15 HP) -> Play Strike on Jaw Worm (6 HP) -> Play Strike on Jaw Worm (3 HP)
+  Combat context: Jaw Worm HP 44/44, Block 0, Intent DEBUG
+Act 1 Floor 2: 9 LLM combat decisions, first logged HP 66/80, last logged HP 66/80
+  Actions: Play Strike on Spike Slime (S) (14 HP) -> Play Strike on Spike Slime (S) (8 HP) -> Play Defend -> Use Distilled Chaos -> ... -> Play Defend -> Play Defend -> Play Bash on Acid Slime (M) (17 HP) -> Play Strike on Acid Slime (M) (9 HP)
+  Combat context: Spike Slime (S) HP 14/14, Block 0, Intent DEBUG | Acid Slime (M) HP 34/34, Block 0, Intent DEBUG
+Act 1 Floor 4: 12 LLM combat decisions, first logged HP 72/80, last logged HP 69/80
+  Actions: Play Bash+ on Cultist (55 HP) -> Play Strike on Cultist (45 HP) -> End turn -> Play Disarm on Cultist (36 HP) -> ... -> Play Defend -> End turn -> Play Strike on Cultist (12 HP) -> Play Strike on Cultist (3 HP)
+  Combat context: Cultist HP 55/55, Block 0, Intent DEBUG
+Act 1 Floor 5: 11 LLM combat decisions, first logged HP 75/80, last logged HP 61/80
+  Actions: Use Liquid Bronze -> Play Strike on Fungi Beast (27 HP) -> Play Strike on Fungi Beast (21 HP) -> Play Defend -> ... -> Play Shockwave -> Play Strike on Fungi Beast (12 HP) -> Play Bash+ on Fungi Beast (22 HP) -> Play Strike on Fungi Beast (7 HP)
+  Combat context: Fungi Beast HP 27/27, Block 0, Intent DEBUG | Fungi Beast HP 28/28, Block 0, Intent DEBUG
+Act 1 Floor 6: 12 LLM combat decisions, first logged HP 67/80, last logged HP 26/80
+  Actions: Play Strike on Gremlin Nob (85 HP) -> Play Strike on Gremlin Nob (79 HP) -> Play Strike on Gremlin Nob (73 HP) -> Play Defend -> ... -> Play Strike on Gremlin Nob (33 HP) -> Play Pommel Strike on Gremlin Nob (24 HP) -> Play Strike on Gremlin Nob (11 HP) -> Play Strike on Gremlin Nob (2 HP)
+  Combat context: Gremlin Nob HP 85/85, Block 0, Intent DEBUG
+Act 1 Floor 8: 17 LLM combat decisions, first logged HP 56/80, last logged HP 6/80
+  Actions: Play Disarm on Sentry (44 HP) -> Play Defend -> Play Defend -> Play Bash+ on Sentry (37 HP) -> ... -> Play Strike on Sentry (7 HP) -> Play Defend -> Play Bash+ on Sentry (31 HP) -> Play Strike on Sentry (1 HP)
+  Combat context: Sentry HP 44/44, Block 0, Intent DEBUG | Sentry HP 44/44, Block 0, Intent DEBUG | Sentry HP 42/42, Block 0, Intent DEBUG
+
+# FINAL COMBAT DETAILS
+The compact state log is matched by timestamp to recover the combat turn, energy, player block, hand, and monster HP/block/intent that were available near each decision.
+
+Turn 3 | HP 36/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Cleave, Defend, Dazed, Dazed, Dazed
+  Enemies: Sentry HP 30/44, Block 0, Intent DEBUFF | Sentry HP 39/44, Block 0, Intent ATTACK | Sentry HP 27/42, Block 0, Intent DEBUFF
+  Chosen: Play Cleave
+  Alternatives: Play Cleave | Play Defend | End turn
+
+Turn 3 | HP 36/80 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Dazed, Dazed, Dazed
+  Enemies: Sentry HP 22/44, Block 0, Intent DEBUFF | Sentry HP 31/44, Block 0, Intent ATTACK | Sentry HP 19/42, Block 0, Intent DEBUFF
+  Chosen: Play Defend
+  Alternatives: Play Defend | End turn
+
+Turn 4 | HP 31/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Bash+, Dazed, Pommel Strike, Strike, Shockwave
+  Enemies: Sentry HP 22/44, Block 0, Intent ATTACK | Sentry HP 31/44, Block 0, Intent DEBUFF | Sentry HP 19/42, Block 0, Intent ATTACK
+  Chosen: Play Bash+ on Sentry (19 HP)
+  Alternatives: Play Bash+ on Sentry (22 HP) | Play Bash+ on Sentry (31 HP) | Play Bash+ on Sentry (19 HP) | Play Pommel Strike on Sentry (22 HP) | Play Pommel Strike on Sentry (31 HP) | Play Pommel Strike on Sentry (19 HP) | Play Strike on Sentry (22 HP) | Play Strike on Sentry (31 HP) | Play Strike on Sentry (19 HP) | Play Shockwave | End turn
+
+Turn 4 | HP 31/80 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Dazed, Pommel Strike, Strike, Shockwave
+  Enemies: Sentry HP 22/44, Block 0, Intent ATTACK | Sentry HP 31/44, Block 0, Intent DEBUFF | Sentry HP 9/42, Block 0, Intent ATTACK
+  Chosen: Play Pommel Strike on Sentry (22 HP)
+  Alternatives: Play Pommel Strike on Sentry (22 HP) | Play Pommel Strike on Sentry (31 HP) | Play Pommel Strike on Sentry (9 HP) | Play Strike on Sentry (22 HP) | Play Strike on Sentry (31 HP) | Play Strike on Sentry (9 HP) | End turn
+
+Turn 5 | HP 11/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Defend, Dazed, Defend, Strike, Dazed
+  Enemies: Sentry HP 13/44, Block 0, Intent DEBUFF | Sentry HP 31/44, Block 0, Intent ATTACK | Sentry HP 9/42, Block 0, Intent DEBUFF
+  Chosen: Play Strike on Sentry (9 HP)
+  Alternatives: Play Defend | Play Defend | Play Strike on Sentry (13 HP) | Play Strike on Sentry (31 HP) | Play Strike on Sentry (9 HP) | End turn
+
+Turn 5 | HP 11/80 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Dazed, Defend, Dazed
+  Enemies: Sentry HP 13/44, Block 0, Intent DEBUFF | Sentry HP 31/44, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Defend | Play Defend | End turn
+
+Turn 5 | HP 11/80 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Dazed, Defend, Dazed
+  Enemies: Sentry HP 13/44, Block 0, Intent DEBUFF | Sentry HP 31/44, Block 0, Intent ATTACK
+  Chosen: Play Defend
+  Alternatives: Play Defend | End turn
+
+Turn 6 | HP 11/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Strike, Defend, Strike, Dazed, Dazed
+  Enemies: Sentry HP 13/44, Block 0, Intent ATTACK | Sentry HP 31/44, Block 0, Intent DEBUFF
+  Chosen: Play Strike on Sentry (13 HP)
+  Alternatives: Play Strike on Sentry (13 HP) | Play Strike on Sentry (31 HP) | Play Defend | Play Strike on Sentry (13 HP) | Play Strike on Sentry (31 HP) | End turn
+
+Turn 6 | HP 11/80 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Strike, Dazed, Dazed
+  Enemies: Sentry HP 7/44, Block 0, Intent ATTACK | Sentry HP 31/44, Block 0, Intent DEBUFF
+  Chosen: Play Strike on Sentry (7 HP)
+  Alternatives: Play Defend | Play Strike on Sentry (7 HP) | Play Strike on Sentry (31 HP) | End turn
+
+Turn 6 | HP 11/80 | Block 0 | Energy 2 | COMBAT_DECISION
+  Hand: Defend, Strike, Dazed, Dazed
+  Enemies: Sentry HP 7/44, Block 0, Intent ATTACK | Sentry HP 31/44, Block 0, Intent DEBUFF
+  Chosen: Play Defend
+  Alternatives: Play Defend | End turn
+
+Turn 7 | HP 6/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Strike, Dazed, Dazed, Bash+, Dazed
+  Enemies: Sentry HP 1/44, Block 0, Intent DEBUFF | Sentry HP 31/44, Block 0, Intent ATTACK
+  Chosen: Play Bash+ on Sentry (31 HP)
+  Alternatives: Play Strike on Sentry (1 HP) | Play Strike on Sentry (31 HP) | Play Bash+ on Sentry (1 HP) | Play Bash+ on Sentry (31 HP) | End turn
+
+Turn 7 | HP 6/80 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Strike, Dazed, Dazed, Dazed
+  Enemies: Sentry HP 1/44, Block 0, Intent DEBUFF | Sentry HP 21/44, Block 0, Intent ATTACK
+  Chosen: Play Strike on Sentry (1 HP)
+  Alternatives: Play Strike on Sentry (1 HP) | Play Strike on Sentry (21 HP) | End turn
+
+# DATA LIMITATIONS
+- The baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated card choices (for example potion-generated cards) and must not be treated as permanent deck additions.
