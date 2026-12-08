@@ -83,3 +83,10 @@ reflection/learning_audits/
 
 # Run-42 intervention boundary snapshots remain local until explicitly curated.
 spirecomm/runs/_local_checkpoints/
+
+# Curated C2 trajectory reports: publish copies only, not active outputs.
+/trajectories/*
+!/trajectories/C2/
+/trajectories/C2/*
+!/trajectories/C2/README.md
+!/trajectories/C2/run_[0-9]*_trajectory_v2.txt
