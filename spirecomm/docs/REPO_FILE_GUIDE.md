@@ -2,6 +2,15 @@
 
 This guide explains which files are active runtime state, frozen research artifacts, historical controllers, or documentation.
 
+## Current paths (through Run 63)
+
+- `trajectories/C2/`: central C2 reports.
+- `spirecomm/test_connection_v173_optin.py`: recent opt-in launcher (default launcher remains v1.7.2).
+- `spirecomm/runs/`: frozen datasets and pointers to preserved historical checkpoints.
+- `reflection/condition_c2_outputs/`: ignored working outputs.
+
+See [current overview](../../README.md). The detailed Run-49-era file guide below is retained as historical documentation, not current launch instructions.
+
 ## Top level
 
 ```text

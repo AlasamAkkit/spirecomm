@@ -2,6 +2,12 @@
 
 This directory contains frozen final datasets, continual-phase checkpoints, smoke/development artifacts, and invalidated diagnostic runs for the Slay the Spire LLM FYP.
 
+## Archive organization (Run 63)
+
+The complete pre-cleanup tree is preserved at [commit 986aba5](https://github.com/AlasamAkkit/spirecomm/tree/986aba59d500cb18a8908408a2ac2ba42afdab77/spirecomm/runs) and on branch `archive/pre-repo-cleanup-run63`. The four older cumulative checkpoints through Runs 28, 32, 33 and 34 now have README pointers in the active tree; their original data remains accessible at that commit. Canonical controlled datasets and later checkpoints are unchanged. All 63 individual C2 reports are in [the central archive](../../trajectories/C2/).
+
+The historical sections below describe the original checkpoint contents. Use the archive commit for exact historical analyses. Preserve local ignored logs/checkpoints independently.
+
 ## Canonical final controlled datasets
 
 - `baseline_v1_30runs_final/` — Condition A baseline, 30 valid no-memory runs.

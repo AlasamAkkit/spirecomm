@@ -1,55 +1,10 @@
-# Python
+# Python, virtual environments and build output
 __pycache__/
 *.py[cod]
-
-# Virtual environments
 venv/
-.venv/
+.venv
 env/
 ENV/
-
-# Environment variables / secrets
-.env
-.env.*
-
-# IDE / OS
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-
-# Runtime logs
-*.log
-
-# Experiment pause/checkpoint markers
-EXPERIMENT_PAUSED*.txt
-SESSION_COMPLETE*.txt
-spirecomm/EXPERIMENT_PAUSED*.txt
-spirecomm/SESSION_COMPLETE*.txt
-# The feedback-required marker is transient and must never be versioned.
-spirecomm/HUMAN_FEEDBACK_REQUIRED_C2.txt
-
-# Working experiment JSONL output.
-# Frozen experiment datasets belong under spirecomm/runs/<experiment>/.
-spirecomm/run_events*.jsonl
-spirecomm/state_dumps*.jsonl
-
-# Reflection development/generated artifacts
-reflection/__pycache__/
-reflection/outputs/
-reflection/online_smoke_outputs/
-reflection/condition_b_outputs/
-reflection/run_events.jsonl
-reflection/prototype_memory.jsonl
-reflection/online_smoke_memory.jsonl
-reflection/memory.jsonl
-
-# Development-only run archives (results remain available in Git history)
-spirecomm/runs/*_smoke/
-spirecomm/runs/*interrupted*/
-spirecomm/runs/*quota_failure*/
-
-# Packaging / test output
 build/
 dist/
 *.egg-info/
@@ -57,39 +12,67 @@ dist/
 .coverage
 htmlcov/
 
-# Active B2/C2 follow-up working artifacts.
-# Freeze accepted experiment datasets under spirecomm/runs/<experiment>/ instead.
-reflection/condition_b2_raw_memory.jsonl
-reflection/condition_b2_playbook.json
-reflection/condition_b2_feedback.jsonl
-reflection/condition_b2_outputs/
-reflection/condition_c2_raw_memory.jsonl
-reflection/condition_c2_playbook.json
-reflection/condition_c2_feedback.jsonl
-reflection/condition_c2_outputs/
+# Secrets and machine-specific files
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
 
-# Follow-up smoke working artifacts
-reflection/condition_b2_raw_memory_smoke*.jsonl
-reflection/condition_b2_playbook_smoke*.json
-reflection/condition_b2_feedback_smoke*.jsonl
-reflection/condition_b2_outputs_smoke*/
-reflection/condition_c2_raw_memory_smoke*.jsonl
-reflection/condition_c2_playbook_smoke*.json
-reflection/condition_c2_feedback_smoke*.jsonl
-reflection/condition_c2_outputs_smoke*/
+# Runtime logs and temporary experiment markers
+*.log
+EXPERIMENT_PAUSED*.txt
+SESSION_COMPLETE*.txt
+/spirecomm/HUMAN_FEEDBACK_REQUIRED_C2.txt
+/spirecomm/run_events*.jsonl
+/spirecomm/state_dumps*.jsonl
 
-# Private offline learning audit outputs (never version active memory diagnostics)
-reflection/learning_audits/
+# Local reflection and learning state
+/reflection/outputs/
+/reflection/online_smoke_outputs/
+/reflection/condition_b_outputs/
+/reflection/run_events.jsonl
+/reflection/prototype_memory.jsonl
+/reflection/online_smoke_memory.jsonl
+/reflection/memory.jsonl
+/reflection/condition_[bc]2_raw_memory.jsonl
+/reflection/condition_[bc]2_playbook.json
+/reflection/condition_[bc]2_feedback.jsonl
+/reflection/condition_[bc]2_outputs/
+/reflection/condition_[bc]2_raw_memory_smoke*.jsonl
+/reflection/condition_[bc]2_playbook_smoke*.json
+/reflection/condition_[bc]2_feedback_smoke*.jsonl
+/reflection/condition_[bc]2_outputs_smoke*/
+/reflection/learning_audits/
 
-# Run-42 intervention boundary snapshots remain local until explicitly curated.
-spirecomm/runs/_local_checkpoints/
+# Local checkpoints and development archives
+/spirecomm/runs/_local_checkpoints/
+/spirecomm/runs/*_smoke/
+/spirecomm/runs/*interrupted*/
+/spirecomm/runs/*quota_failure*/
+# New cumulative logs and checkpoint ZIPs remain local.
+# These patterns do not untrack existing frozen evidence.
+/spirecomm/runs/C2_through_run*/run_events*.jsonl
+/spirecomm/runs/C2_through_run*/state_dumps*.jsonl
+/spirecomm/runs/C2_continual*/run_events*.jsonl
+/spirecomm/runs/C2_continual*/state_dumps*.jsonl
+/spirecomm/runs/C2_through_run*/*.zip
+/spirecomm/runs/C2_continual*/*.zip
 
-# Curated C2 trajectory reports: publish copies only, not active outputs.
+# Archived checkpoints: keep only their index pointers in the active tree.
+/spirecomm/runs/C2_continual_v1_0_through_run28/*
+!/spirecomm/runs/C2_continual_v1_0_through_run28/README.md
+/spirecomm/runs/C2_continual_through_run32_pre_v1_2/*
+!/spirecomm/runs/C2_continual_through_run32_pre_v1_2/README.md
+/spirecomm/runs/C2_continual_through_run33_pre_v1_2_1/*
+!/spirecomm/runs/C2_continual_through_run33_pre_v1_2_1/README.md
+/spirecomm/runs/C2_continual_through_run34_pre_v1_3/*
+!/spirecomm/runs/C2_continual_through_run34_pre_v1_3/README.md
+
+# Curated publication copies
 /trajectories/*
 !/trajectories/C2/
 /trajectories/C2/*
 !/trajectories/C2/README.md
 !/trajectories/C2/run_[0-9]*_trajectory_v2.txt
-
-# Keep cumulative C2 snapshot event logs local
-/spirecomm/runs/C2_through_run*/run_events_c2.jsonl

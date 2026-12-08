@@ -2,6 +2,10 @@
 
 This directory contains the external-memory and reflection artifacts used by the Slay the Spire experiments. These files are part of the research state, not model-weight training.
 
+## Current publication and working state
+
+All 63 C2 reports are in [the central trajectory archive](../trajectories/C2/). Keep original working outputs, raw memory, playbook and feedback local and ignored. Recent runs used the [v1.7.3 opt-in controller](../spirecomm/docs/OPTIONAL_STRUCTURED_OUTPUT_V173.md). Historical retrieval and workflow descriptions below are version-specific; review completion must be verified locally.
+
 ## Active continual-C2 state
 
 The live continual human-teaching phase uses condition-specific files such as:
