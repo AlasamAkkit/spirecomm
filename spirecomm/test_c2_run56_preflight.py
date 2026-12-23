@@ -149,14 +149,15 @@ class Cutover(unittest.TestCase):
 
 
 class Binding(unittest.TestCase):
-    def test_v171_kept_as_inherited_baseline_by_current_launcher(self):
+    def test_v171_kept_as_inherited_baseline_for_legacy_v172(self):
         import test_connection
         import test_connection_c2_v172 as v172
         self.assertTrue(issubclass(
             v172.ContinualC2V172Agent, v171.ContinualC2Run56Agent
         ))
         self.assertIs(v171.base.STSAgent, v172.ContinualC2V172Agent)
-        self.assertIs(test_connection.main, v172.main)
+        from test_connection_c2_v2 import main as v2_main
+        self.assertIs(test_connection.main, v2_main)
 
     def test_strength_warning_enters_verifier_prompt(self):
         agent = object.__new__(v171.ContinualC2Run56Agent)

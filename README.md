@@ -50,15 +50,21 @@ Canonical controlled-phase documents:
 - [`spirecomm/docs/protocols/B2_C2_FINAL_PROTOCOL.md`](spirecomm/docs/protocols/B2_C2_FINAL_PROTOCOL.md)
 - [`spirecomm/docs/FINAL_B2_C2_ANALYSIS.md`](spirecomm/docs/FINAL_B2_C2_ANALYSIS.md)
 
-### 2. Continual C2 teaching — through Run 63
+### 2. Historical continual C2 teaching — published through Run 63
 
 - Run 37 achieved the first A0 victory; Run 38 was at A1.
 - Fixed Ascension 10 stress testing began at Run 39.
-- Runs 58–63 used the optional v1.7.3 structured-card-reward controller. The default launcher remains v1.7.2.
+- Runs 58–63 used the optional v1.7.3 structured-card-reward controller. The v1.7.2 and v1.7.3 launchers remain available for historical reproduction.
 - All 63 generated reports are available in [trajectories/C2](trajectories/C2/). Run 63 ended at Act 2 Floor 33, score 464, against The Champ.
 - Local review and playbook finalization must be verified on the game machine; a trajectory is not proof that the corresponding feedback has been ingested.
 
 The continual phase is exploratory and is separate from the frozen matched-seed comparison.
+
+### 3. C2 v2 — proposed Run 70+ transfer phase
+
+After the local Run 69 review is finalized, the new decision-neutral controller can be activated using the verified local cutover procedure. V2 passes the complete available player-observable CommunicationMod snapshot to the model, supplies all currently executable choices, and executes the LLM's selected legal action unchanged. It retains the accumulated C2 memory as **transferred knowledge** and starts a separately labeled research phase at fixed A10.
+
+The repository does not contain a live Run 69 ledger or a Java CommunicationMod modification; local cutover and live observation completeness must be verified on the game machine. See [the v2 migration and limitations guide](spirecomm/docs/RUN70_DECISION_NEUTRAL_V2.md). Do not pool v2 performance with the v1 controller series as though the controller were constant.
 
 ## Architecture
 
@@ -70,14 +76,13 @@ CommunicationMod JSON
       |
       v
 Python controller
-  - state parsing
-  - legal-action generation
-  - deterministic interactions / safety guards
-  - experiment logging
-  - memory retrieval
+  - complete available observable state
+  - legal-command enumeration
+  - protocol and schema validation only
+  - exact observation / action logging
       |
       v
-LLM actor
+LLM actor + retrieved C2 memory
       |
       v
 validated legal action
@@ -101,7 +106,7 @@ completed run
  -> later decision prompts
 ```
 
-The continual v1.2 architecture additionally maintains a persistent run-level deck plan and sticky within-turn combat plan.
+The historical continual v1 architecture included a persistent deck plan, sticky combat plans, expert priors, and tactical verification. V2 deliberately removes those mechanisms from action execution; the model makes a new decision after each command resolves.
 
 ## Authoritative human teaching
 
@@ -127,8 +132,8 @@ In the deployed feedback extension, an optional post-run question reviewer sugge
 
 ### Day-to-day operation
 
-- Recent v1.7.3 opt-in launcher: `spirecomm/test_connection_v173_optin.py`. See the [guide](spirecomm/docs/OPTIONAL_STRUCTURED_OUTPUT_V173.md).
-- Default v1.7.2 launcher: `spirecomm/test_connection.py` (unchanged).
+- Historical v1.7.3 opt-in launcher: `spirecomm/test_connection_v173_optin.py`. See the [guide](spirecomm/docs/OPTIONAL_STRUCTURED_OUTPUT_V173.md).
+- Default v2 launcher: `spirecomm/test_connection.py` (requires verified Run 69 cutover; run with `--prepare` offline first).
 - Feedback UI: `reflection/feedback_app.py`.
 - Offline recovery: `spirecomm/finalize_pending_review.py`.
 - Publication: copy completed reports into `trajectories/C2/`; keep live logs, memory, feedback and checkpoints local.

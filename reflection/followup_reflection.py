@@ -24,6 +24,7 @@ from typing import Any
 
 from prepare_reflection import (
     build_compact_trajectory,
+    is_combat_generated_card_choice,
     load_jsonl,
     select_run_state_summaries,
 )
@@ -526,11 +527,11 @@ def build_strategic_timeline(run_events: list[dict[str, Any]]) -> list[dict[str,
         if event.get("event_type") != "ACTION":
             continue
         dt = str(event.get("decision_type") or "").upper()
-        if dt not in allowed_decisions:
+        v2 = bool((event.get("metadata") or {}).get("decision_id"))
+        if dt not in allowed_decisions and not (v2 and dt in {
+                "GENERIC_REWARD_DECISION", "CHEST_DECISION", "SHOP_ROOM_DECISION", "REWARD_KEY"}):
             continue
-        # CARD_REWARD screens reached during COMBAT are temporary/generated-card
-        # choices rather than permanent deck rewards.
-        if dt == "CARD_REWARD_DECISION" and event.get("room_phase") == "COMBAT":
+        if is_combat_generated_card_choice(event):
             continue
 
         legal = event.get("legal_actions") or []
@@ -611,7 +612,8 @@ def detect_review_candidates(
                     f"Observed during this elite encounter: {event.get('current_hp')}/{event.get('max_hp')} HP; this may be AFTER combat entry.",
                 )
 
-        if "CARD_REWARD" in dt:
+        if ("CARD_REWARD" in dt and not (
+                (event.get("metadata") or {}).get("decision_id") and is_combat_generated_card_choice(event))):
             if selected.lower().startswith("skip"):
                 card_skips += 1
             elif selected:

@@ -285,7 +285,8 @@ class Cutover(unittest.TestCase):
     def test_launcher_does_not_activate_v173_automatically(self):
         import test_connection
         import test_connection_v173_optin
-        self.assertIs(test_connection.main, v172.main)
+        from test_connection_c2_v2 import main as v2_main
+        self.assertIs(test_connection.main, v2_main)
         self.assertIs(test_connection_v173_optin.main, v173.main)
         self.assertIs(v173.base.STSAgent, v172.ContinualC2V172Agent)
         self.assertEqual(v173.v172.v171.v17.v161.VARIANT, v172.VARIANT)

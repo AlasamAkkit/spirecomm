@@ -73,27 +73,40 @@ def main() -> None:
     ):
         raise SystemExit(f"Unexpected unprocessed runs: {pending!r}")
 
-    checkpoint = CHECKPOINT_ROOT / f"C2_through_run{run_number:02d}_pre_A10"
+    run_end = events[end_indices[0]]
+    is_v2 = str(run_end.get("controller_variant") or "").startswith("c2-v2.0-observation-decision-neutral")
+    agent_class = ContinualC2StableAgent
+    active_base = base
+    if is_v2:
+        from test_connection_c2_v2 import DecisionNeutralC2Agent, base as v2_base, VARIANT, OBSERVATION_DIR
+        agent_class = DecisionNeutralC2Agent
+        active_base = v2_base
+        active_base.CONTROLLER_HOTFIX = VARIANT
+        checkpoint = CHECKPOINT_ROOT / "_local_checkpoints" / f"C2_v2_through_run{run_number:02d}_pre_finalize"
+    else:
+        checkpoint = CHECKPOINT_ROOT / f"C2_through_run{run_number:02d}_pre_A10"
     checkpoint.mkdir(parents=True, exist_ok=True)
     to_preserve = [
         events_file,
-        Path(base.LOG_FILE),
-        Path(base.MEMORY_FILE),
-        Path(base.PLAYBOOK_FILE),
-        Path(base.FEEDBACK_BANK_FILE),
+        Path(active_base.LOG_FILE),
+        Path(active_base.MEMORY_FILE),
+        Path(active_base.PLAYBOOK_FILE),
+        Path(active_base.FEEDBACK_BANK_FILE),
         review_file,
         OUTPUT_DIR / f"run_{run_number:02d}_initial_reflection.json",
         OUTPUT_DIR / f"run_{run_number:02d}_trajectory_v2.txt",
     ]
+    if is_v2:
+        to_preserve.append(OBSERVATION_DIR / f"{run_end['run_id']}.jsonl")
     for original in to_preserve:
         if original.is_file():
             shutil.copy2(original, checkpoint / original.name)
     print(f"Pre-finalization research snapshot: {checkpoint}")
 
     if pending:
-        # Importing/instantiating the stable agent does NOT launch the game;
+        # Importing/instantiating the selected agent does NOT launch the game;
         # only its main() drives CommunicationMod and starts subsequent runs.
-        agent = ContinualC2StableAgent(use_llm=True, enable_logging=True)
+        agent = agent_class(use_llm=True, enable_logging=True)
         agent.recover_pending_reflections()
         agent.validate_followup_integrity()
 
@@ -108,7 +121,7 @@ def main() -> None:
     if int(playbook.get("updated_through_run") or 0) != run_number:
         raise SystemExit("Playbook is not updated through the requested run.")
     print(f"SUCCESS: Run {run_number} finalized; memory/playbook updated.")
-    print("No gameplay loop was launched. Keep Slay the Spire closed until the A10 policy is installed.")
+    print("No gameplay loop was launched. Keep Slay the Spire closed until the intended controller is ready.")
 
 
 if __name__ == "__main__":
