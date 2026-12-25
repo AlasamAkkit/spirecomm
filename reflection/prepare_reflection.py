@@ -230,6 +230,16 @@ def find_nearest_state_before(
     ACTION is logged after the LLM response, so the corresponding state can be
     several seconds earlier.
     """
+    # V2 records the exact pre-decision state on ACTION. Unlike the legacy
+    # rate-limited summaries it cannot accidentally refer to an earlier play
+    # on the same floor. Preserve timestamp matching for historical logs.
+    metadata = event.get("metadata") or {}
+    exact = metadata.get("decision_state") if metadata.get("decision_id") else None
+    if isinstance(exact, dict):
+        if require_combat and not exact.get("combat"):
+            return None
+        return exact
+
     event_time = parse_timestamp(event.get("timestamp"))
 
     if event_time is None:
@@ -297,10 +307,12 @@ def is_combat_generated_card_choice(event):
     CARD_REWARD can also be used inside combat for generated-card effects such
     as Skill Potion. Those are not permanent deck-building rewards.
     """
-    return (
-        event.get("decision_type") == "CARD_REWARD_DECISION"
-        and event.get("room_phase") == "COMBAT"
-    )
+    if event.get("decision_type") != "CARD_REWARD_DECISION":
+        return False
+    metadata = event.get("metadata") or {}
+    if type(metadata.get("permanent_card_reward")) is bool:
+        return not metadata["permanent_card_reward"]
+    return event.get("room_phase") == "COMBAT"
 
 
 def is_combat_related_action(event):
@@ -494,7 +506,18 @@ def build_compact_trajectory(
 
         # Important data-quality note: the baseline ACTION logger did not store
         # map topology, so do not pretend x-coordinates identify room types.
-        if decision_type == "MAP_DECISION":
+        exact = (event.get("metadata") or {}).get("decision_state")
+        if isinstance(exact, dict):
+            if exact.get("deck") is not None:
+                lines.append("  Deck: " + ", ".join(str(c.get("name")) for c in exact["deck"]))
+            if exact.get("relics") is not None:
+                lines.append("  Relics: " + ", ".join(str(r.get("name")) for r in exact["relics"]))
+            if exact.get("potions") is not None:
+                lines.append("  Potions: " + ", ".join(str(p.get("name")) for p in exact["potions"]))
+            if decision_type == "MAP_DECISION":
+                lines.append("  Exact map screen: " + json.dumps(exact.get("map_screen"), ensure_ascii=False))
+                lines.append("  Observed map topology: " + json.dumps(exact.get("map"), ensure_ascii=False))
+        elif decision_type == "MAP_DECISION":
             lines.append(
                 "  Context note: baseline ACTION logs do not contain the "
                 "full map topology/node symbols for this decision."
@@ -606,9 +629,9 @@ def build_compact_trajectory(
 
     lines.append("# FINAL COMBAT DETAILS")
     lines.append(
-        "The compact state log is matched by timestamp to recover the combat "
-        "turn, energy, player block, hand, and monster HP/block/intent that "
-        "were available near each decision."
+        "Exact action-attached states are used when present; historical compact "
+        "states are matched by timestamp. These recover combat turn, energy, "
+        "block, hand and enemy state without assuming missing fields."
     )
     lines.append("")
 
@@ -643,6 +666,13 @@ def build_compact_trajectory(
                 "  Enemies: "
                 + format_monsters(combat.get("monsters", []))
             )
+            if (event.get("metadata") or {}).get("decision_id"):
+                if combat.get("player_powers") is not None:
+                    lines.append("  Player powers: " + json.dumps(combat["player_powers"], ensure_ascii=False))
+                for monster in combat.get("monsters", []):
+                    details = {k: monster[k] for k in ("powers", "move_adjusted_damage", "move_hits") if k in monster}
+                    if details:
+                        lines.append("  " + str(monster.get("name")) + " observed details: " + json.dumps(details, ensure_ascii=False))
         else:
             lines.append(
                 f"HP {event.get('current_hp')}/"
@@ -675,8 +705,14 @@ def build_compact_trajectory(
     # ========================================================
 
     lines.append("# DATA LIMITATIONS")
+    if any((event.get("metadata") or {}).get("decision_id") for event in llm_actions):
+        lines.append(
+            "- V2 records exact action-linked snapshots and the full prompt/wire state "
+            "in a per-run observation audit; the compact trajectory shows only a subset. "
+            "Do not infer card effects or other fields that are absent from this evidence."
+        )
     lines.append(
-        "- The baseline ACTION events store HP, gold, boss, keys, legal "
+        "- Historical baseline ACTION events store HP, gold, boss, keys, legal "
         "actions and the selected action, but not a full deck/relic/potion "
         "snapshot at every decision."
     )
@@ -691,9 +727,10 @@ def build_compact_trajectory(
         "explicitly present elsewhere in this trajectory."
     )
     lines.append(
-        "- CARD_REWARD decisions with room_phase=COMBAT are temporary/generated "
-        "card choices (for example potion-generated cards) and must not be "
-        "treated as permanent deck additions."
+        "- For V2, the explicit permanent_card_reward marker distinguishes "
+        "permanent rewards from generated cards even when the room phase is stale. "
+        "Historical CARD_REWARD decisions with room_phase=COMBAT are treated as "
+        "temporary/generated choices."
     )
 
     return "\n".join(lines)

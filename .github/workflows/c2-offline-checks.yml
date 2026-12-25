@@ -45,6 +45,10 @@ jobs:
       - name: v1.7.3 optional Structured Outputs tests (no API calls)
         run: |
           python spirecomm/test_c2_v173_preflight.py
+      - name: C2 v2 full-observation and decision-neutral checks
+        run: |
+          python -m py_compile spirecomm/decision_neutral_policy.py spirecomm/test_connection_c2_v2.py reflection/prepare_reflection.py
+          python spirecomm/test_c2_v2_preflight.py
       - name: Supervisor feedback snapshot tests (no local data or LLM calls)
         run: |
           python reflection/test_export_c2_supervisor_feedback.py

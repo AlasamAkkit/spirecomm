@@ -293,7 +293,8 @@ class ResearchAttribution(unittest.TestCase):
 
     def test_launcher_and_historical_entrypoints(self):
         import test_connection
-        self.assertIs(test_connection.main, v172.main)
+        from test_connection_c2_v2 import main as v2_main
+        self.assertIs(test_connection.main, v2_main)
         self.assertIs(v172.base.STSAgent, v172.ContinualC2V172Agent)
         self.assertEqual(v172.v171.v17.v161.VARIANT, v172.VARIANT)
 
