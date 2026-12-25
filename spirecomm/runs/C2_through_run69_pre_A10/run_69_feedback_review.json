@@ -1,0 +1,896 @@
+{
+  "review_version": "trajectory-feedback-v2",
+  "active_review_version": "active-review-v1",
+  "diagnostic_flags": [
+    {
+      "id": "gold-unspent",
+      "title": "Unspent resources",
+      "status": "CHECK",
+      "act": 1,
+      "floor": 16,
+      "evidence": "Finished with 294 gold and no logged shop purchase.",
+      "assumption": "A useful shop route or purchase might have been available; map topology is not established here."
+    },
+    {
+      "id": "hp-1-16",
+      "title": "Large observed HP loss",
+      "status": "CHECK",
+      "act": 1,
+      "floor": 16,
+      "evidence": "Observed intra-encounter HP range spans 61 HP.",
+      "assumption": "Check whether the loss could be prevented; the trace alone does not prove a tactical mistake."
+    },
+    {
+      "id": "hp-1-6",
+      "title": "Large observed HP loss",
+      "status": "CHECK",
+      "act": 1,
+      "floor": 6,
+      "evidence": "Observed intra-encounter HP range spans 40 HP.",
+      "assumption": "Check whether the loss could be prevented; the trace alone does not prove a tactical mistake."
+    },
+    {
+      "id": "hp-1-1",
+      "title": "Large observed HP loss",
+      "status": "CHECK",
+      "act": 1,
+      "floor": 1,
+      "evidence": "Observed intra-encounter HP range spans 24 HP.",
+      "assumption": "Check whether the loss could be prevented; the trace alone does not prove a tactical mistake."
+    },
+    {
+      "id": "verifier-interventions",
+      "title": "Combat-plan verifier interventions",
+      "status": "CHECK",
+      "act": null,
+      "floor": null,
+      "evidence": "Verifier replaced 29 combat plans during this run.",
+      "assumption": "Replacements require case-by-case review and are not themselves errors."
+    }
+  ],
+  "agent_questions": [
+    {
+      "id": "a0138",
+      "act": 1,
+      "floor": 9,
+      "decision_type": "SAPPHIRE_KEY_DECISION",
+      "selected_action": "Take linked relic Art of War and give up the Sapphire Key",
+      "alternatives": [
+        "Take linked relic Art of War and give up the Sapphire Key",
+        "Take the Sapphire Key and give up Art of War"
+      ],
+      "question": "Was taking Art of War instead of the Sapphire Key a sound trade for this run's objectives?",
+      "uncertainty": "The choice has a major strategic consequence, but the available evidence does not show whether the run intended to pursue the Heart, whether other keys were obtainable, or how valuable Art of War was relative to the key.",
+      "assumption_to_verify": "Verify that the run was intentionally abandoning the Heart route and that Art of War materially improved the deck or path enough to justify giving up the key.",
+      "source": "post_run_model_question_unverified"
+    },
+    {
+      "id": "a0233",
+      "act": 1,
+      "floor": 14,
+      "decision_type": "CARD_REWARD_DECISION",
+      "selected_action": "Take Shockwave",
+      "alternatives": [
+        "Take Thunderclap",
+        "Take Flex",
+        "Take Shockwave",
+        "Skip this card reward"
+      ],
+      "question": "Was taking Shockwave over Thunderclap, Flex, or skipping the reward the best way to support this deck and the upcoming Guardian fight?",
+      "uncertainty": "The deck snapshot is incomplete, and the alternatives have different roles: Shockwave offers broad weakening, Thunderclap is cheaper damage and Vulnerable, and Flex supports burst. The trajectory does not establish which role the deck most needed.",
+      "assumption_to_verify": "Check whether the deck had enough reliable damage and whether applying Weak and Vulnerable to the single-target Guardian was more valuable than cheaper damage or burst.",
+      "source": "post_run_model_question_unverified"
+    },
+    {
+      "id": "a0284",
+      "act": 1,
+      "floor": 16,
+      "decision_type": "COMBAT_DECISION",
+      "selected_action": "Play Shrug It Off",
+      "alternatives": [
+        "Play Pommel Strike on The Guardian (60 HP)",
+        "Play Shrug It Off",
+        "Play Strike on The Guardian (60 HP)",
+        "Play Strike on The Guardian (60 HP)",
+        "Play Defend",
+        "End turn"
+      ],
+      "question": "At 8 HP against the Guardian's attack, was playing Shrug It Off rather than Pommel Strike, Strike, or Defend the sound survival choice?",
+      "uncertainty": "The hand, HP, Guardian attack intent, and available alternatives are known, but the exact incoming damage and card effects are not available, so it is unclear whether Shrug's block and draw were sufficient or whether faster damage or a different block line was safer.",
+      "assumption_to_verify": "Verify the Guardian's incoming attack value and the resulting block from each option, including whether any damage line could have ended the fight before another dangerous attack.",
+      "source": "post_run_model_question_unverified"
+    }
+  ],
+  "question_generation_error": null,
+  "question_reviews": [
+    {
+      "question_id": "a0138",
+      "decision": "CONFIRM",
+      "human_teaching_verbatim": ""
+    },
+    {
+      "question_id": "a0233",
+      "decision": "CONFIRM",
+      "human_teaching_verbatim": ""
+    },
+    {
+      "question_id": "a0284",
+      "decision": "CONFIRM",
+      "human_teaching_verbatim": ""
+    }
+  ],
+  "status": "FINALIZED",
+  "source_run": 69,
+  "source_run_id": "20261208T154605_233491Z",
+  "created_at": "2026-12-08T16:25:55.832565+00:00",
+  "trajectory_file": "C:\\Users\\Yusia\\OneDrive\\Desktop\\Codebases\\sts-llm-fyp\\reflection\\condition_c2_outputs\\run_69_trajectory_v2.txt",
+  "initial_reflection_file": "C:\\Users\\Yusia\\OneDrive\\Desktop\\Codebases\\sts-llm-fyp\\reflection\\condition_c2_outputs\\run_69_initial_reflection.json",
+  "run_summary": {
+    "result": "LOSS",
+    "act": 1,
+    "floor": 16,
+    "score": 162,
+    "end_reason": "DEATH",
+    "current_hp": 0,
+    "max_hp": 80,
+    "gold": 294,
+    "boss": "The Guardian",
+    "final_keys": {
+      "ruby": false,
+      "emerald": false,
+      "sapphire": false
+    },
+    "final_enemies": [
+      "The Guardian"
+    ],
+    "final_deck_size": 21,
+    "final_relics": [
+      "Burning Blood",
+      "Toy Ornithopter",
+      "Art of War",
+      "Paper Phrog"
+    ]
+  },
+  "key_events": [
+    {
+      "kind": "FINAL_OUTCOME",
+      "title": "Final encounter / run outcome",
+      "act": 1,
+      "floor": 16,
+      "detail": "LOSS at Act 1 Floor 16 against The Guardian."
+    },
+    {
+      "kind": "DECK_GROWTH",
+      "title": "Several card rewards taken without a skip",
+      "act": 1,
+      "floor": 5,
+      "detail": "At least 5 permanent card rewards had been taken with no recorded skips at this point."
+    },
+    {
+      "kind": "LOW_HP_ELITE",
+      "title": "Elite encountered at reduced HP",
+      "act": 1,
+      "floor": 6,
+      "detail": "Observed during this elite encounter: 30/80 HP; this may be AFTER combat entry."
+    },
+    {
+      "kind": "LOW_HP_CAMPFIRE",
+      "title": "Low-HP campfire decision",
+      "act": 1,
+      "floor": 7,
+      "detail": "HP was 12/80; selected: rest: Heal HP.."
+    }
+  ],
+  "strategic_timeline": [
+    {
+      "act": 1,
+      "floor": 0,
+      "hp": 72,
+      "max_hp": 80,
+      "gold": 99,
+      "decision_type": "NEOW_BLESSING",
+      "category": "GENERAL",
+      "selected_action": "[ Remove a Card from your deck ]",
+      "alternatives": [
+        "[ Remove a Card from your deck ]",
+        "[ Obtain 3 random Potions ]",
+        "[ Obtain a Curse Gain 250 Gold ]",
+        "[ Lose your starting Relic Obtain a random boss Relic ]"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 0,
+      "hp": 72,
+      "max_hp": 80,
+      "gold": 99,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=2",
+      "alternatives": [
+        "x=0",
+        "x=2",
+        "x=5",
+        "x=6"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 1,
+      "hp": 54,
+      "max_hp": 80,
+      "gold": 115,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Pommel Strike",
+      "alternatives": [
+        "Take Pommel Strike",
+        "Take Sword Boomerang",
+        "Take Havoc",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 1,
+      "hp": 54,
+      "max_hp": 80,
+      "gold": 115,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=3",
+      "alternatives": [
+        "x=3"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 2,
+      "hp": 48,
+      "max_hp": 80,
+      "gold": 132,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Shrug It Off",
+      "alternatives": [
+        "Take Perfected Strike",
+        "Take Seeing Red",
+        "Take Shrug It Off",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 2,
+      "hp": 48,
+      "max_hp": 80,
+      "gold": 132,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=2",
+      "alternatives": [
+        "x=2",
+        "x=4"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 3,
+      "hp": 53,
+      "max_hp": 80,
+      "gold": 144,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Cleave",
+      "alternatives": [
+        "Take Cleave",
+        "Take Reckless Charge",
+        "Take Pommel Strike",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 3,
+      "hp": 53,
+      "max_hp": 80,
+      "gold": 144,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=1",
+      "alternatives": [
+        "x=1",
+        "x=2"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 4,
+      "hp": 48,
+      "max_hp": 80,
+      "gold": 161,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Sword Boomerang",
+      "alternatives": [
+        "Take Sword Boomerang",
+        "Take Seeing Red",
+        "Take Havoc",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 4,
+      "hp": 48,
+      "max_hp": 80,
+      "gold": 161,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=0",
+      "alternatives": [
+        "x=0",
+        "x=1"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 5,
+      "hp": 46,
+      "max_hp": 80,
+      "gold": 172,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Metallicize",
+      "alternatives": [
+        "Take Metallicize",
+        "Take Perfected Strike",
+        "Take Rage",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 5,
+      "hp": 46,
+      "max_hp": 80,
+      "gold": 172,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=1",
+      "alternatives": [
+        "x=1"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 6,
+      "hp": 12,
+      "max_hp": 80,
+      "gold": 207,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Shrug It Off",
+      "alternatives": [
+        "Take Combust",
+        "Take Shrug It Off",
+        "Take Havoc",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 6,
+      "hp": 12,
+      "max_hp": 80,
+      "gold": 207,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=0",
+      "alternatives": [
+        "x=0"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 7,
+      "hp": 12,
+      "max_hp": 80,
+      "gold": 207,
+      "decision_type": "REST_DECISION",
+      "category": "REST",
+      "selected_action": "rest: Heal HP.",
+      "alternatives": [
+        "rest",
+        "smith",
+        "recall"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 7,
+      "hp": 36,
+      "max_hp": 80,
+      "gold": 207,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=0",
+      "alternatives": [
+        "x=0"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 8,
+      "hp": 37,
+      "max_hp": 80,
+      "gold": 224,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Offering",
+      "alternatives": [
+        "Take Offering",
+        "Take Pummel",
+        "Take Ghostly Armor",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 8,
+      "hp": 37,
+      "max_hp": 80,
+      "gold": 224,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=0",
+      "alternatives": [
+        "x=0"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 9,
+      "hp": 37,
+      "max_hp": 80,
+      "gold": 224,
+      "decision_type": "SAPPHIRE_KEY_DECISION",
+      "category": "GENERAL",
+      "selected_action": "Take linked relic Art of War and give up the Sapphire Key",
+      "alternatives": [
+        "Take linked relic Art of War and give up the Sapphire Key",
+        "Take the Sapphire Key and give up Art of War"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 9,
+      "hp": 37,
+      "max_hp": 80,
+      "gold": 224,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=0",
+      "alternatives": [
+        "x=0",
+        "x=1"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 10,
+      "hp": 35,
+      "max_hp": 80,
+      "gold": 205,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Hemokinesis",
+      "alternatives": [
+        "Take Anger",
+        "Take Hemokinesis",
+        "Take Searing Blow",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 10,
+      "hp": 35,
+      "max_hp": 80,
+      "gold": 205,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=1",
+      "alternatives": [
+        "x=1"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 11,
+      "hp": 35,
+      "max_hp": 80,
+      "gold": 205,
+      "decision_type": "REST_DECISION",
+      "category": "REST",
+      "selected_action": "rest: Heal HP.",
+      "alternatives": [
+        "rest",
+        "smith",
+        "recall"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 11,
+      "hp": 59,
+      "max_hp": 80,
+      "gold": 205,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=1",
+      "alternatives": [
+        "x=1"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 12,
+      "hp": 50,
+      "max_hp": 80,
+      "gold": 217,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Shrug It Off",
+      "alternatives": [
+        "Take Twin Strike",
+        "Take Body Slam",
+        "Take Shrug It Off",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 12,
+      "hp": 50,
+      "max_hp": 80,
+      "gold": 217,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=1",
+      "alternatives": [
+        "x=1",
+        "x=2"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 13,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 232,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Inflame",
+      "alternatives": [
+        "Take Inflame",
+        "Take Warcry",
+        "Take Armaments",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 13,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 232,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "Move to x=0",
+      "alternatives": [
+        "x=0",
+        "x=2"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 14,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 232,
+      "decision_type": "EVENT_DECISION",
+      "category": "EVENT",
+      "selected_action": "[Search] Find Loot. 25%: monster returns.",
+      "alternatives": [
+        "[Search] Find Loot. 25%: monster returns.",
+        "[Leave]"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 14,
+      "hp": 45,
+      "max_hp": 80,
+      "gold": 232,
+      "decision_type": "EVENT_DECISION",
+      "category": "EVENT",
+      "selected_action": "[Fight]",
+      "alternatives": [
+        "[Fight]"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 14,
+      "hp": 37,
+      "max_hp": 80,
+      "gold": 294,
+      "decision_type": "CARD_REWARD_DECISION",
+      "category": "CARD_REWARD",
+      "selected_action": "Take Shockwave",
+      "alternatives": [
+        "Take Thunderclap",
+        "Take Flex",
+        "Take Shockwave",
+        "Skip this card reward"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 14,
+      "hp": 37,
+      "max_hp": 80,
+      "gold": 294,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "x=1",
+      "alternatives": [
+        "x=1"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 15,
+      "hp": 37,
+      "max_hp": 80,
+      "gold": 294,
+      "decision_type": "REST_DECISION",
+      "category": "REST",
+      "selected_action": "rest: Heal HP.",
+      "alternatives": [
+        "rest",
+        "smith",
+        "recall"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    },
+    {
+      "act": 1,
+      "floor": 15,
+      "hp": 61,
+      "max_hp": 80,
+      "gold": 294,
+      "decision_type": "MAP_DECISION",
+      "category": "MAP",
+      "selected_action": "boss",
+      "alternatives": [
+        "boss"
+      ],
+      "keys": {
+        "ruby": false,
+        "emerald": false,
+        "sapphire": false
+      }
+    }
+  ],
+  "initial_reflection": {
+    "summary": "The run accumulated substantial HP loss in ordinary Act 1 fights and reached The Guardian with only 61/80 HP despite several rests. The permanent deck became relatively large and remained unupgraded, while the final combat repeatedly had to choose between damage and survival at very low HP. The main improvements are tighter card-reward discipline, using campfires for upgrades when healing is not essential, and responding more deliberately to attack intents.",
+    "lessons": [
+      {
+        "category": "CARD_REWARD",
+        "title": "Skip redundant or low-impact Act 1 cards",
+        "situation": "When a card reward does not solve an immediate survival or damage problem, especially after already taking several cards of the same role.",
+        "lesson": "Use Skip more often rather than accepting every plausible card. Preserve draw quality and consistency, and avoid adding another defensive or mediocre attack card once that role is already represented.",
+        "evidence_points": [
+          "The final 21-card deck contains three Shrug It Off cards and two Sword Boomerang cards.",
+          "The run accepted every listed permanent card reward, including Sword Boomerang twice and Shrug It Off three times."
+        ],
+        "reasoning": "The repeated additions increased deck size without producing a clearly upgraded or specialized core. A smaller deck would make key cards such as Offering, Inflame, Shockwave, and the existing attacks appear more reliably.",
+        "confidence": "medium"
+      },
+      {
+        "category": "REST",
+        "title": "Smith at safe pre-boss HP instead of repeatedly healing",
+        "situation": "At a campfire before a boss, when current HP is not critically low and the alternatives include Smith and Rest.",
+        "lesson": "Prefer Smith when the current HP can plausibly survive the next fight; reserve Rest for situations where healing is necessary to avoid dying. Permanent upgrades are especially important when the deck has accumulated no upgraded cards.",
+        "evidence_points": [
+          "At Floor 11 the agent chose Rest at 35/80 HP, and at Floor 15 it again chose Rest at 37/80 HP before The Guardian.",
+          "The final 21-card build lists no permanently upgraded cards, while the run still reached The Guardian and ended with the boss at 58/250 HP."
+        ],
+        "reasoning": "The rests raised HP temporarily—the final combat began at 61/80—but did not improve the deck's damage or block output. With the boss immediately ahead, an upgrade could have provided lasting value across the entire fight, although the log cannot establish whether it would have changed the outcome.",
+        "confidence": "medium"
+      },
+      {
+        "category": "COMBAT",
+        "title": "Match defense to the enemy intent when at critical HP",
+        "situation": "When below roughly a quarter health and the enemy is attacking, prioritize legal block cards before committing to damage; when the enemy is defending, avoid spending the turn on unnecessary block.",
+        "lesson": "Make the attack/block decision from the current intent rather than treating every turn alike. In particular, do not choose an attack over an available block at low HP against an attack intent unless the attack prevents more damage through a clear lethal or disabling line.",
+        "evidence_points": [
+          "At Turn 8, with 23/80 HP and The Guardian's intent set to ATTACK, Shrug It Off was legal but Pommel Strike was chosen instead.",
+          "At Turn 11, with 8/80 HP and The Guardian's intent set to DEFEND, the agent attacked and then ended the turn despite Defend and Shrug It Off being legal.",
+          "At Turn 12, still at 8/80 HP with an ATTACK intent, the agent eventually used Shrug It Off and Defend before playing Pommel Strike."
+        ],
+        "reasoning": "The sequence shows inconsistent intent-based prioritization: attacks were selected during an attack turn at dangerously low HP, while block cards were retained or considered during a defend turn. The exact incoming damage is unavailable, so this is a tactical improvement rather than proof of a single decisive misplay.",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "review_decision": "HUMAN_TEACHING",
+  "human_feedback": "When fighting enemies with reactive abilities, distinguish effects triggered by playing a card from effects triggered by individual hits or damage instances. Account for whether retaliation damage can be absorbed by Block alongside the enemy's intended attack. Do not unnecessarily avoid efficient multi-hit attacks based on incorrect assumptions about retaliation mechanics.",
+  "finalized_at": "2026-12-23T04:04:25.713905+00:00"
+}
