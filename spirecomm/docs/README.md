@@ -4,9 +4,11 @@ This directory is the canonical documentation hub for the Slay the Spire LLM sel
 
 The documentation is split into **frozen controlled-phase records**, **active continual-phase records**, and **engineering/reference documents** so later controller changes do not overwrite the interpretation of earlier experiments.
 
-## Current navigation (through Run 63)
+## Current navigation (through Run 80)
 
-- [v1.7.3 opt-in guide](OPTIONAL_STRUCTURED_OUTPUT_V173.md) — used in recent A10 runs; default launcher remains v1.7.2.
+- [Runs 70–80 results and decision audit](RUNS_70_80_A10_EVALUATION.md) — first 11 transferred-memory games.
+- [Decision-neutral v2](RUN70_DECISION_NEUTRAL_V2.md) — default launcher, observation limits and migration.
+- [Historical v1.7.3 opt-in guide](OPTIONAL_STRUCTURED_OUTPUT_V173.md).
 - [All C2 trajectories](../../trajectories/C2/) — completed-game reports.
 - [Archive index](../runs/README.md) — frozen datasets and historical pointers.
 - [Run-57 v1.7.2 guide](RUN57_INTERRUPTED_V172.md) — previous reliability intervention.
@@ -17,7 +19,7 @@ The older status summaries below describe their named historical version boundar
 
 - [System architecture and issue retrospective](SYSTEM_ARCHITECTURE_AND_RETROSPECTIVE.md) — complete end-to-end explanation and engineering fixes.
 - [Offline learning audit (read-only)](CONTINUAL_LEARNING_AUDIT.md) — test cumulative-memory coverage, repetition and attention without changing v1.6.1.
-- [Run-49 active controller guide](RUN49_CONTROLLER_V161.md) — current v1.6.1 setup, checkpoint and tests.
+- [Run-49 historical controller guide](RUN49_CONTROLLER_V161.md) — v1.6.1 setup, checkpoint and tests.
 - [Run-48 v1.6.0 historical guide](RUN48_CONTROLLER_V16.md) — first live v1.6.0 intervention, no longer the active launcher.
 - [A10 Run-39 historical guide](A10_ACTIVE_REVIEW_RUN39.md) — earlier A10 activation, not the current launcher.
 - [Stable feedback instructions](C2_STABLE_FEEDBACK_WORKFLOW.md) — historical Run-37 activation and earlier teaching loop.
@@ -25,7 +27,7 @@ The older status summaries below describe their named historical version boundar
 
 ### Current project status
 
-- [`CONTINUAL_C2_STATUS.md`](CONTINUAL_C2_STATUS.md) — live longitudinal status through the latest reviewer-confirmed run (Run 48) and pending local checkpoint.
+- [`CONTINUAL_C2_STATUS.md`](CONTINUAL_C2_STATUS.md) — phase boundaries, gameplay and review status.
 - [`CONTROLLER_HISTORY.md`](CONTROLLER_HISTORY.md) — exact mapping from run ranges to controller versions and intervention boundaries.
 - [`PROJECT_LOG.md`](PROJECT_LOG.md) — chronological milestones, with Run-48/49 versioned addenda.
 
@@ -91,21 +93,8 @@ This analysis is frozen. Continual-C2 runs must not be added to the controlled c
 - Runs 39–42: A10 stress-test runs using the v1.4 controller; Run 42 is
   reported finalized with the local playbook updated through Run 42.
 - Runs 43–47: A10 v1.5, with explicit Neow human-teaching supersession and conservative verifier checks. Run 47 was reported finalized.
-- Run 48 v1.6.0; Run 49 onward v1.6.1: v1.6 code and offline tests committed; target identity, action feasibility and verifier attribution added. **Run 48 live gameplay is unverified.**
-- Historical v1.4 and v1.5 gameplay controllers are preserved; optional
-  post-run diagnostic questions extend the authoritative human teaching UI.
-- v1.6 source and feedback-attribution changes are committed to `master` and GitHub offline checks passed. The current launcher imports `test_connection_c2_run48.py`.
-
-**Current operational guide:** [RUN48_CONTROLLER_V16.md](RUN48_CONTROLLER_V16.md).
-Prior v1.5: [RUN43_ACTIVE_SUPERSESSION.md](RUN43_ACTIVE_SUPERSESSION.md).
-Earlier A10 activation: [A10_ACTIVE_REVIEW_RUN39.md](A10_ACTIVE_REVIEW_RUN39.md).
-
-The older Run-37 stable activation notes and Run-36 checkpoint are historical.
-Keep all run-specific records, controller versions, and experimental boundaries
-for reproducibility. The local `reflection/condition_c2_playbook.json` and
-`spirecomm/run_events_c2.jsonl` are the current state, while the tracked
-`C2_through_run38_pre_A10` archive intentionally captures the *pre-final*
-Run-38 state; the finalized Run-47 evidence and write-once pre-v1.6 checkpoint must be validated locally.
+- Run 48 introduced v1.6.0. The [controller history](CONTROLLER_HISTORY.md) records later interventions through the end of the historical series at Run 69.
+- Runs 70–80 used [decision-neutral v2](RUN70_DECISION_NEUTRAL_V2.md). See the [A10 evaluation](RUNS_70_80_A10_EVALUATION.md) for the results, decision checks and limits on interpretation.
 
 ## Source-of-truth rules
 

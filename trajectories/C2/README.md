@@ -2,6 +2,10 @@
 
 This directory consolidates the complete generated `run_NN_trajectory_v2.txt` reports for completed C2 runs (Ironclad). It is a publication copy, not the agent's live working directory. The reports include the recorded outcome, build, strategic decisions, combat summary, final combat details and data limitations. They are not the exhaustive raw action/state logs.
 
+## Coverage through Run 80
+
+The archive contains one report per run, 01–80. Runs 64–69 complete the historical series. Runs 70–80 cover the [first 11 decision-neutral games](../../spirecomm/docs/RUNS_70_80_A10_EVALUATION.md). The filename suffix `trajectory_v2` identifies the report format and predates controller v2. Gameplay completion alone does not establish review finalization.
+
 ## Initial backfill
 
 Runs 01–35 were copied without modification from `spirecomm/runs/C2_continual_through_run35_pre_v1_3_1/condition_c2_outputs/`; Run 38 was copied from `spirecomm/runs/C2_through_run38_pre_A10/`. Their Git blob IDs are unchanged. The initial backfill did not include later runs. A subsequent game-machine upload completed the archive through Run 63. Existing frozen snapshots remain intact.

@@ -35,7 +35,9 @@ spirecomm/runs/C2_v1_2_1_15runs_final/
 | 39–42 | `c2-v1.4.0-stable+a10-difficulty-policy-v1` | Same v1.4 gameplay, fixed A10 | A10 loss trajectories; Run 42 reported finalized |
 | 43–47 | `c2-v1.5.0-run43-active-supersession-verifier-guards+a10` | Explicit Neow human supersession + conservative verifier | Five reviewed A10 losses; Run 47 reported finalized |
 | 48 | `c2-v1.6.0-run48-target-identity-plan-feasibility+a10` | Exact target slots, legality/energy checks, scoped unknown-intent guards | Live LOSS F13, score 134; 12 false ambiguous-card invalidations |
-| **49+** | `c2-v1.6.1-run49-equivalent-card-xcost-guard+a10` | Equivalent card-copy match, preserved enemy identity and zero-energy Whirlwind verifier guard | Code/CI, live Run 49 unverified |
+| 49 | `c2-v1.6.1-run49-equivalent-card-xcost-guard+a10` | Equivalent card-copy match, preserved enemy identity and zero-energy Whirlwind verifier guard | Historical release boundary |
+| 50–69 | Later v1 releases | See release notes below and the [v1.7.3 guide](OPTIONAL_STRUCTURED_OUTPUT_V173.md) | Run 69 recorded v1.7.3 |
+| 70–80 | `c2-v2.0-observation-decision-neutral+a10` | Transferred C2 memory, legal index validation and no tactical overrides | [11 completed games](RUNS_70_80_A10_EVALUATION.md) |
 
 **Interpretation:** Runs 16–36 combine model teaching and controller interventions. Run 37 began a stable subphase, but confirmed execution bugs prompted **versioned** interventions at Run 43, Run 48 and Run 49. Compare each era separately; never pool them as though one unchanged implementation generated all runs.
 

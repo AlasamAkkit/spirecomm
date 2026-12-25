@@ -10,7 +10,7 @@ The project builds on `spirecomm` and ForgottenArbiter's CommunicationMod. A Pyt
 
 ## Current status
 
-Two research stages are now separated explicitly.
+The controlled study and the two continual-teaching phases have different experimental conditions.
 
 ### 1. Controlled B2 vs C2 experiment — complete
 
@@ -50,21 +50,23 @@ Canonical controlled-phase documents:
 - [`spirecomm/docs/protocols/B2_C2_FINAL_PROTOCOL.md`](spirecomm/docs/protocols/B2_C2_FINAL_PROTOCOL.md)
 - [`spirecomm/docs/FINAL_B2_C2_ANALYSIS.md`](spirecomm/docs/FINAL_B2_C2_ANALYSIS.md)
 
-### 2. Historical continual C2 teaching — published through Run 63
+### 2. Historical continual C2 teaching — through Run 69
 
 - Run 37 achieved the first A0 victory; Run 38 was at A1.
 - Fixed Ascension 10 stress testing began at Run 39.
 - Runs 58–63 used the optional v1.7.3 structured-card-reward controller. The v1.7.2 and v1.7.3 launchers remain available for historical reproduction.
-- All 63 generated reports are available in [trajectories/C2](trajectories/C2/). Run 63 ended at Act 2 Floor 33, score 464, against The Champ.
+- [Runs 01–69](trajectories/C2/) precede the v2 cutover. Run 69 ended on Floor 16 against The Guardian, score 162.
 - Local review and playbook finalization must be verified on the game machine; a trajectory is not proof that the corresponding feedback has been ingested.
 
 The continual phase is exploratory and is separate from the frozen matched-seed comparison.
 
-### 3. C2 v2 — proposed Run 70+ transfer phase
+### 3. C2 v2 — transferred memory, Runs 70–80
 
-After the local Run 69 review is finalized, the new decision-neutral controller can be activated using the verified local cutover procedure. V2 passes the complete available player-observable CommunicationMod snapshot to the model, supplies all currently executable choices, and executes the LLM's selected legal action unchanged. It retains the accumulated C2 memory as **transferred knowledge** and starts a separately labeled research phase at fixed A10.
+The decision-neutral controller is active at fixed Ironclad A10. It passes the available player-observable state and legal actions to the LLM, checks the response format and action index, and executes the selected action. The agent retained the cumulative C2 playbook across the Run 69 boundary.
 
-The repository does not contain a live Run 69 ledger or a Java CommunicationMod modification; local cutover and live observation completeness must be verified on the game machine. See [the v2 migration and limitations guide](spirecomm/docs/RUN70_DECISION_NEUTRAL_V2.md). Do not pool v2 performance with the v1 controller series as though the controller were constant.
+Across 11 completed games, five reached Act 2 and none reached Act 3. Mean floor was **20.27** and mean score was **234**. [Run 78](trajectories/C2/run_78_trajectory_v2.txt) reached the highest floor (33) and score (416). [Run 80](trajectories/C2/run_80_trajectory_v2.txt) ended against The Guardian on Floor 16, score 183.
+
+See the [run ledger and decision audit](spirecomm/docs/RUNS_70_80_A10_EVALUATION.md) and [v2 operating guide](spirecomm/docs/RUN70_DECISION_NEUTRAL_V2.md). Keep these descriptive results separate from earlier controller versions and the frozen matched-seed study.
 
 ## Architecture
 
@@ -123,7 +125,7 @@ In the deployed feedback extension, an optional post-run question reviewer sugge
 
 ## Repository map
 
-- [trajectories/C2/](trajectories/C2/) — all 63 completed C2 trajectory reports.
+- [trajectories/C2/](trajectories/C2/) — all 80 completed C2 trajectory reports.
 - [spirecomm/docs/](spirecomm/docs/README.md) — research documentation, protocols and version history.
 - [spirecomm/runs/](spirecomm/runs/README.md) — canonical frozen controlled datasets and checkpoint index.
 - [reflection/](reflection/README.md) — external-memory and feedback implementation.

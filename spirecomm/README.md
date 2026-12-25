@@ -16,15 +16,13 @@ The original `spirecomm` package provides Python-side communication with Forgott
 - sticky within-turn combat planning;
 - frozen datasets and longitudinal checkpoints.
 
-## Current operation (through Run 63)
+## Current operation through Run 80
 
-Recent A10 Runs 58–63 used the [v1.7.3 opt-in launcher](docs/OPTIONAL_STRUCTURED_OUTPUT_V173.md). The default `test_connection.py` remains v1.7.2. Do not change the local CommunicationMod command because of repository cleanup. Complete the current review before the next run. See [all C2 trajectories](../trajectories/C2/).
+The default launcher is [test_connection.py](test_connection.py). Runs 70–80 used decision-neutral v2 with transferred C2 memory at fixed A10. The deck planning and sticky combat plans described above belong to historical controllers. See the [operating guide](docs/RUN70_DECISION_NEUTRAL_V2.md), [results and audit](docs/RUNS_70_80_A10_EVALUATION.md) and [trajectory archive](../trajectories/C2/). Verify feedback finalization locally before continuing.
 
-The controller chain, policy modules, tests, seed/progress files and live reflection paths have not changed. The setup descriptions below are historical, not instructions to reactivate older versions.
+## Historical launcher notes
 
-## Active entry point and stable workflow
-
-**Active Run 57 new attempt+ v1.7.2:** The existing CommunicationMod
+**Run 57 restart (v1.7.2)** The existing CommunicationMod
 entry point `test_connection.py` now imports `test_connection_c2_v172.py`.
 After the original Run-57 attempt paused on malformed card-reward JSON and was
 backed up and closed, v1.7.2 adds strict card-reward validation, bounded

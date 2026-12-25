@@ -425,3 +425,7 @@ See [current status](CONTINUAL_C2_STATUS.md), [A10 run ledger](RUNS_39_48_A10_EV
   separately annotated new attempt in the still-uncompleted Run 57 slot.
   Run identity is never silently transferred to an already-running game.
 - See RUN57_INTERRUPTED_V172.md. Keep local checkpoints/logs out of Git.
+
+## 2026-12-25 — C2 decision-neutral series through Run 80
+
+Run 69 closed the historical v1 series. Runs 70–80 used transferred C2 memory at A10 with decision-neutral v2, merged into `master` in [PR #10](https://github.com/AlasamAkkit/spirecomm/pull/10). The [evaluation](RUNS_70_80_A10_EVALUATION.md) records outcomes and action checks. The [trajectory archive](../../trajectories/C2/) now includes Runs 64–80. No frozen dataset or live learning state changed in this publication.
