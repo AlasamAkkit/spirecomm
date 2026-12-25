@@ -1,0 +1,875 @@
+# RUN OUTCOME
+Result: LOSS
+Act reached: 1
+Floor reached: 16
+Score: 156
+Death reason: DEATH
+Boss: Slime Boss
+Final keys: ruby=False, emerald=False, sapphire=False
+Final enemies: Spike Slime (M) (24/30 HP), Spike Slime (L) (0/68 HP), Spike Slime (M) (26/30 HP), Acid Slime (M) (0/28 HP), Slime Boss (0/150 HP), Acid Slime (L) (0/68 HP), Acid Slime (M) (0/28 HP)
+
+# FINAL BUILD
+Deck (19 cards): Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul, Disarm, Clothesline
+Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial, Anchor
+Potions: None
+
+# STRATEGIC DECISIONS
+Only non-combat strategic decisions are shown here. CARD_REWARD states that occurred during combat are treated as temporary/generated-card choices, not permanent deck rewards.
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Talk]
+  Alternatives: [Talk]
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash
+  Relics: Burning Blood
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [ Enemies in your next three combats have 1 HP ]
+  Alternatives: [ Transform a Card ] | [ Enemies in your next three combats have 1 HP ] | [ Lose all Gold Remove 2 Cards ] | [ Lose your starting Relic Obtain a random boss Relic ]
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash
+  Relics: Burning Blood
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | NEOW_BLESSING
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Leave]
+  Alternatives: [Leave]
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash
+  Relics: Burning Blood, Neow's Lament
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 0 | HP 72/80 | Gold 99 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=0
+  Alternatives: Move to x=0 | Move to x=4 | Move to x=5 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash
+  Relics: Burning Blood, Neow's Lament
+  Potions: Potion Slot, Potion Slot, Potion Slot
+  Exact map screen: {"first_node_chosen": false, "current_node": {"x": 0, "y": -1}, "boss_available": false, "next_nodes": [{"symbol": "M", "x": 0, "y": 0}, {"symbol": "M", "x": 4, "y": 0}, {"symbol": "M", "x": 5, "y": 0}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 1 | HP 78/80 | Gold 99 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Open card reward
+  Alternatives: Collect 12 gold (gold) | Take potion Gambler's Brew | Open card reward | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash
+  Relics: Burning Blood, Neow's Lament
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 1 | HP 78/80 | Gold 99 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Uppercut
+  Alternatives: Take Uppercut | Take Armaments | Take Inflame | Skip this card reward
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash
+  Relics: Burning Blood, Neow's Lament
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 1 | HP 78/80 | Gold 99 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take potion Gambler's Brew
+  Alternatives: Collect 12 gold (gold) | Take potion Gambler's Brew | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut
+  Relics: Burning Blood, Neow's Lament
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 1 | HP 78/80 | Gold 99 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Collect 12 gold (gold)
+  Alternatives: Collect 12 gold (gold) | Discard Gambler's Brew from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 1 | HP 78/80 | Gold 111 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Proceed
+  Alternatives: Discard Gambler's Brew from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 1 | HP 78/80 | Gold 111 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: Move to x=1 | Discard Gambler's Brew from potion slot 0 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "M", "x": 0, "y": 0}, "boss_available": false, "next_nodes": [{"symbol": "M", "x": 1, "y": 1}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 2 | HP 80/80 | Gold 111 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Open card reward
+  Alternatives: Collect 12 gold (gold) | Take potion Energy Potion | Open card reward | Discard Gambler's Brew from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 2 | HP 80/80 | Gold 111 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Battle Trance
+  Alternatives: Take Battle Trance | Take Ghostly Armor | Take Blood for Blood | Discard Gambler's Brew from potion slot 0 | Skip this card reward
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 2 | HP 80/80 | Gold 111 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take potion Energy Potion
+  Alternatives: Collect 12 gold (gold) | Take potion Energy Potion | Discard Gambler's Brew from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 2 | HP 80/80 | Gold 111 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Collect 12 gold (gold)
+  Alternatives: Collect 12 gold (gold) | Discard Gambler's Brew from potion slot 0 | Discard Energy Potion from potion slot 1 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Energy Potion, Potion Slot
+
+Act 1 Floor 2 | HP 80/80 | Gold 123 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Proceed
+  Alternatives: Discard Gambler's Brew from potion slot 0 | Discard Energy Potion from potion slot 1 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Energy Potion, Potion Slot
+
+Act 1 Floor 2 | HP 80/80 | Gold 123 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=0
+  Alternatives: Move to x=0 | Move to x=1 | Move to x=2 | Discard Gambler's Brew from potion slot 0 | Discard Energy Potion from potion slot 1 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Energy Potion, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "M", "x": 1, "y": 1}, "boss_available": false, "next_nodes": [{"symbol": "M", "x": 0, "y": 2}, {"symbol": "$", "x": 1, "y": 2}, {"symbol": "?", "x": 2, "y": 2}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 3 | HP 80/80 | Gold 123 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Open card reward
+  Alternatives: Collect 19 gold (gold) | Open card reward | Discard Gambler's Brew from potion slot 0 | Discard Energy Potion from potion slot 1 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Energy Potion, Potion Slot
+
+Act 1 Floor 3 | HP 80/80 | Gold 123 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Armaments
+  Alternatives: Take Armaments | Take Headbutt | Take Heavy Blade | Discard Gambler's Brew from potion slot 0 | Discard Energy Potion from potion slot 1 | Skip this card reward
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Energy Potion, Potion Slot
+
+Act 1 Floor 3 | HP 80/80 | Gold 123 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Collect 19 gold (gold)
+  Alternatives: Collect 19 gold (gold) | Discard Gambler's Brew from potion slot 0 | Discard Energy Potion from potion slot 1 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Energy Potion, Potion Slot
+
+Act 1 Floor 3 | HP 80/80 | Gold 142 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Proceed
+  Alternatives: Discard Gambler's Brew from potion slot 0 | Discard Energy Potion from potion slot 1 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Energy Potion, Potion Slot
+
+Act 1 Floor 3 | HP 80/80 | Gold 142 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=0
+  Alternatives: Move to x=0 | Move to x=1 | Discard Gambler's Brew from potion slot 0 | Discard Energy Potion from potion slot 1 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Energy Potion, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "M", "x": 0, "y": 2}, "boss_available": false, "next_nodes": [{"symbol": "M", "x": 0, "y": 3}, {"symbol": "?", "x": 1, "y": 3}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 4 | HP 50/80 | Gold 142 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Open card reward
+  Alternatives: Collect 20 gold (gold) | Open card reward | Discard Gambler's Brew from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 4 | HP 50/80 | Gold 142 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Cleave
+  Alternatives: Take Anger | Take Cleave | Take Searing Blow | Discard Gambler's Brew from potion slot 0 | Skip this card reward
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 4 | HP 50/80 | Gold 142 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Collect 20 gold (gold)
+  Alternatives: Collect 20 gold (gold) | Discard Gambler's Brew from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 4 | HP 50/80 | Gold 162 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Proceed
+  Alternatives: Discard Gambler's Brew from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 4 | HP 50/80 | Gold 162 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: Move to x=1 | Discard Gambler's Brew from potion slot 0 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "M", "x": 0, "y": 3}, "boss_available": false, "next_nodes": [{"symbol": "M", "x": 1, "y": 4}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 5 | HP 28/80 | Gold 162 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Open card reward
+  Alternatives: Collect 13 gold (gold) | Open card reward | Discard Gambler's Brew from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 5 | HP 28/80 | Gold 162 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Second Wind
+  Alternatives: Take Entrench | Take Second Wind | Take Heavy Blade | Discard Gambler's Brew from potion slot 0 | Skip this card reward
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 5 | HP 28/80 | Gold 162 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Collect 13 gold (gold)
+  Alternatives: Collect 13 gold (gold) | Discard Gambler's Brew from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 5 | HP 28/80 | Gold 175 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Proceed
+  Alternatives: Discard Gambler's Brew from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 5 | HP 28/80 | Gold 175 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=1
+  Alternatives: Move to x=0 | Move to x=1 | Move to x=2 | Discard Gambler's Brew from potion slot 0 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "M", "x": 1, "y": 4}, "boss_available": false, "next_nodes": [{"symbol": "E", "x": 0, "y": 5}, {"symbol": "R", "x": 1, "y": 5}, {"symbol": "?", "x": 2, "y": 5}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 6 | HP 28/80 | Gold 175 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: choose campfire option
+  Alternatives: rest: choose campfire option | smith: choose campfire option | recall: choose campfire option | Discard Gambler's Brew from potion slot 0
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 6 | HP 52/80 | Gold 175 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Proceed
+  Alternatives: Discard Gambler's Brew from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 6 | HP 52/80 | Gold 175 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=2
+  Alternatives: Move to x=2 | Discard Gambler's Brew from potion slot 0 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "R", "x": 1, "y": 5}, "boss_available": false, "next_nodes": [{"symbol": "?", "x": 2, "y": 6}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 7 | HP 52/80 | Gold 175 | EVENT_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Reach Inside] Lose 3 HP. 25%: Find a Relic.
+  Alternatives: [Reach Inside] Lose 3 HP. 25%: Find a Relic. | [Leave] | Discard Gambler's Brew from potion slot 0
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 7 | HP 49/80 | Gold 175 | EVENT_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Leave]
+  Alternatives: [Deeper] Lose 4 HP. 35%: Find a Relic. | [Leave] | Discard Gambler's Brew from potion slot 0
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 7 | HP 49/80 | Gold 175 | EVENT_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Leave]
+  Alternatives: [Leave] | Discard Gambler's Brew from potion slot 0
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+
+Act 1 Floor 7 | HP 49/80 | Gold 175 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=3
+  Alternatives: Move to x=3 | Discard Gambler's Brew from potion slot 0 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind
+  Relics: Burning Blood, Neow's Lament
+  Potions: Gambler's Brew, Potion Slot, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "?", "x": 2, "y": 6}, "boss_available": false, "next_nodes": [{"symbol": "E", "x": 3, "y": 7}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 8 | HP 21/80 | Gold 175 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take relic Paper Phrog
+  Alternatives: Collect 29 gold (gold) | Take relic Paper Phrog | Take potion Dexterity Potion | Open card reward | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind
+  Relics: Burning Blood, Neow's Lament
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 8 | HP 21/80 | Gold 175 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Open card reward
+  Alternatives: Collect 29 gold (gold) | Take potion Dexterity Potion | Open card reward | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind
+  Relics: Burning Blood, Neow's Lament, Paper Phrog
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 8 | HP 21/80 | Gold 175 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Battle Trance
+  Alternatives: Take Corruption | Take Battle Trance | Take Body Slam | Skip this card reward
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind
+  Relics: Burning Blood, Neow's Lament, Paper Phrog
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 8 | HP 21/80 | Gold 175 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take potion Dexterity Potion
+  Alternatives: Collect 29 gold (gold) | Take potion Dexterity Potion | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 8 | HP 21/80 | Gold 175 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Collect 29 gold (gold)
+  Alternatives: Collect 29 gold (gold) | Discard Dexterity Potion from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog
+  Potions: Dexterity Potion, Potion Slot, Potion Slot
+
+Act 1 Floor 8 | HP 21/80 | Gold 204 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Proceed
+  Alternatives: Discard Dexterity Potion from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog
+  Potions: Dexterity Potion, Potion Slot, Potion Slot
+
+Act 1 Floor 8 | HP 21/80 | Gold 204 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=4
+  Alternatives: Move to x=4 | Discard Dexterity Potion from potion slot 0 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog
+  Potions: Dexterity Potion, Potion Slot, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "E", "x": 3, "y": 7}, "boss_available": false, "next_nodes": [{"symbol": "T", "x": 4, "y": 8}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 9 | HP 21/80 | Gold 204 | CHEST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Open chest
+  Alternatives: Open chest | Discard Dexterity Potion from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog
+  Potions: Dexterity Potion, Potion Slot, Potion Slot
+
+Act 1 Floor 9 | HP 21/80 | Gold 204 | SAPPHIRE_KEY_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take relic Sundial
+  Alternatives: Take relic Sundial | Take Sapphire Key instead of linked relic Sundial | Discard Dexterity Potion from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog
+  Potions: Dexterity Potion, Potion Slot, Potion Slot
+
+Act 1 Floor 9 | HP 21/80 | Gold 204 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Proceed
+  Alternatives: Discard Dexterity Potion from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Dexterity Potion, Potion Slot, Potion Slot
+
+Act 1 Floor 9 | HP 21/80 | Gold 204 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=5
+  Alternatives: Move to x=4 | Move to x=5 | Discard Dexterity Potion from potion slot 0 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Dexterity Potion, Potion Slot, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "T", "x": 4, "y": 8}, "boss_available": false, "next_nodes": [{"symbol": "M", "x": 4, "y": 9}, {"symbol": "R", "x": 5, "y": 9}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 10 | HP 21/80 | Gold 204 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: choose campfire option
+  Alternatives: rest: choose campfire option | smith: choose campfire option | recall: choose campfire option | Discard Dexterity Potion from potion slot 0
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Dexterity Potion, Potion Slot, Potion Slot
+
+Act 1 Floor 10 | HP 45/80 | Gold 204 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Proceed
+  Alternatives: Discard Dexterity Potion from potion slot 0 | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Dexterity Potion, Potion Slot, Potion Slot
+
+Act 1 Floor 10 | HP 45/80 | Gold 204 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=6
+  Alternatives: Move to x=5 | Move to x=6 | Discard Dexterity Potion from potion slot 0 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Dexterity Potion, Potion Slot, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "R", "x": 5, "y": 9}, "boss_available": false, "next_nodes": [{"symbol": "E", "x": 5, "y": 10}, {"symbol": "?", "x": 6, "y": 10}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 11 | HP 45/80 | Gold 204 | EVENT_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Pray] Remove a card from your deck.
+  Alternatives: [Pray] Remove a card from your deck. | [Leave] | Discard Dexterity Potion from potion slot 0
+  Follow-up selection: Select Strike
+  Follow-up selection: Confirm selection
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Dexterity Potion, Potion Slot, Potion Slot
+
+Act 1 Floor 11 | HP 45/80 | Gold 204 | EVENT_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: [Leave]
+  Alternatives: [Leave] | Discard Dexterity Potion from potion slot 0
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Dexterity Potion, Potion Slot, Potion Slot
+
+Act 1 Floor 11 | HP 45/80 | Gold 204 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=6
+  Alternatives: Move to x=6 | Discard Dexterity Potion from potion slot 0 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Dexterity Potion, Potion Slot, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "?", "x": 6, "y": 10}, "boss_available": false, "next_nodes": [{"symbol": "M", "x": 6, "y": 11}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 12 | HP 43/80 | Gold 204 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Open card reward
+  Alternatives: Collect 19 gold (gold) | Open card reward | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 12 | HP 43/80 | Gold 204 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Sever Soul
+  Alternatives: Take Sever Soul | Take Perfected Strike | Take True Grit | Skip this card reward
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 12 | HP 43/80 | Gold 204 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Collect 19 gold (gold)
+  Alternatives: Collect 19 gold (gold) | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 12 | HP 43/80 | Gold 223 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Proceed
+  Alternatives: Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 12 | HP 43/80 | Gold 223 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=5
+  Alternatives: Move to x=5 | Move to x=6 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Potion Slot, Potion Slot, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "M", "x": 6, "y": 11}, "boss_available": false, "next_nodes": [{"symbol": "$", "x": 5, "y": 12}, {"symbol": "?", "x": 6, "y": 12}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 13 | HP 43/80 | Gold 223 | SHOP_ROOM_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Enter merchant
+  Alternatives: Enter merchant | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 13 | HP 43/80 | Gold 223 | SHOP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy relic anchor for 147 gold
+  Alternatives: Buy card removal for 75 gold | Buy card headbutt for 49 gold | Buy card clothesline for 51 gold | Buy card disarm for 34 gold | Buy card warcry for 46 gold | Buy card feel no pain for 77 gold | Buy card flash of steel for 98 gold | Buy card chrysalis for 179 gold | Buy relic anchor for 147 gold | Buy relic medical kit for 151 gold | Buy potion fairy in a bottle for 97 gold | Buy potion blessing of the forge for 50 gold | Buy potion heart of iron for 102 gold | Leave
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 13 | HP 43/80 | Gold 76 | SHOP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Buy card disarm for 34 gold
+  Alternatives: Buy card removal for 75 gold | Buy card headbutt for 49 gold | Buy card clothesline for 51 gold | Buy card disarm for 34 gold | Buy card warcry for 46 gold | Buy potion blessing of the forge for 50 gold | Leave
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial, Anchor
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 13 | HP 43/80 | Gold 42 | SHOP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Leave
+  Alternatives: Leave
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul, Disarm
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial, Anchor
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 13 | HP 43/80 | Gold 42 | SHOP_ROOM_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Proceed
+  Alternatives: Enter merchant | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul, Disarm
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial, Anchor
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 13 | HP 43/80 | Gold 42 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=5
+  Alternatives: Move to x=4 | Move to x=5 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul, Disarm
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial, Anchor
+  Potions: Potion Slot, Potion Slot, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "$", "x": 5, "y": 12}, "boss_available": false, "next_nodes": [{"symbol": "E", "x": 4, "y": 13}, {"symbol": "M", "x": 5, "y": 13}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 14 | HP 43/80 | Gold 42 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Open card reward
+  Alternatives: Collect 14 gold (gold) | Open card reward | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul, Disarm
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial, Anchor
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 14 | HP 43/80 | Gold 42 | CARD_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Take Clothesline
+  Alternatives: Take Clothesline | Take Iron Wave | Take Clash | Skip this card reward
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul, Disarm
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial, Anchor
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 14 | HP 43/80 | Gold 42 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Collect 14 gold (gold)
+  Alternatives: Collect 14 gold (gold) | Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul, Disarm, Clothesline
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial, Anchor
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 14 | HP 43/80 | Gold 56 | GENERIC_REWARD_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Proceed
+  Alternatives: Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul, Disarm, Clothesline
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial, Anchor
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 14 | HP 43/80 | Gold 56 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to x=5
+  Alternatives: Move to x=5 | Move to x=6 | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul, Disarm, Clothesline
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial, Anchor
+  Potions: Potion Slot, Potion Slot, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "M", "x": 5, "y": 13}, "boss_available": false, "next_nodes": [{"symbol": "R", "x": 5, "y": 14}, {"symbol": "R", "x": 6, "y": 14}]}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+Act 1 Floor 15 | HP 43/80 | Gold 56 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: rest: choose campfire option
+  Alternatives: rest: choose campfire option | smith: choose campfire option | recall: choose campfire option
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul, Disarm, Clothesline
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial, Anchor
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 15 | HP 67/80 | Gold 56 | REST_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Proceed
+  Alternatives: Proceed
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul, Disarm, Clothesline
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial, Anchor
+  Potions: Potion Slot, Potion Slot, Potion Slot
+
+Act 1 Floor 15 | HP 67/80 | Gold 56 | MAP_DECISION
+  Act boss: Slime Boss
+  Keys: ruby=False, emerald=False, sapphire=False
+  Chosen: Move to boss
+  Alternatives: Move to boss | Return
+  Deck: Ascender's Bane, Strike, Strike, Strike, Strike, Defend, Defend, Defend, Defend, Bash, Uppercut, Battle Trance, Armaments, Cleave, Second Wind, Battle Trance, Sever Soul, Disarm, Clothesline
+  Relics: Burning Blood, Neow's Lament, Paper Phrog, Sundial, Anchor
+  Potions: Potion Slot, Potion Slot, Potion Slot
+  Exact map screen: {"first_node_chosen": true, "current_node": {"symbol": "R", "x": 5, "y": 14}, "boss_available": true, "next_nodes": []}
+  Observed map topology: [{"symbol": "M", "children": [{"x": 1, "y": 1}], "x": 0, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 1}], "x": 4, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 1}], "x": 5, "y": 0, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 2}, {"x": 1, "y": 2}, {"x": 2, "y": 2}], "x": 1, "y": 1, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 2}], "x": 5, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 2}], "x": 6, "y": 1, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 3}, {"x": 1, "y": 3}], "x": 0, "y": 2, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 3}], "x": 1, "y": 2, "parents": []}, {"symbol": "?", "children": [{"x": 2, "y": 3}], "x": 2, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 3}, {"x": 6, "y": 3}], "x": 6, "y": 2, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 0, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 4}], "x": 1, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 4}], "x": 2, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 4}], "x": 5, "y": 3, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 4}], "x": 6, "y": 3, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 5}, {"x": 1, "y": 5}, {"x": 2, "y": 5}], "x": 1, "y": 4, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 5}], "x": 4, "y": 4, "parents": []}, {"symbol": "M", "children": [{"x": 6, "y": 5}], "x": 6, "y": 4, "parents": []}, {"symbol": "E", "children": [{"x": 0, "y": 6}, {"x": 1, "y": 6}], "x": 0, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 2, "y": 6}], "x": 1, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 6}], "x": 2, "y": 5, "parents": []}, {"symbol": "E", "children": [{"x": 6, "y": 6}], "x": 5, "y": 5, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 6}], "x": 6, "y": 5, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 7}], "x": 0, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 2, "y": 7}], "x": 1, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 3, "y": 7}], "x": 2, "y": 6, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 7}], "x": 3, "y": 6, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 7}, {"x": 6, "y": 7}], "x": 6, "y": 6, "parents": []}, {"symbol": "?", "children": [{"x": 1, "y": 8}], "x": 0, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 8}], "x": 2, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 8}], "x": 3, "y": 7, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 8}], "x": 4, "y": 7, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 8}], "x": 5, "y": 7, "parents": []}, {"symbol": "R", "children": [{"x": 6, "y": 8}], "x": 6, "y": 7, "parents": []}, {"symbol": "T", "children": [{"x": 1, "y": 9}], "x": 1, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}], "x": 3, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 4, "y": 9}, {"x": 5, "y": 9}], "x": 4, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 5, "y": 8, "parents": []}, {"symbol": "T", "children": [{"x": 5, "y": 9}], "x": 6, "y": 8, "parents": []}, {"symbol": "M", "children": [{"x": 1, "y": 10}], "x": 1, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 3, "y": 10}, {"x": 5, "y": 10}], "x": 4, "y": 9, "parents": []}, {"symbol": "R", "children": [{"x": 5, "y": 10}, {"x": 6, "y": 10}], "x": 5, "y": 9, "parents": []}, {"symbol": "M", "children": [{"x": 0, "y": 11}], "x": 1, "y": 10, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 11}], "x": 3, "y": 10, "parents": []}, {"symbol": "E", "children": [{"x": 5, "y": 11}, {"x": 6, "y": 11}], "x": 5, "y": 10, "parents": []}, {"symbol": "?", "children": [{"x": 6, "y": 11}], "x": 6, "y": 10, "parents": []}, {"symbol": "R", "children": [{"x": 0, "y": 12}], "x": 0, "y": 11, "parents": []}, {"symbol": "R", "children": [{"x": 4, "y": 12}], "x": 4, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 12}], "x": 5, "y": 11, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 12}, {"x": 6, "y": 12}], "x": 6, "y": 11, "parents": []}, {"symbol": "?", "children": [{"x": 0, "y": 13}], "x": 0, "y": 12, "parents": []}, {"symbol": "M", "children": [{"x": 4, "y": 13}], "x": 4, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 4, "y": 13}, {"x": 5, "y": 13}], "x": 5, "y": 12, "parents": []}, {"symbol": "?", "children": [{"x": 5, "y": 13}], "x": 6, "y": 12, "parents": []}, {"symbol": "$", "children": [{"x": 1, "y": 14}], "x": 0, "y": 13, "parents": []}, {"symbol": "E", "children": [{"x": 4, "y": 14}, {"x": 5, "y": 14}], "x": 4, "y": 13, "parents": []}, {"symbol": "M", "children": [{"x": 5, "y": 14}, {"x": 6, "y": 14}], "x": 5, "y": 13, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 1, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 4, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 5, "y": 14, "parents": []}, {"symbol": "R", "children": [{"x": 3, "y": 16}], "x": 6, "y": 14, "parents": []}]
+
+# COMBAT SUMMARY
+Act 1 Floor 1: 1 LLM combat decisions, first logged HP 72/80, last logged HP 72/80
+  Actions: Play Strike on Jaw Worm (1 HP)
+  Combat context: Jaw Worm HP 1/42, Block 0, Intent DEBUG
+Act 1 Floor 2: 2 LLM combat decisions, first logged HP 78/80, last logged HP 78/80
+  Actions: Play Strike on Louse (1 HP) -> Play Strike on Louse (1 HP)
+  Combat context: Louse HP 1/14, Block 0, Intent DEBUG | Louse HP 1/15, Block 0, Intent DEBUG
+Act 1 Floor 3: 1 LLM combat decisions, first logged HP 80/80, last logged HP 80/80
+  Actions: Play Strike on Cultist (1 HP)
+  Combat context: Cultist HP 1/51, Block 0, Intent DEBUG
+Act 1 Floor 4: 26 LLM combat decisions, first logged HP 80/80, last logged HP 44/80
+  Actions: Play Bash on Acid Slime (S) (10 HP) -> Play Strike on Acid Slime (S) (2 HP) -> Use Energy Potion -> Play Battle Trance -> ... -> Play Strike on Spike Slime (S) (4 HP) -> End turn -> Play Bash on Acid Slime (S) (11 HP) -> Play Strike+ on Acid Slime (S) (3 HP)
+  Combat context: Spike Slime (S) HP 12/12, Block 0, Intent DEBUG | Spike Slime (S) HP 15/15, Block 0, Intent DEBUG | Acid Slime (S) HP 11/11, Block 0, Intent DEBUG | Acid Slime (S) HP 10/10, Block 0, Intent DEBUG | Spike Slime (S) HP 13/13, Block 0, Intent DEBUG
+Act 1 Floor 5: 30 LLM combat decisions, first logged HP 50/80, last logged HP 22/80
+  Actions: Play Uppercut on Spike Slime (L) (73 HP) -> Play Battle Trance -> Play Defend -> End turn -> ... -> End turn -> Play Cleave -> Play Strike on Spike Slime (M) (10 HP) -> Play Strike on Spike Slime (M) (4 HP)
+  Combat context: Spike Slime (L) HP 73/73, Block 0, Intent DEBUG
+Act 1 Floor 8: 18 LLM combat decisions, first logged HP 49/80, last logged HP 15/80
+  Actions: Play Bash on Gremlin Nob (88 HP) -> End turn -> Play Cleave -> Play Strike on Gremlin Nob (68 HP) -> ... -> Play Strike on Gremlin Nob (20 HP) -> End turn -> Play Strike on Gremlin Nob (11 HP) -> Play Strike on Gremlin Nob (2 HP)
+  Combat context: Gremlin Nob HP 88/88, Block 0, Intent DEBUG
+Act 1 Floor 12: 16 LLM combat decisions, first logged HP 45/80, last logged HP 37/80
+  Actions: Play Armaments -> Select Uppercut -> Confirm selection -> Play Battle Trance -> ... -> Play Defend -> End turn -> Play Uppercut+ on Fungi Beast (19 HP) -> Play Strike on Fungi Beast (6 HP)
+  Combat context: Fungi Beast HP 27/27, Block 0, Intent DEBUG | Fungi Beast HP 25/25, Block 0, Intent DEBUG
+Act 1 Floor 14: 9 LLM combat decisions, first logged HP 43/80, last logged HP 37/80
+  Actions: Play Battle Trance -> Play Bash on Slaver (52 HP) -> Play Strike on Slaver (44 HP) -> End turn -> ... -> Play Strike on Slaver (34 HP) -> Play Uppercut on Slaver (27 HP) -> End turn -> Play Uppercut on Slaver (10 HP)
+  Combat context: Slaver HP 52/52, Block 0, Intent ATTACK_DEBUFF
+Act 1 Floor 16: 36 LLM combat decisions, first logged HP 67/80, last logged HP 5/80
+  Actions: Play Battle Trance -> Play Bash on Slime Boss (150 HP) -> Play Cleave -> End turn -> ... -> End turn -> Play Bash on Acid Slime (M) (9 HP) -> Play Strike on Spike Slime (M) (30 HP) -> End turn
+  Combat context: Slime Boss HP 150/150, Block 0, Intent DEBUG
+
+# FINAL COMBAT DETAILS
+Exact action-attached states are used when present; historical compact states are matched by timestamp. These recover combat turn, energy, block, hand and enemy state without assuming missing fields.
+
+Turn 7 | HP 39/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Cleave, Slimed, Clothesline, Slimed, Strike, Slimed, Strike
+  Enemies: Spike Slime (L) HP 45/68, Block 0, Intent ATTACK_DEBUFF | Acid Slime (M) HP 28/28, Block 0, Intent ATTACK | Acid Slime (M) HP 28/28, Block 0, Intent ATTACK
+  Player powers: [{"amount": -1, "name": "No Draw", "id": "No Draw"}, {"amount": 2, "just_applied": false, "name": "Frail", "id": "Frail"}, {"amount": 1, "just_applied": false, "name": "Weakened", "id": "Weakened"}]
+  Spike Slime (L) observed details: {"powers": [{"amount": -1, "name": "Split", "id": "Split"}], "move_adjusted_damage": 18, "move_hits": 1}
+  Acid Slime (M) observed details: {"powers": [], "move_adjusted_damage": 12, "move_hits": 1}
+  Acid Slime (M) observed details: {"powers": [], "move_adjusted_damage": 12, "move_hits": 1}
+  Chosen: Play Clothesline on Spike Slime (L) (45 HP)
+  Alternatives: Play Cleave | Play Slimed | Play Clothesline on Spike Slime (L) (45 HP) | Play Clothesline on Acid Slime (M) (28 HP) | Play Clothesline on Acid Slime (M) (28 HP) | Play Slimed | Play Strike on Spike Slime (L) (45 HP) | Play Strike on Acid Slime (M) (28 HP) | Play Strike on Acid Slime (M) (28 HP) | Play Slimed | Play Strike on Spike Slime (L) (45 HP) | Play Strike on Acid Slime (M) (28 HP) | Play Strike on Acid Slime (M) (28 HP) | End turn
+
+Turn 7 | HP 39/80 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Cleave, Slimed, Slimed, Strike, Slimed, Strike
+  Enemies: Spike Slime (L) HP 36/68, Block 0, Intent ATTACK_DEBUFF | Acid Slime (M) HP 28/28, Block 0, Intent ATTACK | Acid Slime (M) HP 28/28, Block 0, Intent ATTACK
+  Player powers: [{"amount": -1, "name": "No Draw", "id": "No Draw"}, {"amount": 2, "just_applied": false, "name": "Frail", "id": "Frail"}, {"amount": 1, "just_applied": false, "name": "Weakened", "id": "Weakened"}]
+  Spike Slime (L) observed details: {"powers": [{"amount": -1, "name": "Split", "id": "Split"}, {"amount": 2, "just_applied": false, "name": "Weakened", "id": "Weakened"}], "move_adjusted_damage": 13, "move_hits": 1}
+  Acid Slime (M) observed details: {"powers": [], "move_adjusted_damage": 12, "move_hits": 1}
+  Acid Slime (M) observed details: {"powers": [], "move_adjusted_damage": 12, "move_hits": 1}
+  Chosen: Play Cleave
+  Alternatives: Play Cleave | Play Slimed | Play Slimed | Play Strike on Spike Slime (L) (36 HP) | Play Strike on Acid Slime (M) (28 HP) | Play Strike on Acid Slime (M) (28 HP) | Play Slimed | Play Strike on Spike Slime (L) (36 HP) | Play Strike on Acid Slime (M) (28 HP) | Play Strike on Acid Slime (M) (28 HP) | End turn
+
+Turn 7 | HP 39/80 | Block 0 | Energy 0 | COMBAT_DECISION
+  Hand: Slimed, Slimed, Strike, Slimed, Strike
+  Enemies: Spike Slime (L) HP 30/68, Block 0, Intent UNKNOWN | Acid Slime (M) HP 22/28, Block 0, Intent ATTACK | Acid Slime (M) HP 22/28, Block 0, Intent ATTACK
+  Player powers: [{"amount": -1, "name": "No Draw", "id": "No Draw"}, {"amount": 2, "just_applied": false, "name": "Frail", "id": "Frail"}, {"amount": 1, "just_applied": false, "name": "Weakened", "id": "Weakened"}]
+  Spike Slime (L) observed details: {"powers": [{"amount": -1, "name": "Split", "id": "Split"}, {"amount": 2, "just_applied": false, "name": "Weakened", "id": "Weakened"}]}
+  Acid Slime (M) observed details: {"powers": [], "move_adjusted_damage": 12, "move_hits": 1}
+  Acid Slime (M) observed details: {"powers": [], "move_adjusted_damage": 12, "move_hits": 1}
+  Chosen: End turn
+  Alternatives: End turn
+
+Turn 8 | HP 15/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Sever Soul+, Slimed, Uppercut, Strike, Armaments
+  Enemies: Spike Slime (M) HP 30/30, Block 0, Intent ATTACK_DEBUFF | Spike Slime (M) HP 30/30, Block 0, Intent DEBUFF | Acid Slime (M) HP 22/28, Block 0, Intent DEBUFF | Acid Slime (M) HP 22/28, Block 0, Intent ATTACK_DEBUFF
+  Player powers: [{"amount": 1, "just_applied": false, "name": "Frail", "id": "Frail"}]
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": 10, "move_hits": 1}
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Acid Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Acid Slime (M) observed details: {"powers": [], "move_adjusted_damage": 8, "move_hits": 1}
+  Chosen: Play Sever Soul+ on Acid Slime (M) (22 HP)
+  Alternatives: Play Sever Soul+ on Spike Slime (M) (30 HP) | Play Sever Soul+ on Spike Slime (M) (30 HP) | Play Sever Soul+ on Acid Slime (M) (22 HP) | Play Sever Soul+ on Acid Slime (M) (22 HP) | Play Slimed | Play Uppercut on Spike Slime (M) (30 HP) | Play Uppercut on Spike Slime (M) (30 HP) | Play Uppercut on Acid Slime (M) (22 HP) | Play Uppercut on Acid Slime (M) (22 HP) | Play Strike on Spike Slime (M) (30 HP) | Play Strike on Spike Slime (M) (30 HP) | Play Strike on Acid Slime (M) (22 HP) | Play Strike on Acid Slime (M) (22 HP) | Play Armaments | End turn
+
+Turn 8 | HP 15/80 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Uppercut, Strike
+  Enemies: Spike Slime (M) HP 30/30, Block 0, Intent ATTACK_DEBUFF | Spike Slime (M) HP 30/30, Block 0, Intent DEBUFF | Acid Slime (M) HP 22/28, Block 0, Intent DEBUFF
+  Player powers: [{"amount": 1, "just_applied": false, "name": "Frail", "id": "Frail"}]
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": 10, "move_hits": 1}
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Acid Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Chosen: Play Strike on Spike Slime (M) (30 HP)
+  Alternatives: Play Strike on Spike Slime (M) (30 HP) | Play Strike on Spike Slime (M) (30 HP) | Play Strike on Acid Slime (M) (22 HP) | End turn
+
+Turn 8 | HP 15/80 | Block 0 | Energy 0 | COMBAT_DECISION
+  Hand: Uppercut
+  Enemies: Spike Slime (M) HP 24/30, Block 0, Intent ATTACK_DEBUFF | Spike Slime (M) HP 30/30, Block 0, Intent DEBUFF | Acid Slime (M) HP 22/28, Block 0, Intent DEBUFF
+  Player powers: [{"amount": 1, "just_applied": false, "name": "Frail", "id": "Frail"}]
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": 10, "move_hits": 1}
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Acid Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Chosen: End turn
+  Alternatives: End turn
+
+Turn 9 | HP 5/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Second Wind, Slimed, Bash, Defend, Strike
+  Enemies: Spike Slime (M) HP 24/30, Block 0, Intent DEBUFF | Spike Slime (M) HP 30/30, Block 0, Intent DEBUFF | Acid Slime (M) HP 22/28, Block 0, Intent DEBUFF
+  Player powers: [{"amount": 1, "just_applied": false, "name": "Frail", "id": "Frail"}, {"amount": 1, "just_applied": false, "name": "Weakened", "id": "Weakened"}]
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Acid Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Chosen: Play Bash on Acid Slime (M) (22 HP)
+  Alternatives: Play Second Wind | Play Slimed | Play Bash on Spike Slime (M) (24 HP) | Play Bash on Spike Slime (M) (30 HP) | Play Bash on Acid Slime (M) (22 HP) | Play Defend | Play Strike on Spike Slime (M) (24 HP) | Play Strike on Spike Slime (M) (30 HP) | Play Strike on Acid Slime (M) (22 HP) | End turn
+
+Turn 9 | HP 5/80 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Second Wind, Slimed, Defend, Strike
+  Enemies: Spike Slime (M) HP 24/30, Block 0, Intent DEBUFF | Spike Slime (M) HP 30/30, Block 0, Intent DEBUFF | Acid Slime (M) HP 16/28, Block 0, Intent DEBUFF
+  Player powers: [{"amount": 1, "just_applied": false, "name": "Frail", "id": "Frail"}, {"amount": 1, "just_applied": false, "name": "Weakened", "id": "Weakened"}]
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Acid Slime (M) observed details: {"powers": [{"amount": 2, "just_applied": false, "name": "Vulnerable", "id": "Vulnerable"}], "move_adjusted_damage": -1, "move_hits": 1}
+  Chosen: Play Strike on Acid Slime (M) (16 HP)
+  Alternatives: Play Second Wind | Play Slimed | Play Defend | Play Strike on Spike Slime (M) (24 HP) | Play Strike on Spike Slime (M) (30 HP) | Play Strike on Acid Slime (M) (16 HP) | End turn
+
+Turn 9 | HP 5/80 | Block 0 | Energy 0 | COMBAT_DECISION
+  Hand: Second Wind, Slimed, Defend
+  Enemies: Spike Slime (M) HP 24/30, Block 0, Intent DEBUFF | Spike Slime (M) HP 30/30, Block 0, Intent DEBUFF | Acid Slime (M) HP 9/28, Block 0, Intent DEBUFF
+  Player powers: [{"amount": 1, "just_applied": false, "name": "Frail", "id": "Frail"}, {"amount": 1, "just_applied": false, "name": "Weakened", "id": "Weakened"}]
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Acid Slime (M) observed details: {"powers": [{"amount": 2, "just_applied": false, "name": "Vulnerable", "id": "Vulnerable"}], "move_adjusted_damage": -1, "move_hits": 1}
+  Chosen: End turn
+  Alternatives: End turn
+
+Turn 10 | HP 5/80 | Block 0 | Energy 3 | COMBAT_DECISION
+  Hand: Slimed, Bash, Slimed, Slimed, Strike
+  Enemies: Spike Slime (M) HP 24/30, Block 0, Intent DEBUFF | Spike Slime (M) HP 30/30, Block 0, Intent ATTACK_DEBUFF | Acid Slime (M) HP 9/28, Block 0, Intent ATTACK
+  Player powers: [{"amount": 2, "just_applied": false, "name": "Frail", "id": "Frail"}, {"amount": 1, "just_applied": false, "name": "Weakened", "id": "Weakened"}]
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": 10, "move_hits": 1}
+  Acid Slime (M) observed details: {"powers": [{"amount": 1, "just_applied": false, "name": "Vulnerable", "id": "Vulnerable"}], "move_adjusted_damage": 12, "move_hits": 1}
+  Chosen: Play Bash on Acid Slime (M) (9 HP)
+  Alternatives: Play Slimed | Play Bash on Spike Slime (M) (24 HP) | Play Bash on Spike Slime (M) (30 HP) | Play Bash on Acid Slime (M) (9 HP) | Play Slimed | Play Slimed | Play Strike on Spike Slime (M) (24 HP) | Play Strike on Spike Slime (M) (30 HP) | Play Strike on Acid Slime (M) (9 HP) | End turn
+
+Turn 10 | HP 5/80 | Block 0 | Energy 1 | COMBAT_DECISION
+  Hand: Slimed, Slimed, Slimed, Strike
+  Enemies: Spike Slime (M) HP 24/30, Block 0, Intent DEBUFF | Spike Slime (M) HP 30/30, Block 0, Intent ATTACK_DEBUFF
+  Player powers: [{"amount": 2, "just_applied": false, "name": "Frail", "id": "Frail"}, {"amount": 1, "just_applied": false, "name": "Weakened", "id": "Weakened"}]
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": 10, "move_hits": 1}
+  Chosen: Play Strike on Spike Slime (M) (30 HP)
+  Alternatives: Play Slimed | Play Slimed | Play Slimed | Play Strike on Spike Slime (M) (24 HP) | Play Strike on Spike Slime (M) (30 HP) | End turn
+
+Turn 10 | HP 5/80 | Block 0 | Energy 0 | COMBAT_DECISION
+  Hand: Slimed, Slimed, Slimed
+  Enemies: Spike Slime (M) HP 24/30, Block 0, Intent DEBUFF | Spike Slime (M) HP 26/30, Block 0, Intent ATTACK_DEBUFF
+  Player powers: [{"amount": 2, "just_applied": false, "name": "Frail", "id": "Frail"}, {"amount": 1, "just_applied": false, "name": "Weakened", "id": "Weakened"}]
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": -1, "move_hits": 1}
+  Spike Slime (M) observed details: {"powers": [], "move_adjusted_damage": 10, "move_hits": 1}
+  Chosen: End turn
+  Alternatives: End turn
+
+# DATA LIMITATIONS
+- V2 records exact action-linked snapshots and the full prompt/wire state in a per-run observation audit; the compact trajectory shows only a subset. Do not infer card effects or other fields that are absent from this evidence.
+- Historical baseline ACTION events store HP, gold, boss, keys, legal actions and the selected action, but not a full deck/relic/potion snapshot at every decision.
+- sts_messages.log stores compact combat state including turn, energy, player block, hand and monster HP/block/intent, but not the full map topology or card-effect text.
+- Therefore the reflector must not infer unavailable route node types, exact incoming damage, or per-decision deck/relic state unless it is explicitly present elsewhere in this trajectory.
+- For V2, the explicit permanent_card_reward marker distinguishes permanent rewards from generated cards even when the room phase is stale. Historical CARD_REWARD decisions with room_phase=COMBAT are treated as temporary/generated choices.
